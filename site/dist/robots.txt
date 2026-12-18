@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://towelday.thebookof42.com/sitemap.xml

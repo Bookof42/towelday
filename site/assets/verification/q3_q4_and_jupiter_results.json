@@ -1,0 +1,172 @@
+{
+  "ephemeris": "pyswisseph 2.10.03, FLG_SWIEPH (JPL DE431-derived .se1), apparent geocentric tropical ecliptic of date",
+  "sun_saturn_conjunctions_AD_1_3000": 2898,
+  "completeness_check": {
+    "search_half_width_deg": 0.35,
+    "max_observed_offset_deg_q3": 0.0271,
+    "max_observed_offset_deg_q4": 0.14021
+  },
+  "q3_all_1800_coordinates_AD_1_3000": {
+    "le_260_5_min": {
+      "total_matches": 101,
+      "mean_per_coord": 0.0561,
+      "max_in_one_coord": 2,
+      "histogram": {
+        "0": 1701,
+        "1": 97,
+        "2": 2
+      },
+      "count_at_4deg20": 0
+    },
+    "le_260_55_min": {
+      "total_matches": 102,
+      "mean_per_coord": 0.0567,
+      "max_in_one_coord": 2,
+      "histogram": {
+        "0": 1700,
+        "1": 98,
+        "2": 2
+      },
+      "count_at_4deg20": 1
+    },
+    "le_261_0_min": {
+      "total_matches": 102,
+      "mean_per_coord": 0.0567,
+      "max_in_one_coord": 2,
+      "histogram": {
+        "0": 1700,
+        "1": 98,
+        "2": 2
+      },
+      "count_at_4deg20": 1
+    }
+  },
+  "q4_self_encoding_AD_1_3000": {
+    "count_le_60s": 2,
+    "count_le_35s": 2,
+    "count_le_30s": 1,
+    "count_le_10s": 0,
+    "all_hits_le_60s": [
+      {
+        "coord": "22\u00b041\u2032",
+        "D": 22,
+        "MM": 41,
+        "target_hms": "22h 41m 00s",
+        "sign": "Aries",
+        "moon_sign": "Taurus",
+        "t_sun_ut": "AD 1174-04-06 07:19:27.81 UT (Jul)",
+        "t_sat_ut": "AD 1174-04-05 08:38:16.92 UT (Jul)",
+        "t_moon_ut": "AD 1174-04-05 20:20:30.15 UT (Jul)",
+        "elapsed_sec": 81670.89,
+        "elapsed_hms": "22h 41m 10.89s",
+        "error_sec": 10.89,
+        "abs_error_sec": 10.89
+      },
+      {
+        "coord": "4\u00b020\u2032",
+        "D": 4,
+        "MM": 20,
+        "target_hms": "4h 20m 00s",
+        "sign": "Gemini",
+        "moon_sign": "Cancer",
+        "t_sun_ut": "AD 2001-05-25 11:52:38.07 UT (Greg)",
+        "t_sat_ut": "AD 2001-05-25 07:32:06.79 UT (Greg)",
+        "t_moon_ut": "AD 2001-05-25 10:02:10.54 UT (Greg)",
+        "elapsed_sec": 15631.28,
+        "elapsed_hms": "4h 20m 31.28s",
+        "error_sec": 31.28,
+        "abs_error_sec": 31.28
+      }
+    ]
+  },
+  "step7_jupiter_420_cancer_june28_AD_1_3000": {
+    "exact_crossings_AD_1_3000": [
+      {
+        "year": 863,
+        "calendar": "Jul",
+        "lon_00utc": 94.19282,
+        "lon_24utc": 94.41649,
+        "exact_420_00_ut": "AD 863-06-28 15:04:30.68 UT (Jul)",
+        "austin_lmt": "June 28 08:33:32.34 LMT",
+        "austin_vertex_lon": 270.3352
+      },
+      {
+        "year": 1693,
+        "calendar": "Greg",
+        "lon_00utc": 94.23709,
+        "lon_24utc": 94.46423,
+        "exact_420_00_ut": "AD 1693-06-28 10:10:03.73 UT (Greg)",
+        "austin_lmt": "June 28 03:39:05.39 LMT",
+        "austin_vertex_lon": 218.382
+      },
+      {
+        "year": 2025,
+        "calendar": "Greg",
+        "lon_00utc": 94.13202,
+        "lon_24utc": 94.36021,
+        "exact_420_00_ut": "AD 2025-06-28 21:10:21.74 UT (Greg)",
+        "austin_lmt": "June 28 14:39:23.39 LMT",
+        "austin_vertex_lon": 94.4201
+      }
+    ],
+    "exact_crossings_AD_100_2400": [
+      {
+        "year": 863,
+        "calendar": "Jul",
+        "lon_00utc": 94.19282,
+        "lon_24utc": 94.41649,
+        "exact_420_00_ut": "AD 863-06-28 15:04:30.68 UT (Jul)",
+        "austin_lmt": "June 28 08:33:32.34 LMT",
+        "austin_vertex_lon": 270.3352
+      },
+      {
+        "year": 1693,
+        "calendar": "Greg",
+        "lon_00utc": 94.23709,
+        "lon_24utc": 94.46423,
+        "exact_420_00_ut": "AD 1693-06-28 10:10:03.73 UT (Greg)",
+        "austin_lmt": "June 28 03:39:05.39 LMT",
+        "austin_vertex_lon": 218.382
+      },
+      {
+        "year": 2025,
+        "calendar": "Greg",
+        "lon_00utc": 94.13202,
+        "lon_24utc": 94.36021,
+        "exact_420_00_ut": "AD 2025-06-28 21:10:21.74 UT (Greg)",
+        "austin_lmt": "June 28 14:39:23.39 LMT",
+        "austin_vertex_lon": 94.4201
+      }
+    ],
+    "in_420_arcmin_AD_1_3000": [
+      {
+        "year": 863,
+        "calendar": "Jul",
+        "lon_00utc": 94.19282,
+        "lon_24utc": 94.41649,
+        "exact_420_00_ut": "AD 863-06-28 15:04:30.68 UT (Jul)",
+        "austin_lmt": "June 28 08:33:32.34 LMT",
+        "austin_vertex_lon": 270.3352
+      },
+      {
+        "year": 1693,
+        "calendar": "Greg",
+        "lon_00utc": 94.23709,
+        "lon_24utc": 94.46423,
+        "exact_420_00_ut": "AD 1693-06-28 10:10:03.73 UT (Greg)",
+        "austin_lmt": "June 28 03:39:05.39 LMT",
+        "austin_vertex_lon": 218.382
+      },
+      {
+        "year": 2025,
+        "calendar": "Greg",
+        "lon_00utc": 94.13202,
+        "lon_24utc": 94.36021,
+        "exact_420_00_ut": "AD 2025-06-28 21:10:21.74 UT (Greg)",
+        "austin_lmt": "June 28 14:39:23.39 LMT",
+        "austin_vertex_lon": 94.4201
+      }
+    ]
+  },
+  "wall_seconds": 13.93
+}

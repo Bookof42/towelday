@@ -1,0 +1,17 @@
+# Towel Day · The Book of 42
+> A sunlit conservatory for open inquiry around Douglas Adams, First Towel Day (25 May 2001), the 3 November 1993 Usenet answer, and the questions 42 invites us to ask.
+
+## Pages
+- Home: https://towelday.thebookof42.com/
+- First Towel Day (25 May 2001): https://towelday.thebookof42.com/towel-day
+- Douglas Adams Explains Why 42 (3 Nov 1993): https://towelday.thebookof42.com/why-42
+
+## Verification Package (v1.3, Swiss Ephemeris DE441 + NASA JPL DE440s)
+- README: https://towelday.thebookof42.com/verification/README.md
+- Scripts: verify_towel_day_and_elon.py, scan_exhaustive_420.py, scan_all_1800_coords.py, check_5_april_1174.py
+- Raw JSON: towel_day_and_elon.json, scan_420_results.json, q3_q4_and_jupiter_results.json, check_5_april_1174_output.json
+
+## Companion Doors
+- The Constellation Studio: https://www.theconstellationstudio.com
+- The 42 Project: https://the42project.org
+- Pattern Match: https://simulation.thebookof42.com/protocol/match

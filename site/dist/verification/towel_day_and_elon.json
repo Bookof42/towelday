@@ -1,0 +1,146 @@
+{
+  "towel_day_2001_05_25": {
+    "swiss_ephemeris": {
+      "backend": "pyswisseph 2.10.03, FLG_SWIEPH (JPL DE431-derived .se1), apparent geocentric tropical ecliptic of date",
+      "crossings": {
+        "Saturn": {
+          "jd_ut": 2452054.813967471,
+          "utc": "2001-05-25T07:32:06.79Z",
+          "target_deg": 64.33333333333333,
+          "target_label": "4\u00b020\u2032 Gemini"
+        },
+        "Moon": {
+          "jd_ut": 2452054.9181775153,
+          "utc": "2001-05-25T10:02:10.54Z",
+          "target_deg": 94.33333333333333,
+          "target_label": "4\u00b020\u2032 Cancer"
+        },
+        "Sun": {
+          "jd_ut": 2452054.9948851024,
+          "utc": "2001-05-25T11:52:38.07Z",
+          "target_deg": 64.33333333333333,
+          "target_label": "4\u00b020\u2032 Gemini"
+        }
+      },
+      "chronological_order": [
+        "Saturn",
+        "Moon",
+        "Sun"
+      ],
+      "elapsed_seconds": 15631.283,
+      "elapsed_minutes": 260.5214,
+      "elapsed_hms": "4h 20m 31.28s",
+      "diff_from_4h20m00s_sec": 31.283
+    },
+    "skyfield_de440s": {
+      "backend": "Skyfield 1.55, NASA JPL DE440s, apparent geocentric ecliptic of date",
+      "crossings": {
+        "Saturn": {
+          "jd_ut1": 2452054.8139679045,
+          "utc_iso": "2001-05-25T07:32:06.85Z",
+          "diff_vs_swe_sec": 0.037457048892974854
+        },
+        "Moon": {
+          "jd_ut1": 2452054.918177184,
+          "utc_iso": "2001-05-25T10:02:10.53Z",
+          "diff_vs_swe_sec": -0.028605759143829346
+        },
+        "Sun": {
+          "jd_ut1": 2452054.9948849897,
+          "utc_iso": "2001-05-25T11:52:38.09Z",
+          "diff_vs_swe_sec": -0.009736418724060059
+        }
+      },
+      "elapsed_seconds": 15631.236,
+      "elapsed_minutes": 260.5206,
+      "elapsed_hms": "4h 20m 31.24s",
+      "span_diff_vs_swe_sec": -0.047
+    }
+  },
+  "elon_natal_1971_06_28_0728_SAST": {
+    "jd_ut": 2441130.7277777777,
+    "planets": {
+      "Sun": {
+        "lon": 95.889303,
+        "formatted": "5\u00b053\u203221.49\u2033 Cancer",
+        "retro": false
+      },
+      "Moon": {
+        "lon": 158.226041,
+        "formatted": "8\u00b013\u203233.75\u2033 Virgo",
+        "retro": false
+      },
+      "Mercury": {
+        "lon": 104.063671,
+        "formatted": "14\u00b003\u203249.22\u2033 Cancer",
+        "retro": false
+      },
+      "Venus": {
+        "lon": 79.395095,
+        "formatted": "19\u00b023\u203242.34\u2033 Gemini",
+        "retro": false
+      },
+      "Mars": {
+        "lon": 320.905426,
+        "formatted": "20\u00b054\u203219.53\u2033 Aquarius",
+        "retro": false
+      },
+      "Jupiter": {
+        "lon": 237.648054,
+        "formatted": "27\u00b038\u203252.99\u2033 Scorpio",
+        "retro": true
+      },
+      "Saturn": {
+        "lon": 61.122476,
+        "formatted": "1\u00b007\u203220.91\u2033 Gemini",
+        "retro": false
+      },
+      "Uranus": {
+        "lon": 189.48208,
+        "formatted": "9\u00b028\u203255.49\u2033 Libra",
+        "retro": false
+      },
+      "Neptune": {
+        "lon": 240.813497,
+        "formatted": "0\u00b048\u203248.59\u2033 Sagittarius",
+        "retro": true
+      },
+      "Pluto": {
+        "lon": 177.093343,
+        "formatted": "27\u00b005\u203236.04\u2033 Virgo",
+        "retro": false
+      },
+      "True Node": {
+        "lon": 315.112673,
+        "formatted": "15\u00b006\u203245.62\u2033 Aquarius",
+        "retro": false
+      },
+      "Mean Node": {
+        "lon": 316.522992,
+        "formatted": "16\u00b031\u203222.77\u2033 Aquarius",
+        "retro": true
+      }
+    },
+    "angles_pretoria": {
+      "Ascendant": {
+        "lon": 103.06415,
+        "formatted": "13\u00b003\u203250.94\u2033 Cancer"
+      },
+      "MC": {
+        "lon": 27.883538,
+        "formatted": "27\u00b053\u203200.74\u2033 Aries"
+      },
+      "Vertex": {
+        "lon": 323.720184,
+        "formatted": "23\u00b043\u203212.66\u2033 Aquarius"
+      }
+    }
+  },
+  "elon_birthday_2025_06_28_420_cancer": {
+    "jupiter_420_cancer_utc": "2025-06-28T21:10:21.74Z",
+    "austin_vertex_at_jup_420": "4\u00b025\u203212.35\u2033 Cancer",
+    "austin_vertex_420_cancer_utc": "2025-06-28T21:09:57.05Z",
+    "jupiter_at_vtx_420": "4\u00b019\u203259.77\u2033 Cancer",
+    "time_diff_jup_vs_vtx_sec": -24.69
+  }
+}

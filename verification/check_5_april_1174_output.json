@@ -1,0 +1,56 @@
+{
+  "ephemeris": "pyswisseph 2.10.03, FLG_SWIEPH, ephe path /workspace/research/towel-day-420-ephemeris/ephe",
+  "sun_saturn_conjunction": {
+    "jd_ut": 2149956.9493106906,
+    "julian": "1174-04-06 10:47:00.44",
+    "proleptic_gregorian": "1174-04-13 10:47:00.44",
+    "longitude": "22°49′24.7543″ Aries"
+  },
+  "crossings": {
+    "Saturn": {
+      "target": "22°41′00″ Aries",
+      "jd_ut": 2149955.8599181054,
+      "jd_tt": 2149955.869947673,
+      "delta_t_seconds": 866.5546167517336,
+      "julian_calendar_ut": "1174-04-05 08:38:16.92",
+      "proleptic_gregorian_ut": "1174-04-12 08:38:16.92",
+      "apparent_longitude": "22°41′00.0000″ Aries",
+      "longitude_deg": 22.68333333332251,
+      "offset_from_target_arcsec": -3.8983216654742137e-08,
+      "speed_deg_per_day": 0.12869650472133556
+    },
+    "Moon": {
+      "target": "22°41′00″ Taurus",
+      "jd_ut": 2149956.347571166,
+      "jd_tt": 2149956.3576006973,
+      "delta_t_seconds": 866.5514812709545,
+      "julian_calendar_ut": "1174-04-05 20:20:30.15",
+      "proleptic_gregorian_ut": "1174-04-12 20:20:30.15",
+      "apparent_longitude": "22°41′00.0000″ Taurus",
+      "longitude_deg": 52.68333333123866,
+      "offset_from_target_arcsec": -7.540847946074791e-06,
+      "speed_deg_per_day": 13.628785251997014
+    },
+    "Sun": {
+      "target": "22°41′00″ Aries",
+      "jd_ut": 2149956.805182991,
+      "jd_tt": 2149956.815212488,
+      "delta_t_seconds": 866.5485389633017,
+      "julian_calendar_ut": "1174-04-06 07:19:27.81",
+      "proleptic_gregorian_ut": "1174-04-13 07:19:27.81",
+      "apparent_longitude": "22°41′00.0000″ Aries",
+      "longitude_deg": 22.683333333478636,
+      "offset_from_target_arcsec": 5.23050402989611e-07,
+      "speed_deg_per_day": 0.9728546962787094
+    }
+  },
+  "elapsed_span_seconds": 81670.88612169027,
+  "elapsed_span_hms": "22h 41m 10.89s",
+  "target_22h41m00s_seconds": 81660,
+  "offset_from_22h41m00s_seconds": 10.886121690273285,
+  "order": [
+    "Saturn",
+    "Moon",
+    "Sun"
+  ]
+}
