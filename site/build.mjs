@@ -1754,14 +1754,15 @@ const why42Html = renderShell({
 
           <div class="card">
             <div class="card-meta">12:51 AM Santa Fe</div>
-            <h3>Moon Phase Angle 42.46°</h3>
+            <h3>Moon Phase Angle 42.46°, in His 42nd Year</h3>
             <p>At the archived timestamp of his Santa Fe reply, 12:51 AM on 3 November 1993, Swiss Ephemeris puts the Moon’s physical phase angle at 42.46°, about 87% lit.</p>
+            <p>Born 11 March 1952, Douglas Adams was 41 on 3 November 1993, so he explained why the answer was 42 during the 42nd year of his life.</p>
           </div>
 
           <div class="card">
-            <div class="card-meta">Born 11 March 1952</div>
-            <h3>His 42nd Year of Life</h3>
-            <p>Douglas Adams was 41 on 3 November 1993, so he explained why the answer was 42 during the 42nd year of his life.</p>
+            <div class="card-meta">Arthur’s Scrabble Question</div>
+            <h3>54 FR = 6 × 9</h3>
+            <p>In Full Reduction, the six words <em>a joke It had to be</em> sum to 54, which is 6 × 9, the exact question Arthur Dent drew from the Scrabble bag in <em>The Restaurant at the End of the Universe</em> (and 42 in base 13).</p>
           </div>
 
           <div class="card">
