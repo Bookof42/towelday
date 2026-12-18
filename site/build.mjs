@@ -1437,13 +1437,13 @@ ${bodyHtml}
 // PAGE 1: / (Front Door)
 // ---------------------------------------------------------------------------
 const homeShareText =
-  "Don't Panic · 42★ (Full Reduction)\nFirst Towel Day, the 1993 Usenet answer, and the questions 42 left open.\nhttps://towelday.thebookof42.com/";
+  "Don’t Panic · 42★ (Full Reduction)\n\nFirst Towel Day, the 1993 Usenet answer, and the questions 42 left open.\n\nhttps://towelday.thebookof42.com/";
 
 const homeHtml = renderShell({
   title: "Towel Day · The Book of 42",
   description: "A sunlit conservatory for Douglas Adams, First Towel Day, the 1993 Usenet answer, and the better questions 42 invites us to ask.",
   canonicalPath: "/",
-  ogImage: "/og/og-home.jpg",
+  ogImage: "/og/og-home.jpg?v=2",
   currentNav: "home",
   jsonLd: {
     "@context": "https://schema.org",
@@ -1502,7 +1502,7 @@ const homeHtml = renderShell({
           <p>In the Constellation ciphers, <em>Don't Panic</em> counts to 42★ in Full Reduction, <em>Towel Day</em> counts to 111★ in Reverse Ordinal, and <em>Humanity</em> counts to 111★ in English Ordinal and 42★ in Reverse Reduction. Try your own phrases, questions, or dates in Pattern Match.</p>
           <div class="action-bar">
             <a class="btn btn-primary" href="https://simulation.thebookof42.com/protocol/match" target="_blank" rel="noopener noreferrer">Open Pattern Match</a>
-            <a class="btn btn-secondary" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(homeShareText)}" target="_blank" rel="noopener noreferrer">${X_ICON_SVG} Share on X</a>
+            <a class="btn btn-secondary" href="https://x.com/intent/post?text=${encodeURIComponent(homeShareText)}" target="_blank" rel="noopener noreferrer">${X_ICON_SVG} Share on X</a>
             <button class="btn btn-secondary" type="button" data-copy-share="${homeShareText.replace(/"/g, "&quot;")}">${COPY_ICON_SVG} <span class="copy-label">Copy link</span></button>
           </div>
           <p class="footer-note" style="margin-top: 1.75rem;">Looking for the companion stories archive? Visit <a href="https://dontpanic.thebookof42.com/" target="_blank" rel="noopener noreferrer">Don't Panic: True stories of what humans do when the ending is still open</a>.</p>
@@ -1518,9 +1518,9 @@ const homeHtml = renderShell({
 const towelShareText = [
   "He Said It Was a Joke · First Towel Day (25 May 2001)",
   "Saturn, the Moon, and the Sun each crossed 4°20′ in 4h 20m 31s. Once in 8,000 years (5000 BCE to AD 3000).",
-  "Humanity · 111★ EO · 42★ RR | Towel Day · 111★ RO | Don't Panic · 42★ FR",
-  "https://towelday.thebookof42.com/towel-day"
-].join("\n");
+  "Humanity · 111★ EO · 42★ RR | Towel Day · 111★ RO | Don’t Panic · 42★ FR",
+  "https://towelday.thebookof42.com/towel-day/"
+].join("\n\n");
 
 const verificationFiles = [
   { name: "verify_towel_day_and_elon.py", desc: "Executable Python script verifying the 25 May 2001 crossings (DE441 + Skyfield DE440s) and 28 June 2025 Austin Vertex." },
@@ -1539,8 +1539,8 @@ const verificationFiles = [
 const towelDayHtml = renderShell({
   title: "He Said It Was a Joke · First Towel Day (25 May 2001) · Towel Day",
   description: "On First Towel Day (25 May 2001), Saturn, the Moon, and the Sun each crossed 4°20′ in 4h 20m 31s. Once in 8,000 years, with full DE441 scripts.",
-  canonicalPath: "/towel-day",
-  ogImage: "/og/og-towel-day.jpg",
+  canonicalPath: "/towel-day/",
+  ogImage: "/og/og-towel-day.jpg?v=2",
   currentNav: "towel-day",
   jsonLd: {
     "@context": "https://schema.org",
@@ -1549,7 +1549,7 @@ const towelDayHtml = renderShell({
     datePublished: "2026-12-18",
     description: "An exhaustive 8,000-year ephemeris verification of First Towel Day (25 May 2001), when Saturn, the Moon, and the Sun each crossed 4°20′ in 4 hours, 20 minutes, and 31 seconds.",
     image: CANONICAL_ORIGIN + "/og/og-towel-day.jpg",
-    mainEntityOfPage: CANONICAL_ORIGIN + "/towel-day",
+    mainEntityOfPage: CANONICAL_ORIGIN + "/towel-day/",
     publisher: { "@type": "Organization", name: "The Constellation", url: "https://www.theconstellationstudio.com" }
   },
   bodyHtml: `
@@ -1688,7 +1688,7 @@ const towelDayHtml = renderShell({
             <p>“If a coincidence this strange shows up around a joke about 42, what better questions should we be asking?”</p>
           </div>
           <div class="action-bar">
-            <a class="btn btn-primary" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(towelShareText)}" target="_blank" rel="noopener noreferrer">${X_ICON_SVG} Share on X</a>
+            <a class="btn btn-primary" href="https://x.com/intent/post?text=${encodeURIComponent(towelShareText)}" target="_blank" rel="noopener noreferrer">${X_ICON_SVG} Share on X</a>
             <button class="btn btn-secondary" type="button" data-copy-share="${towelShareText.replace(/"/g, "&quot;")}">${COPY_ICON_SVG} <span class="copy-label">Copy link</span></button>
             <a class="btn btn-brass" href="https://simulation.thebookof42.com/protocol/match" target="_blank" rel="noopener noreferrer">Try Your Words on Pattern Match →</a>
           </div>
@@ -1782,14 +1782,14 @@ const why42ShareText = [
   "Douglas Adams Explains Why 42 (3 November 1993)",
   "Six consecutive words. Three consecutive 42s: a joke (42★ EO) · It had (42★ EO) · to be (42★ EO).",
   "Sum: 126 EO (3×42) · 252 RO (6×42) · 54 FR (6×9).",
-  "https://towelday.thebookof42.com/why-42"
-].join("\n");
+  "https://towelday.thebookof42.com/why-42/"
+].join("\n\n");
 
 const why42Html = renderShell({
   title: "Douglas Adams Explains Why 42 (3 Nov 1993) · Towel Day",
   description: "On 3 November 1993, Douglas Adams wrote 57 words on Usenet to say 42 was just a joke. Six consecutive words spell three consecutive 42s.",
-  canonicalPath: "/why-42",
-  ogImage: "/og/og-why-42.jpg",
+  canonicalPath: "/why-42/",
+  ogImage: "/og/og-why-42.jpg?v=2",
   currentNav: "why-42",
   jsonLd: {
     "@context": "https://schema.org",
@@ -1798,7 +1798,7 @@ const why42Html = renderShell({
     datePublished: "2026-12-18",
     description: "A walkthrough of Douglas Adams's 3 November 1993 Usenet answer on why he chose 42, including the three consecutive 42s across six words.",
     image: CANONICAL_ORIGIN + "/og/og-why-42.jpg",
-    mainEntityOfPage: CANONICAL_ORIGIN + "/why-42",
+    mainEntityOfPage: CANONICAL_ORIGIN + "/why-42/",
     publisher: { "@type": "Organization", name: "The Constellation", url: "https://www.theconstellationstudio.com" }
   },
   bodyHtml: `
@@ -1934,7 +1934,7 @@ const why42Html = renderShell({
           <p>Eight years after Adams wrote "End of story," fans held the first Towel Day and the sky turned up at 4°20′ in 4 hours, 20 minutes, and 31 seconds. Step next door to see the full DE441 sweep, or test your own words in Pattern Match.</p>
           <div class="action-bar">
             <a class="btn btn-primary" href="/towel-day/">Read First Towel Day →</a>
-            <a class="btn btn-secondary" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(why42ShareText)}" target="_blank" rel="noopener noreferrer">${X_ICON_SVG} Share on X</a>
+            <a class="btn btn-secondary" href="https://x.com/intent/post?text=${encodeURIComponent(why42ShareText)}" target="_blank" rel="noopener noreferrer">${X_ICON_SVG} Share on X</a>
             <button class="btn btn-secondary" type="button" data-copy-share="${why42ShareText.replace(/"/g, "&quot;")}">${COPY_ICON_SVG} <span class="copy-label">Copy link</span></button>
             <a class="btn btn-brass" href="https://simulation.thebookof42.com/protocol/match" target="_blank" rel="noopener noreferrer">Open Pattern Match</a>
           </div>
@@ -1951,7 +1951,7 @@ const verificationIndexHtml = renderShell({
   title: "Verification Files · First Towel Day · Towel Day",
   description: "The four Python scripts, raw JSON outputs, checksums, and notes that reproduce the First Towel Day astronomy with JPL DE441.",
   canonicalPath: "/verification/",
-  ogImage: "/og/og-towel-day.jpg",
+  ogImage: "/og/og-towel-day.jpg?v=2",
   currentNav: "towel-day",
   jsonLd: {
     "@context": "https://schema.org",
@@ -2018,8 +2018,8 @@ Sitemap: ${CANONICAL_ORIGIN}/sitemap.xml
 fs.writeFileSync(path.join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${CANONICAL_ORIGIN}/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>${CANONICAL_ORIGIN}/towel-day</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>${CANONICAL_ORIGIN}/why-42</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>${CANONICAL_ORIGIN}/towel-day/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>${CANONICAL_ORIGIN}/why-42/</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>
 `);
 
