@@ -1251,3 +1251,25 @@ h1, h2, h3, .alcove h2, .page-why-42 h2, .page-why-42 h3, .drawer-heading { colo
 .page-why-42 .elapsed-banner { flex-direction: column; align-items: center; justify-content: center; text-align: center; }
 .page-why-42 .elapsed-banner > div { width: 100%; text-align: center; }
 
+/* Ship/QA mobile wrap fixes */
+@media (max-width: 420px) {
+  .crossing-list > div { grid-template-columns: minmax(0, 1fr); row-gap: 0.2rem; }
+  .crossing-list > div > * { min-width: 0; }
+  .crossing-list dt { grid-column: 1; grid-row: 1; }
+  .crossing-list .coord { grid-column: 1; grid-row: 2; }
+  .crossing-list .time { grid-column: 1; grid-row: 3; white-space: normal; overflow-wrap: break-word; }
+}
+.turabian li, .turabian a { overflow-wrap: anywhere; word-break: break-word; }
+.turabian li { min-width: 0; }
+.drawer, .drawer-body, .drawer-body > * { min-width: 0; max-width: 100%; }
+@media (min-width: 1440px) {
+  .hero-stats .stat-card { padding-left: 0.6rem !important; padding-right: 0.6rem !important; }
+  .hero-stats .stat-value { font-size: clamp(1.9rem, 2.9vw, 2.55rem) !important; }
+}
+
+@media (max-width: 420px) {
+  .drawer summary { flex-wrap: wrap; row-gap: 0.4rem; }
+  .drawer-title-wrap { flex: 1 1 100%; min-width: 0; }
+  .drawer summary .drawer-toggle { margin-left: auto; }
+}
+

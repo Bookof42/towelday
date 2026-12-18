@@ -1277,6 +1277,28 @@ h1, h2, h3, .alcove h2, .page-why-42 h2, .page-why-42 h3, .drawer-heading { colo
 .page-why-42 .elapsed-banner { flex-direction: column; align-items: center; justify-content: center; text-align: center; }
 .page-why-42 .elapsed-banner > div { width: 100%; text-align: center; }
 
+/* Ship/QA mobile wrap fixes */
+@media (max-width: 420px) {
+  .crossing-list > div { grid-template-columns: minmax(0, 1fr); row-gap: 0.2rem; }
+  .crossing-list > div > * { min-width: 0; }
+  .crossing-list dt { grid-column: 1; grid-row: 1; }
+  .crossing-list .coord { grid-column: 1; grid-row: 2; }
+  .crossing-list .time { grid-column: 1; grid-row: 3; white-space: normal; overflow-wrap: break-word; }
+}
+.turabian li, .turabian a { overflow-wrap: anywhere; word-break: break-word; }
+.turabian li { min-width: 0; }
+.drawer, .drawer-body, .drawer-body > * { min-width: 0; max-width: 100%; }
+@media (min-width: 1440px) {
+  .hero-stats .stat-card { padding-left: 0.6rem !important; padding-right: 0.6rem !important; }
+  .hero-stats .stat-value { font-size: clamp(1.9rem, 2.9vw, 2.55rem) !important; }
+}
+
+@media (max-width: 420px) {
+  .drawer summary { flex-wrap: wrap; row-gap: 0.4rem; }
+  .drawer-title-wrap { flex: 1 1 100%; min-width: 0; }
+  .drawer summary .drawer-toggle { margin-left: auto; }
+}
+
 `;
 
 const APP_JS = `(function () {
@@ -1675,7 +1697,7 @@ const towelDayHtml = renderShell({
               </blockquote>
               <p>Four years later, he wrote that SpaceX exists for <a href="https://x.com/i/status/2003894829424824683" target="_blank" rel="noopener noreferrer">the expansion of consciousness to the stars</a> so we may understand what questions to ask about the answer that is the Universe. The sky left a bookmark.</p>
               <p>In <em>Cosmos and Psyche</em>, Richard Tarnas observes that moments of striking alignment do not hand us a closed proof; they invite a wider way of listening. Whether this pattern is pure coincidence, salience acting as an attractor, or the kind of Easter egg that makes people bring up simulation theory, it still makes you pause and look twice.</p>
-              <div class="chip-row" aria-label="Cipher counts">
+              <div class="chip-row" role="group" aria-label="Cipher counts">
                 <span class="cipher-chip"><em>Humanity</em> <strong>111★ EO · 42★ RR</strong></span>
                 <span class="cipher-chip"><em>Towel Day</em> <strong>111★ RO</strong></span>
                 <span class="cipher-chip"><em>Don&rsquo;t Panic</em> <strong>42★ FR</strong></span>
