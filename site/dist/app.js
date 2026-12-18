@@ -65,24 +65,4 @@
   window.addEventListener("hashchange", openDrawerFromHash);
   openDrawerFromHash();
 
-  // 3. Shared Constellation JSON Footer
-  var footerMount = document.getElementById("constellation-footer-links");
-  if (footerMount) {
-    fetch("https://www.theconstellationstudio.com/footer.json")
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (data) {
-        if (!data || !Array.isArray(data.adults)) return;
-        var picks = data.adults.slice(0, 10);
-        footerMount.innerHTML = "";
-        picks.forEach(function (site) {
-          var a = document.createElement("a");
-          a.href = site.href;
-          a.textContent = site.name;
-          a.target = "_blank";
-          a.rel = "noopener noreferrer";
-          footerMount.appendChild(a);
-        });
-      })
-      .catch(function () {});
-  }
 })();

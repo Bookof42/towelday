@@ -47,3 +47,7 @@ If you keep the ephemeris files somewhere else, pass `--ephe-dir /path/to/ephe` 
 ## Running the verification
 
 The scripts use the Swiss Ephemeris Python bindings with the JPL DE441-based `.se1` files, whose SHA-256 checksums are listed in `verification/ephe-sha256.txt`. Each script writes or prints the same numbers stored in its matching JSON file. See the Quickstart above for setup.
+
+## License
+
+The code in this repository is released under the MIT License. See [LICENSE](LICENSE).

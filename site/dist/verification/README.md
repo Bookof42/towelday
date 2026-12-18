@@ -39,7 +39,7 @@ All positions are apparent geocentric tropical ecliptic longitudes of date, comp
 * Austin Vertex on 28 June 2025 (verify_towel_day_and_elon.py): swe.houses(jd, 30.2672, -97.7431, b'P'), latitude 30.2672° N, longitude 97.7431° W, Placidus. No elevation is passed, so the sea level default applies. The Vertex is ascmc[3].
 * Result: the Austin Vertex reached 4°20′00″ Cancer at 21:09:57.05 UTC. Jupiter reached 4°20′00″ Cancer at 21:10:21.74 UTC, 24.69 seconds later, when the Vertex stood at 4°25′12.35″ Cancer.
 * Austin LMT (scan_all_1800_coords.py): AUSTIN_LON = -97.7431, LMT_OFFSET_HOURS = AUSTIN_LON / 15 = -6.5162067 h, that is UTC minus 6h 30m 58.34s. The same script uses swe.houses(jd_ex, 30.2672, AUSTIN_LON, b'P') for the Vertex at each Jupiter crossing.
-* 28 June 1693: Jupiter reached 4°20′00″ Cancer at 10:10:03.73 UT, which is 03:39:05.39 LMT. At 04:20:00 AM LMT (10:50:58.34 UT) Jupiter stood at 4°20′23.2″ Cancer. (REPORT.md rounds the LMT offset to 6h 31m 00s and gives 10:51:00 UT; the code uses the exact offset above.)
+* 28 June 1693: Jupiter reached 4°20′00″ Cancer at 10:10:03.73 UT, which is 03:39:05.39 LMT. At 04:20:00 AM LMT (10:50:58.34 UT) Jupiter stood at 4°20′23.2″ Cancer.
 
 ## 5. Scope of the DE440s cross-validation
 
@@ -119,4 +119,3 @@ check_5_april_1174.py is new in this package. It is read-only, finds the ephe fo
 
 The .se1 files and de440s.bsp are not included; they are available from the Swiss Ephemeris and NASA JPL distributions, and the checksums identify the exact files used.
 
-Nothing in this package has been posted or uploaded.

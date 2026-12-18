@@ -1080,3 +1080,40 @@ main a:not(.btn):not(.card-link-wrap):not(.brand-link):focus-visible, .verify-st
 .page-why-42 .why-cards-cta { margin-top: 1.5rem; font-family: "Libre Franklin", "Segoe UI", system-ui, sans-serif; font-size: 0.95rem; font-weight: 600; }
 .page-why-42 .why-cards-cta a { color: #876118; }
 
+
+/* Ship gate: type-size floor (body >= 18px, captions/labels/meta >= 17px) and WCAG AA contrast >= 4.5:1 */
+html { font-size: 18px; }
+p, li, dd, td, blockquote { font-size: 18px; }
+.alcove p { font-size: 1.12rem; }
+.heirloom-quote p, .page-why-42 .adams-quote p { font-size: clamp(1.25rem, 2.1vw, 1.5rem); }
+.station-aside { font-size: 1.14rem !important; }
+.lead { font-size: clamp(1.24rem, 2.2vw, 1.44rem); }
+.site-nav a, .footer-links a, .footer-note, .footer-mark, .kicker, .card-meta, .card-foot, .stat-label, .btn, .btn-small, .copy-label,
+.station-kicker, .station-source, .station-figure span, .verify-label, .verify-strip, .verify-strip a, .walk-cue,
+.drawer-kicker, .drawer-toggle, .drawer-subhead, .file-desc, .file-name, .turabian-note, .vo-k, .vo-n,
+.crossing-step, .crossing-time, .crossing-list .coord, .crossing-list .time, .runner-list dt, .runner-list dd i, .runner-list dd small,
+.elapsed-banner .label, .elapsed-banner .mono, .mono, cite, small, .station-marker, .why-cards-cta { font-size: 18px !important; }
+.cipher-chip, .cipher-chip *, .file-actions, .file-actions a, .drawer-toggle-closed, .drawer-toggle-open, .lightbox-close { font-size: 18px !important; }
+p.kicker, p.station-kicker, p.walk-cue, p.station-source, dd, dd.coord, dd.time, li { font-size: 18px !important; }
+.turabian li { font-size: 18px; }
+.facts dd { font-size: 18px; }
+/* contrast */
+.walk-cue, .drawer-kicker, .verify-label, .vo-k, .crossing-step, .card-meta, .page-why-42 .card-meta, .station-kicker, .runner-list dt, .elapsed-banner .label { color: #6b5016 !important; }
+.footer-note, .turabian-note, .station-source, .vo-n, .file-desc, .runner-list dd i, .runner-list dd small, .station-figure span, .crossing-time { color: #4f5a4d !important; }
+details[open] .drawer-kicker { color: #6b5016 !important; }
+.turabian li::before { color: #6b5016; }
+
+
+/* Why 42 editorial art plates */
+.why-plate { margin: 0 0 2.25rem; padding: 0.6rem; background: #fdfcf9; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; border-radius: var(--radius); box-shadow: 0 10px 30px rgba(90, 70, 30, 0.07); }
+.why-plate img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: calc(var(--radius) - 4px); }
+.prose .why-plate { margin-top: 0.5rem; }
+.section-sage .why-plate { max-width: 1040px; margin-left: auto; margin-right: auto; margin-bottom: 2.5rem; }
+/* Verification index */
+.verification-index-list { margin: 0 auto 2.5rem; max-width: 1040px; }
+.verification-index-list .file-item { background: #fdfcf9; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; }
+.verification-index-list .file-name a { font-size: 18px !important; }
+.verification-index-notes { margin: 0 auto; }
+.footer-more { font-weight: 600; }
+@media (max-width: 700px) { .verification-index-list { grid-template-columns: 1fr; } }
+

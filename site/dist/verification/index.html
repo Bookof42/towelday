@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Verification Files · First Towel Day · Towel Day</title>
+  <meta name="description" content="The four Python scripts, raw JSON outputs, checksums, and notes that reproduce the First Towel Day astronomy with JPL DE441." />
+  <link rel="canonical" href="https://towelday.thebookof42.com/verification/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Towel Day · The Book of 42" />
+  <meta property="og:title" content="Verification Files · First Towel Day · Towel Day" />
+  <meta property="og:description" content="The four Python scripts, raw JSON outputs, checksums, and notes that reproduce the First Towel Day astronomy with JPL DE441." />
+  <meta property="og:url" content="https://towelday.thebookof42.com/verification/" />
+  <meta property="og:image" content="https://towelday.thebookof42.com/og/og-towel-day.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Verification Files · First Towel Day · Towel Day" />
+  <meta name="twitter:description" content="The four Python scripts, raw JSON outputs, checksums, and notes that reproduce the First Towel Day astronomy with JPL DE441." />
+  <meta name="twitter:image" content="https://towelday.thebookof42.com/og/og-towel-day.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital@0;1&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="alternate icon" href="/favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"First Towel Day verification files","description":"Python scripts, raw JSON outputs, and checksums for the First Towel Day JPL DE441 verification.","url":"https://towelday.thebookof42.com/verification/","license":"https://opensource.org/licenses/MIT"}</script>
+</head>
+<body class="page-towel-day">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="/">
+        <span class="brand-name">Towel Day</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Conservatory</a>
+        <a href="/towel-day/" aria-current="page">First Towel Day</a>
+        <a href="/why-42/">Why 42</a>
+        <a href="https://simulation.thebookof42.com/protocol/match" target="_blank" rel="noopener noreferrer">Pattern Match</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="framed-hero why-hero verification-hero">
+      <div class="container">
+        <div class="hero-center">
+          <p class="kicker">Open Science · Reproducible Astronomy</p>
+          <h1>Verification Files</h1>
+          <p class="lead">Every number on the First Towel Day page comes from these files. Download the scripts, run them on the JPL DE441 ephemeris, and compare the raw outputs yourself.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="file-grid verification-index-list">
+          
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/verify_towel_day_and_elon.py">verify_towel_day_and_elon.py</a></div>
+              <div class="file-desc">Executable Python script verifying the 25 May 2001 crossings (DE441 + Skyfield DE440s) and 28 June 2025 Austin Vertex.</div>
+            <div class="file-actions">
+              <a href="/verification/verify_towel_day_and_elon.py" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/verify_towel_day_and_elon.py" download>Download</a>
+            </div>
+          </div>
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/scan_exhaustive_420.py">scan_exhaustive_420.py</a></div>
+              <div class="file-desc">Executable 8,000-year exhaustive sweep (5000 BCE to AD 3000) across all 96,001 Sun crossings with zero prefilters.</div>
+            <div class="file-actions">
+              <a href="/verification/scan_exhaustive_420.py" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/scan_exhaustive_420.py" download>Download</a>
+            </div>
+          </div>
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/scan_all_1800_coords.py">scan_all_1800_coords.py</a></div>
+              <div class="file-desc">Executable scan of all 1,800 degree-minute coordinates across 2,898 Sun and Saturn conjunctions (AD 1 to AD 3000).</div>
+            <div class="file-actions">
+              <a href="/verification/scan_all_1800_coords.py" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/scan_all_1800_coords.py" download>Download</a>
+            </div>
+          </div>
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/check_5_april_1174.py">check_5_april_1174.py</a></div>
+              <div class="file-desc">Independent recomputation of the only other self-encoding alignment (5 April 1174 Julian, 22°41′ in 22h 41m 10.89s).</div>
+            <div class="file-actions">
+              <a href="/verification/check_5_april_1174.py" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/check_5_april_1174.py" download>Download</a>
+            </div>
+          </div>
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/towel_day_and_elon.json">towel_day_and_elon.json</a></div>
+              <div class="file-desc">Raw JSON output for First Towel Day crossings, DE440s cross-check (-0.047s delta), and 28 June 2025 Jupiter/Vertex.</div>
+            <div class="file-actions">
+              <a href="/verification/towel_day_and_elon.json" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/towel_day_and_elon.json" download>Download</a>
+            </div>
+          </div>
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/scan_420_results.json">scan_420_results.json</a></div>
+              <div class="file-desc">Raw JSON output from the 8,000-year exhaustive sweep ranking every close occurrence.</div>
+            <div class="file-actions">
+              <a href="/verification/scan_420_results.json" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/scan_420_results.json" download>Download</a>
+            </div>
+          </div>
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/q3_q4_and_jupiter_results.json">q3_q4_and_jupiter_results.json</a></div>
+              <div class="file-desc">Raw JSON output for all 1,800 coordinates, self-encoding hits, and 28 June Jupiter crossings.</div>
+            <div class="file-actions">
+              <a href="/verification/q3_q4_and_jupiter_results.json" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/q3_q4_and_jupiter_results.json" download>Download</a>
+            </div>
+          </div>
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/check_5_april_1174_output.json">check_5_april_1174_output.json</a></div>
+              <div class="file-desc">Raw JSON output confirming the 5 April 1174 (Julian) crossing times to the hundredth of a second.</div>
+            <div class="file-actions">
+              <a href="/verification/check_5_april_1174_output.json" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/check_5_april_1174_output.json" download>Download</a>
+            </div>
+          </div>
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/README.md">README.md</a></div>
+              <div class="file-desc">Full public verification package notes: ephemeris flags, DE441 headers, calendar conventions, and reproducibility steps.</div>
+            <div class="file-actions">
+              <a href="/verification/README.md" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/README.md" download>Download</a>
+            </div>
+          </div>
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/5-april-1174-configuration.md">5-april-1174-configuration.md</a></div>
+              <div class="file-desc">Complete astronomical configuration table for the 5 April 1174 (Julian) 22°41′ alignment.</div>
+            <div class="file-actions">
+              <a href="/verification/5-april-1174-configuration.md" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/5-april-1174-configuration.md" download>Download</a>
+            </div>
+          </div>
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/ephe-sha256.txt">ephe-sha256.txt</a></div>
+              <div class="file-desc">SHA-256 checksums for all 30 Swiss Ephemeris DE441 .se1 data files (5400 BCE to AD 3600).</div>
+            <div class="file-actions">
+              <a href="/verification/ephe-sha256.txt" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/ephe-sha256.txt" download>Download</a>
+            </div>
+          </div>
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/first-towel-day-420-v1.3-cards.pdf">first-towel-day-420-v1.3-cards.pdf</a></div>
+              <div class="file-desc">The six original X cards, compiled as one PDF.</div>
+            <div class="file-actions">
+              <a href="/verification/first-towel-day-420-v1.3-cards.pdf" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/first-towel-day-420-v1.3-cards.pdf" download>Download</a>
+            </div>
+          </div>
+        </div>
+        <div class="prose verification-index-notes">
+          <p>The same files, the site source, and a 30-second Quickstart are published on GitHub at <a href="https://github.com/Bookof42/towelday" target="_blank" rel="noopener noreferrer">github.com/Bookof42/towelday</a>, released under the MIT License.</p>
+          <p>Return to the <a href="/towel-day/#verification-drawer">Open Verification, Code &amp; Sources drawer</a> on the First Towel Day page for the method notes and Turabian bibliography.</p>
+        </div>
+      </div>
+    </section>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-links">
+          <a href="https://www.theconstellationstudio.com" target="_blank" rel="noopener noreferrer">The Constellation Studio</a>
+          <a href="https://the42project.org" target="_blank" rel="noopener noreferrer">The 42 Project</a>
+          <a href="https://simulation.thebookof42.com/protocol/match" target="_blank" rel="noopener noreferrer">Pattern Match</a>
+          <a href="mailto:hello@thebookof42.com">Contact Us</a>
+        </div>
+      </div>
+      <div id="constellation-footer-links" class="footer-links footer-flagship">
+        <a href="https://www.thebookof42.com/" target="_blank" rel="noopener noreferrer">The Book of 42</a>
+        <a href="https://simulation.thebookof42.com/" target="_blank" rel="noopener noreferrer">Are We in a Simulation</a>
+        <a href="https://meaningoflife.thebookof42.com/" target="_blank" rel="noopener noreferrer">The Meaning of Life</a>
+        <a href="https://dontpanic.thebookof42.com/" target="_blank" rel="noopener noreferrer">Don’t Panic</a>
+        <a href="https://the42index.com/" target="_blank" rel="noopener noreferrer">The 42 Index</a>
+        <a href="https://the420memes.com/" target="_blank" rel="noopener noreferrer">The 420 Memes</a>
+        <a href="https://explorewithpip.com/" target="_blank" rel="noopener noreferrer">Explore with Pip</a>
+        <a class="footer-more" href="https://www.theconstellationstudio.com/" target="_blank" rel="noopener noreferrer">And 100+ more →</a>
+      </div>
+      <p class="footer-note">A Human-Grok Collaboration ♥ · No paywalls, ever.</p>
+      <div class="footer-brand footer-mark">24 | 42</div>
+    </div>
+  </footer>
+
+  <div id="slide-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Slide preview">
+    <button id="slide-lightbox-close" class="lightbox-close" type="button">Close</button>
+    <img id="slide-lightbox-img" src="" alt="" />
+  </div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

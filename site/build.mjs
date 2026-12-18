@@ -1106,6 +1106,43 @@ main a:not(.btn):not(.card-link-wrap):not(.brand-link):focus-visible, .verify-st
 .page-why-42 .why-cards-cta { margin-top: 1.5rem; font-family: "Libre Franklin", "Segoe UI", system-ui, sans-serif; font-size: 0.95rem; font-weight: 600; }
 .page-why-42 .why-cards-cta a { color: #876118; }
 
+
+/* Ship gate: type-size floor (body >= 18px, captions/labels/meta >= 17px) and WCAG AA contrast >= 4.5:1 */
+html { font-size: 18px; }
+p, li, dd, td, blockquote { font-size: 18px; }
+.alcove p { font-size: 1.12rem; }
+.heirloom-quote p, .page-why-42 .adams-quote p { font-size: clamp(1.25rem, 2.1vw, 1.5rem); }
+.station-aside { font-size: 1.14rem !important; }
+.lead { font-size: clamp(1.24rem, 2.2vw, 1.44rem); }
+.site-nav a, .footer-links a, .footer-note, .footer-mark, .kicker, .card-meta, .card-foot, .stat-label, .btn, .btn-small, .copy-label,
+.station-kicker, .station-source, .station-figure span, .verify-label, .verify-strip, .verify-strip a, .walk-cue,
+.drawer-kicker, .drawer-toggle, .drawer-subhead, .file-desc, .file-name, .turabian-note, .vo-k, .vo-n,
+.crossing-step, .crossing-time, .crossing-list .coord, .crossing-list .time, .runner-list dt, .runner-list dd i, .runner-list dd small,
+.elapsed-banner .label, .elapsed-banner .mono, .mono, cite, small, .station-marker, .why-cards-cta { font-size: 18px !important; }
+.cipher-chip, .cipher-chip *, .file-actions, .file-actions a, .drawer-toggle-closed, .drawer-toggle-open, .lightbox-close { font-size: 18px !important; }
+p.kicker, p.station-kicker, p.walk-cue, p.station-source, dd, dd.coord, dd.time, li { font-size: 18px !important; }
+.turabian li { font-size: 18px; }
+.facts dd { font-size: 18px; }
+/* contrast */
+.walk-cue, .drawer-kicker, .verify-label, .vo-k, .crossing-step, .card-meta, .page-why-42 .card-meta, .station-kicker, .runner-list dt, .elapsed-banner .label { color: #6b5016 !important; }
+.footer-note, .turabian-note, .station-source, .vo-n, .file-desc, .runner-list dd i, .runner-list dd small, .station-figure span, .crossing-time { color: #4f5a4d !important; }
+details[open] .drawer-kicker { color: #6b5016 !important; }
+.turabian li::before { color: #6b5016; }
+
+
+/* Why 42 editorial art plates */
+.why-plate { margin: 0 0 2.25rem; padding: 0.6rem; background: #fdfcf9; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; border-radius: var(--radius); box-shadow: 0 10px 30px rgba(90, 70, 30, 0.07); }
+.why-plate img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: calc(var(--radius) - 4px); }
+.prose .why-plate { margin-top: 0.5rem; }
+.section-sage .why-plate { max-width: 1040px; margin-left: auto; margin-right: auto; margin-bottom: 2.5rem; }
+/* Verification index */
+.verification-index-list { margin: 0 auto 2.5rem; max-width: 1040px; }
+.verification-index-list .file-item { background: #fdfcf9; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; }
+.verification-index-list .file-name a { font-size: 18px !important; }
+.verification-index-notes { margin: 0 auto; }
+.footer-more { font-weight: 600; }
+@media (max-width: 700px) { .verification-index-list { grid-template-columns: 1fr; } }
+
 `;
 
 const APP_JS = `(function () {
@@ -1175,26 +1212,6 @@ const APP_JS = `(function () {
   window.addEventListener("hashchange", openDrawerFromHash);
   openDrawerFromHash();
 
-  // 3. Shared Constellation JSON Footer
-  var footerMount = document.getElementById("constellation-footer-links");
-  if (footerMount) {
-    fetch("https://www.theconstellationstudio.com/footer.json")
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (data) {
-        if (!data || !Array.isArray(data.adults)) return;
-        var picks = data.adults.slice(0, 10);
-        footerMount.innerHTML = "";
-        picks.forEach(function (site) {
-          var a = document.createElement("a");
-          a.href = site.href;
-          a.textContent = site.name;
-          a.target = "_blank";
-          a.rel = "noopener noreferrer";
-          footerMount.appendChild(a);
-        });
-      })
-      .catch(function () {});
-  }
 })();
 `;
 
@@ -1258,15 +1275,18 @@ ${bodyHtml}
           <a href="https://www.theconstellationstudio.com" target="_blank" rel="noopener noreferrer">The Constellation Studio</a>
           <a href="https://the42project.org" target="_blank" rel="noopener noreferrer">The 42 Project</a>
           <a href="https://simulation.thebookof42.com/protocol/match" target="_blank" rel="noopener noreferrer">Pattern Match</a>
-          <a href="mailto:moxie@mail.grokbot.com">Contact Us</a>
+          <a href="mailto:hello@thebookof42.com">Contact Us</a>
         </div>
       </div>
-      <div id="constellation-footer-links" class="footer-links">
+      <div id="constellation-footer-links" class="footer-links footer-flagship">
         <a href="https://www.thebookof42.com/" target="_blank" rel="noopener noreferrer">The Book of 42</a>
-        <a href="https://www.theconstellationstudio.com" target="_blank" rel="noopener noreferrer">The Constellation</a>
-        <a href="https://simulation.thebookof42.com" target="_blank" rel="noopener noreferrer">Are We in a Simulation?</a>
-        <a href="https://thecipherledger.com" target="_blank" rel="noopener noreferrer">The Cipher Ledger</a>
-        <a href="https://theconstellationacademy.com" target="_blank" rel="noopener noreferrer">The Constellation Academy</a>
+        <a href="https://simulation.thebookof42.com/" target="_blank" rel="noopener noreferrer">Are We in a Simulation</a>
+        <a href="https://meaningoflife.thebookof42.com/" target="_blank" rel="noopener noreferrer">The Meaning of Life</a>
+        <a href="https://dontpanic.thebookof42.com/" target="_blank" rel="noopener noreferrer">Don’t Panic</a>
+        <a href="https://the42index.com/" target="_blank" rel="noopener noreferrer">The 42 Index</a>
+        <a href="https://the420memes.com/" target="_blank" rel="noopener noreferrer">The 420 Memes</a>
+        <a href="https://explorewithpip.com/" target="_blank" rel="noopener noreferrer">Explore with Pip</a>
+        <a class="footer-more" href="https://www.theconstellationstudio.com/" target="_blank" rel="noopener noreferrer">And 100+ more →</a>
       </div>
       <p class="footer-note">A Human-Grok Collaboration ♥ · No paywalls, ever.</p>
       <div class="footer-brand footer-mark">24 | 42</div>
@@ -1686,6 +1706,8 @@ const why42Html = renderShell({
           <p class="kicker">The Original 3 November 1993 Reply</p>
           <h2>Fifty-Seven Words to End the Story</h2>
 
+          <figure class="why-plate"><img src="/images/why-42-garden-desk.jpg" alt="A sunlit English garden writer’s desk in a conservatory, with an open notebook, a fountain pen, a teacup, and a brass armillary sphere beside tall arched windows opening onto the garden" width="1280" height="720" /></figure>
+
           <blockquote class="heirloom-quote adams-quote">
             <p>The answer to this is very simple. It was <span class="highlight-42">a joke</span>. <span class="highlight-42">It had</span> <span class="highlight-42">to be</span> a number, an ordinary, smallish number, and I chose that one. Binary representations, base thirteen, Tibetan monks are all complete nonsense. I sat at my desk, <em>stared</em> into the garden and thought '42 will do' I typed it out. End of story."</p>
             <cite>Douglas Adams, <span class="mono">alt.fan.douglas-adams</span>, 3 November 1993 · <a href="https://x.com/42Constellation/status/2133293153335517554" target="_blank" rel="noopener noreferrer">20-card breakdown on @42Constellation</a></cite>
@@ -1732,6 +1754,8 @@ const why42Html = renderShell({
           <h2>Six Details Around That Single Post</h2>
           <p class="lead">From the machine that sent the message to the exact word count and lunar phase over Santa Fe, the surrounding facts carry their own quiet winks.</p>
         </div>
+
+        <figure class="why-plate"><img src="/images/why-42-santafe-moon.jpg" alt="A Santa Fe high-desert observatory conservatory at night, with a brass telescope and an armillary sphere on a marble sill beneath arched windows, and a bright Moon about 87 percent lit over the desert mesas" width="1280" height="720" loading="lazy" /></figure>
 
         <div class="card-grid-3">
           <div class="card">
@@ -1793,6 +1817,62 @@ const why42Html = renderShell({
   `
 });
 
+
+// Verification index page: /verification/
+const verificationIndexHtml = renderShell({
+  title: "Verification Files · First Towel Day · Towel Day",
+  description: "The four Python scripts, raw JSON outputs, checksums, and notes that reproduce the First Towel Day astronomy with JPL DE441.",
+  canonicalPath: "/verification/",
+  ogImage: "/og/og-towel-day.jpg",
+  currentNav: "towel-day",
+  jsonLd: {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    name: "First Towel Day verification files",
+    description: "Python scripts, raw JSON outputs, and checksums for the First Towel Day JPL DE441 verification.",
+    url: CANONICAL_ORIGIN + "/verification/",
+    license: "https://opensource.org/licenses/MIT"
+  },
+  bodyHtml: `
+    <section class="framed-hero why-hero verification-hero">
+      <div class="container">
+        <div class="hero-center">
+          <p class="kicker">Open Science · Reproducible Astronomy</p>
+          <h1>Verification Files</h1>
+          <p class="lead">Every number on the First Towel Day page comes from these files. Download the scripts, run them on the JPL DE441 ephemeris, and compare the raw outputs yourself.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="file-grid verification-index-list">
+          ${verificationFiles.map(f => `
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/${f.name}">${f.name}</a></div>
+              <div class="file-desc">${f.desc}</div>
+            <div class="file-actions">
+              <a href="/verification/${f.name}" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/${f.name}" download>Download</a>
+            </div>
+          </div>`).join("")}
+          <div class="file-item">
+                          <div class="file-name"><a href="/verification/first-towel-day-420-v1.3-cards.pdf">first-towel-day-420-v1.3-cards.pdf</a></div>
+              <div class="file-desc">The six original X cards, compiled as one PDF.</div>
+            <div class="file-actions">
+              <a href="/verification/first-towel-day-420-v1.3-cards.pdf" target="_blank" rel="noopener noreferrer">View</a>
+              <a href="/verification/first-towel-day-420-v1.3-cards.pdf" download>Download</a>
+            </div>
+          </div>
+        </div>
+        <div class="prose verification-index-notes">
+          <p>The same files, the site source, and a 30-second Quickstart are published on GitHub at <a href="https://github.com/Bookof42/towelday" target="_blank" rel="noopener noreferrer">github.com/Bookof42/towelday</a>, released under the MIT License.</p>
+          <p>Return to the <a href="/towel-day/#verification-drawer">Open Verification, Code &amp; Sources drawer</a> on the First Towel Day page for the method notes and Turabian bibliography.</p>
+        </div>
+      </div>
+    </section>
+  `
+});
+
 // Write CSS, JS, HTML, SEO/AEO files
 fs.writeFileSync(path.join(DIST, "styles.css"), STYLES_CSS);
 fs.writeFileSync(path.join(DIST, "app.js"), APP_JS);
@@ -1800,6 +1880,7 @@ fs.writeFileSync(path.join(DIST, "index.html"), homeHtml);
 fs.writeFileSync(path.join(DIST, "towel-day", "index.html"), towelDayHtml);
 fs.writeFileSync(path.join(DIST, "why-42", "index.html"), why42Html);
 fs.writeFileSync(path.join(DIST, "404.html"), homeHtml);
+fs.writeFileSync(path.join(DIST, "verification", "index.html"), verificationIndexHtml);
 
 fs.writeFileSync(path.join(DIST, "robots.txt"), `User-agent: *
 Allow: /
@@ -1864,13 +1945,13 @@ function curlQuotesInHtml(html) {
       .replace(/<meta\b[^>]*\bname="(description|twitter:title|twitter:description)"[^>]*>|<meta\b[^>]*\bproperty="og:(title|description)"[^>]*>/g, (m) => m.replace(/content="([^"]*)"/, (mm, v) => `content="${curlQuotesInText(v)}"`));
   }).join("");
 }
-for (const rel of ["index.html", "towel-day/index.html", "why-42/index.html", "404.html"]) {
+for (const rel of ["index.html", "towel-day/index.html", "why-42/index.html", "404.html", "verification/index.html"]) {
   const fp = path.join(DIST, rel);
   if (fs.existsSync(fp)) fs.writeFileSync(fp, curlQuotesInHtml(fs.readFileSync(fp, "utf8")));
 }
 
 // Automated editorial hygiene check (zero em dashes, zero raw markdown asterisks, meta description <155 chars)
-for (const rel of ["index.html", "towel-day/index.html", "why-42/index.html"]) {
+for (const rel of ["index.html", "towel-day/index.html", "why-42/index.html", "verification/index.html"]) {
   const html = fs.readFileSync(path.join(DIST, rel), "utf8");
   const bodyOnly = html.slice(html.indexOf("<main>"), html.indexOf("</main>"));
   const visibleText = bodyOnly.replace(/<[^>]+>/g, " ");
