@@ -19,7 +19,7 @@ All positions are apparent geocentric tropical ecliptic longitudes of date, comp
 * FLG_SPEED is added only for the natal chart positions in verify_towel_day_and_elon.py. Crossing searches do not use it.
 * No topocentric setting is used (no set_topo call). Positions are geocentric.
 * Data files in ../ephe/: 15 planet files (seplm54.se1 to sepl_30.se1) and 15 Moon files (semom54.se1 to semo_30.se1). Together they cover 5400 BCE to AD 3600, which includes the whole 5000 BCE to AD 3000 sweep. SHA-256 checksums are in ephe-sha256.txt.
-* **Attribution:** every one of the 30 .se1 files carries the header line "based on JPL Ephemeris DE441". The files themselves record DE441, and this package follows the files. The v1.3 carousel slide footers (Slides 2 to 5) and the v1.3 Sources & Verification note now state DE441. The three original scripts (verify_towel_day_and_elon.py, scan_exhaustive_420.py and scan_all_1800_coords.py) and the raw JSON outputs they wrote still contain their original "DE431" comment and label strings, because they are archived unmodified, byte for byte; those strings are labels only and do not change any calculation.
+* **Attribution:** every one of the 30 .se1 files carries the header line "based on JPL Ephemeris DE441". The files themselves record DE441, and this package follows the files. The scripts and the raw JSON outputs in this repository label the files "JPL DE441-based .se1". The JSON outputs were regenerated on 18 December 2026 by re-running the portable scripts on the same checksum-verified .se1 files; every computed value is identical to the v1.3 archive, and only the ephemeris label strings changed (plus the recorded wall-clock run times, which vary from run to run).
 
 ## 3. Calendar convention
 
@@ -43,7 +43,7 @@ All positions are apparent geocentric tropical ecliptic longitudes of date, comp
 
 ## 5. Scope of the DE440s cross-validation
 
-* File: /workspace/ephem/de440s.bsp (SHA-256 in ephe-sha256.txt). Its segments run from Julian Day 2396752.5 to 2506352.5, that is 26 December 1849 to 22 January 2150.
+* File: de440s.bsp from NASA JPL NAIF (SHA-256 in ephe-sha256.txt). Its segments run from Julian Day 2396752.5 to 2506352.5, that is 26 December 1849 to 22 January 2150.
 * Script: verify_towel_day_and_elon.py, section 2. Bodies: Saturn (saturn barycenter), Moon, Sun. Date: 25 May 2001 only. Targets: 4°20′00″ Gemini (Saturn, Sun) and 4°20′00″ Cancer (Moon). Skyfield apparent position, ecliptic of date, brentq xtol 1e-10 day.
 * Skyfield minus Swiss Ephemeris:
   * Saturn: +0.0375 s (07:32:06.85 against 07:32:06.79 UTC)
@@ -91,7 +91,7 @@ We therefore publish the exact coordinates, methods, code and raw outputs, so th
 
 Dependencies: Python 3, pyswisseph 2.10.03, scipy, numpy; skyfield 1.55 and de440s.bsp only for verify_towel_day_and_elon.py.
 
-The three original scripts use absolute paths: the ephemeris folder /workspace/research/towel-day-420-ephemeris/ephe, the output folder /workspace/research/towel-day-420-ephemeris/, and (for the cross-check) /workspace/ephem/de440s.bsp. They are copied here unchanged. To run them elsewhere, either recreate those paths or edit the path lines. Running them writes to the output paths, so keep a copy of the raw JSON files.
+All four scripts find their files relative to their own location, so a fresh clone runs without editing any path. The ephemeris folder is looked up in this order: `--ephe-dir DIR`, the `SE_EPHE_PATH` environment variable, `ephe/` next to the script, then `ephe/` in the parent folder. `verify_towel_day_and_elon.py` finds `de440s.bsp` through `--de440s FILE`, `DE440S_PATH`, or the same folders. Each script writes its JSON output next to itself.
 
     python3 verify_towel_day_and_elon.py
     python3 scan_exhaustive_420.py

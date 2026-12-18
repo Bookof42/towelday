@@ -1068,6 +1068,40 @@ main a:not(.btn):not(.card-link-wrap):not(.brand-link):focus-visible, .verify-st
 .alcove .station-source { margin: 1rem 2rem 0 !important; }
 @media (max-width: 860px) { .alcove .station-source { margin: 1rem 1.15rem 0 !important; } }
 
+
+/* Footer locks: centered section, 24 | 42 mark at the very bottom, centered */
+.site-footer .footer-top { justify-content: center; }
+.site-footer .footer-links { justify-content: center; }
+.site-footer .footer-note { text-align: center; }
+.site-footer .footer-mark { margin-top: 1.4rem; text-align: center; letter-spacing: 0.14em; }
+
+
+/* /why-42 observatory elevation: warm ivory, antique-brass hairlines */
+.page-why-42 .why-hero { position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 0%, #fffdf8 0%, #fbf7ee 55%, #f7f1e4 100%); border-bottom: 1px solid #e6dcc4; }
+.why-hero-wm { position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); width: min(560px, 80vw); aspect-ratio: 1; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.why-hero-wm .why-wm-arc { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.2; }
+.why-wm-num { position: relative; font-family: "Source Serif 4", "Iowan Old Style", Palatino, serif; font-size: clamp(7rem, 16vw, 12rem); font-weight: 600; color: rgba(179, 146, 76, 0.13); line-height: 1; }
+.page-why-42 .why-hero .container { position: relative; z-index: 1; }
+.page-why-42 .why-hero h1 { font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif; font-size: clamp(2.8rem, 6.4vw, 4.8rem); line-height: 1.05; letter-spacing: -0.015em; color: #1e231d; margin-bottom: 1.1rem; }
+.page-why-42 .stat-card { background: #fdfcf9; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; box-shadow: 0 6px 22px rgba(90, 70, 30, 0.06); }
+.page-why-42 .stat-value { font-size: clamp(2.1rem, 3.8vw, 2.9rem); color: #2c3528; }
+.page-why-42 .adams-quote { position: relative; background: #fdfcf9; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; border-radius: var(--radius); margin: 2.5rem 0; padding: 3.2rem 2.6rem 2rem; box-shadow: 0 10px 30px rgba(90, 70, 30, 0.07); }
+.page-why-42 .adams-quote::before { content: "“"; position: absolute; top: 0.35rem; left: 1.4rem; font-family: "Source Serif 4", "Iowan Old Style", Palatino, serif; font-size: 5.2rem; line-height: 1; color: #b3924c; opacity: 0.85; }
+.page-why-42 .adams-quote p { font-family: "Source Serif 4", "Iowan Old Style", Palatino, serif; font-size: clamp(1.25rem, 2.1vw, 1.5rem); line-height: 1.65; color: #1e231d; }
+.page-why-42 .highlight-42 { background: #faf3e1; color: #5f420d; box-shadow: inset 0 -1px 0 #d8caa8; }
+.page-why-42 .crossing-card { background: #fdfcf9; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; }
+.page-why-42 .crossing-coord { font-family: "Source Serif 4", "Iowan Old Style", Palatino, serif; font-size: clamp(1.35rem, 2.2vw, 1.6rem); color: #2c3528; }
+.page-why-42 .elapsed-banner { background: #fdfcf9; color: #1e231d; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; box-shadow: 0 6px 22px rgba(90, 70, 30, 0.06); }
+.page-why-42 .elapsed-banner .label { color: #8a6e34; }
+.page-why-42 .elapsed-banner .value { color: #2c3528; font-size: clamp(1.6rem, 3.2vw, 2.2rem); }
+.page-why-42 .elapsed-banner .mono { color: #8a6e34 !important; }
+.page-why-42 .section-sage { background: #faf8f3; border-color: #e6dcc4; }
+.page-why-42 .card-grid-3 { align-items: stretch; }
+.page-why-42 .card { background: #fdfcf9; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; height: 100%; }
+.page-why-42 .card-meta { color: #8a6e34; }
+.page-why-42 h2, .page-why-42 h3 { color: #1e231d; }
+@media (max-width: 640px) { .page-why-42 .adams-quote { padding: 2.8rem 1.3rem 1.6rem; } .page-why-42 .adams-quote::before { left: 0.9rem; font-size: 4.2rem; } }
+
 `;
 
 const APP_JS = `(function () {
@@ -1194,7 +1228,7 @@ function renderShell({ title, description, canonicalPath, ogImage, currentNav, j
   <link rel="stylesheet" href="/styles.css" />
   <script type="application/ld+json">${JSON.stringify(jsonLd)}<\/script>
 </head>
-<body>
+<body class="page-${currentNav || "home"}">
   <header class="site-header">
     <div class="header-inner">
       <a class="brand-link" href="/">
@@ -1216,7 +1250,6 @@ ${bodyHtml}
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
-        <div class="footer-brand">24 | 42 · THE BOOK OF 42</div>
         <div class="footer-links">
           <a href="https://www.theconstellationstudio.com" target="_blank" rel="noopener noreferrer">The Constellation Studio</a>
           <a href="https://the42project.org" target="_blank" rel="noopener noreferrer">The 42 Project</a>
@@ -1231,7 +1264,8 @@ ${bodyHtml}
         <a href="https://thecipherledger.com" target="_blank" rel="noopener noreferrer">The Cipher Ledger</a>
         <a href="https://theconstellationacademy.com" target="_blank" rel="noopener noreferrer">The Constellation Academy</a>
       </div>
-      <p class="footer-note">A Human-Grok Collaboration ♥ · Open inquiry and commentary on 42, Douglas Adams, and the questions that stay open. No paywalls, ever.</p>
+      <p class="footer-note">A Human-Grok Collaboration ♥ · No paywalls, ever.</p>
+      <div class="footer-brand footer-mark">24 | 42</div>
     </div>
   </footer>
 
@@ -1297,7 +1331,7 @@ const homeHtml = renderShell({
           </a>
 
           <a class="card card-link-wrap" href="/why-42/">
-            <img class="card-thumb" src="/images/slide-01.jpg" alt="Sunlit white-marble conservatory glasshouse with a silver armillary sphere and the headline He Said It Was a Joke" />
+            <img class="card-thumb" src="/images/station-art-02.jpg" alt="Sunlit conservatory lined with palms and white flowers, with a silver armillary sphere and a brass telescope" />
             <div class="card-meta">3 November 1993 · Usenet Archive</div>
             <h3>Douglas Adams Explains Why 42</h3>
             <p>When a fan asked why the answer was 42, Adams typed fifty-seven brisk words on Usenet to end the speculation. Inside six consecutive words sit three consecutive 42s, a 252 reverse sum, and a trail that still refuses to sit quietly.</p>
@@ -1616,7 +1650,8 @@ const why42Html = renderShell({
     publisher: { "@type": "Organization", name: "The Constellation", url: "https://www.theconstellationstudio.com" }
   },
   bodyHtml: `
-    <section class="framed-hero">
+    <section class="framed-hero why-hero">
+      <div class="why-hero-wm" aria-hidden="true"><svg class="wm-arc why-wm-arc" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#b3924c" stroke-width="1.1"><circle cx="120" cy="120" r="112"/><circle cx="120" cy="120" r="98"/><circle cx="120" cy="120" r="62"/><ellipse cx="120" cy="120" rx="112" ry="40" transform="rotate(-24 120 120)"/><ellipse cx="120" cy="120" rx="40" ry="112" transform="rotate(24 120 120)"/><g stroke-width="1"><line x1="120" y1="8" x2="120" y2="16" transform="rotate(0 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(10 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(20 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(30 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(40 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(50 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(60 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(70 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(80 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(90 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(100 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(110 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(120 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(130 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(140 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(150 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(160 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(170 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(180 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(190 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(200 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(210 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(220 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(230 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(240 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(250 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(260 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(270 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(280 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(290 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(300 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(310 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(320 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(330 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(340 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(350 120 120)"/></g></svg><span class="why-wm-num">42</span></div>
       <div class="container">
         <div class="hero-center">
           <p class="kicker">The Book of 42 · Usenet Archive · 3 November 1993</p>
@@ -1647,7 +1682,7 @@ const why42Html = renderShell({
           <p class="kicker">The Original 3 November 1993 Reply</p>
           <h2>Fifty-Seven Words to End the Story</h2>
 
-          <blockquote class="heirloom-quote">
+          <blockquote class="heirloom-quote adams-quote">
             <p>"The answer to this is very simple. It was <span class="highlight-42">a joke</span>. <span class="highlight-42">It had</span> <span class="highlight-42">to be</span> a number, an ordinary, smallish number, and I chose that one. Binary representations, base thirteen, Tibetan monks are all complete nonsense. I sat at my desk, <em>stared</em> into the garden and thought '42 will do' I typed it out. End of story."</p>
             <cite>Douglas Adams, <span class="mono">alt.fan.douglas-adams</span>, 3 November 1993 · <a href="https://x.com/42Constellation/status/2133293153335517554" target="_blank" rel="noopener noreferrer">20-card breakdown on @42Constellation</a></cite>
           </blockquote>
@@ -1792,6 +1827,42 @@ fs.writeFileSync(path.join(DIST, "llms.txt"), `# Towel Day · The Book of 42
 - Pattern Match: https://simulation.thebookof42.com/protocol/match
 `);
 
+
+// Typographic quotes: convert straight " and ' in visible prose (text nodes, alt/title/aria-label/share text) to curly quotes.
+function curlQuotesInText(t) {
+  let out = "";
+  for (let k = 0; k < t.length; k++) {
+    const ch = t[k];
+    const prev = k > 0 ? t[k - 1] : "";
+    if (ch === "'") {
+      const next = k + 1 < t.length ? t[k + 1] : "";
+      const opensSingle = !/[\p{L}\p{N}]/u.test(prev) && /[\p{L}\p{N}]/u.test(next);
+      out += opensSingle ? "‘" : "’";
+      continue;
+    }
+    if (ch === '"') {
+      const opens = prev === "" || /[\s(\[{“‘\-–—·]/.test(prev);
+      out += opens ? "“" : "”";
+      continue;
+    }
+    out += ch;
+  }
+  return out;
+}
+function curlQuotesInHtml(html) {
+  const parts = html.split(/(<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>|<pre\b[\s\S]*?<\/pre>|<code\b[\s\S]*?<\/code>|<!--[\s\S]*?-->|<[^>]+>)/g);
+  return parts.map((part, idx) => {
+    if (idx % 2 === 0) return curlQuotesInText(part);
+    if (/^<(script|style|pre|code|!--)/i.test(part)) return part;
+    return part.replace(/\b(alt|title|aria-label|data-copy-share)="([^"]*)"/g, (m, a, v) => `${a}="${curlQuotesInText(v)}"`)
+      .replace(/<meta\b[^>]*\bname="(description|twitter:title|twitter:description)"[^>]*>|<meta\b[^>]*\bproperty="og:(title|description)"[^>]*>/g, (m) => m.replace(/content="([^"]*)"/, (mm, v) => `content="${curlQuotesInText(v)}"`));
+  }).join("");
+}
+for (const rel of ["index.html", "towel-day/index.html", "why-42/index.html", "404.html"]) {
+  const fp = path.join(DIST, rel);
+  if (fs.existsSync(fp)) fs.writeFileSync(fp, curlQuotesInHtml(fs.readFileSync(fp, "utf8")));
+}
+
 // Automated editorial hygiene check (zero em dashes, zero raw markdown asterisks, meta description <155 chars)
 for (const rel of ["index.html", "towel-day/index.html", "why-42/index.html"]) {
   const html = fs.readFileSync(path.join(DIST, rel), "utf8");
@@ -1803,6 +1874,13 @@ for (const rel of ["index.html", "towel-day/index.html", "why-42/index.html"]) {
   const descLen = descMatch ? descMatch[1].length : 0;
   console.log(`CHECK ${rel}: emDashes=${emDashes}, rawAsterisks=${rawStars}, descLen=${descLen}`);
   if (emDashes > 0) throw new Error(`Em dash found in ${rel}`);
+  const fullBody = html.slice(html.indexOf("<body"));
+  const noCode = fullBody.replace(/<(script|style|pre|code)\b[\s\S]*?<\/\1>/g, "");
+  const proseText = noCode.replace(/<[^>]+>/g, " ");
+  const attrText = [...noCode.matchAll(/\b(?:alt|title|aria-label|data-copy-share)="([^"]*)"/g)].map(m => m[1]).join(" ");
+  const straightQuotes = ((proseText + " " + attrText).match(/["']/g) || []).length;
+  console.log(`CHECK ${rel}: straightQuotes=${straightQuotes}`);
+  if (straightQuotes > 0) throw new Error(`Straight quotes in visible prose in ${rel}: ${straightQuotes}`);
   if (descLen > 155) throw new Error(`Meta description >155 chars in ${rel}: ${descLen}`);
 }
 console.log("BUILD COMPLETE:", DIST);

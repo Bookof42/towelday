@@ -6,10 +6,48 @@ import json, os
 import swisseph as swe
 from scipy.optimize import brentq
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-EPHE = os.path.join(os.path.dirname(HERE), "ephe")
-if not os.path.isdir(EPHE):
-    EPHE = os.path.join(HERE, "ephe")
+# Portable paths: works from a fresh clone with no edits.
+# Ephemeris folder lookup order: --ephe-dir DIR, $SE_EPHE_PATH, ./ephe next to this script, ../ephe.
+import os, sys
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+
+def _opt(name):
+    if name in sys.argv:
+        i = sys.argv.index(name)
+        if i + 1 < len(sys.argv):
+            return sys.argv[i + 1]
+        sys.exit(f"{name} needs a value")
+    for a in sys.argv[1:]:
+        if a.startswith(name + "="):
+            return a.split("=", 1)[1]
+    return None
+
+def find_ephe_dir():
+    chosen = _opt("--ephe-dir") or os.environ.get("SE_EPHE_PATH")
+    if chosen:
+        p = Path(chosen).expanduser().resolve()
+        if not p.is_dir():
+            sys.exit(f"Ephemeris folder not found: {p}")
+        return p
+    for p in (HERE / "ephe", HERE.parent / "ephe"):
+        if p.is_dir() and any(p.glob("*.se1")):
+            return p
+    sys.exit("Swiss Ephemeris .se1 files not found. Put them in verification/ephe/, or pass --ephe-dir DIR, or set SE_EPHE_PATH. See README.md.")
+
+def find_de440s():
+    chosen = _opt("--de440s") or os.environ.get("DE440S_PATH")
+    if chosen:
+        p = Path(chosen).expanduser().resolve()
+        if not p.is_file():
+            sys.exit(f"de440s.bsp not found: {p}")
+        return p
+    for p in (HERE / "de440s.bsp", HERE / "ephe" / "de440s.bsp", HERE.parent / "de440s.bsp", HERE.parent / "ephe" / "de440s.bsp"):
+        if p.is_file():
+            return p
+    sys.exit("de440s.bsp not found. Put it in verification/ or verification/ephe/, or pass --de440s FILE, or set DE440S_PATH. See README.md.")
+
+EPHE = str(find_ephe_dir())
 swe.set_ephe_path(EPHE)
 FLG = swe.FLG_SWIEPH
 SIGNS = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"]
@@ -49,7 +87,7 @@ t_sun = brentq(lambda j: ad(lon(j, swe.SUN), TARGET), t_conj - 1.5, t_conj + 1.5
 t_sat = brentq(lambda j: ad(lon(j, swe.SATURN), TARGET), t_conj - 5.0, t_conj + 5.0, xtol=1e-9)
 t_moon = brentq(lambda j: ad(lon(j, swe.MOON), TARGET + 30.0), t_conj - 3.0, t_conj + 3.0, xtol=1e-9)
 
-out = {"ephemeris": f"pyswisseph {swe.version}, FLG_SWIEPH, ephe path {EPHE}",
+out = {"ephemeris": f"pyswisseph {swe.version}, FLG_SWIEPH, Swiss Ephemeris .se1 files (JPL DE441-based)",
         "sun_saturn_conjunction": {"jd_ut": t_conj, "julian": date(t_conj, swe.JUL_CAL),
                                    "proleptic_gregorian": date(t_conj, swe.GREG_CAL),
                                    "longitude": dms(lon(t_conj, swe.SUN))},

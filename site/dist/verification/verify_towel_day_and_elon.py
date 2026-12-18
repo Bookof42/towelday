@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Independent verification of First Towel Day (25 May 2001) triple 4°20' alignment
-in BOTH Swiss Ephemeris (FLG_SWIEPH, JPL DE431-derived .se1) and Skyfield (JPL DE440s),
+in BOTH Swiss Ephemeris (FLG_SWIEPH, JPL DE441-based .se1) and Skyfield (JPL DE440s),
 plus Elon Musk's natal chart (28 June 1971, 07:28 SAST, Pretoria) and 28 June 2025 4°20' Cancer check.
 """
 import json
@@ -12,7 +12,48 @@ from scipy.optimize import brentq
 from skyfield.api import load, wgs84
 from skyfield.framelib import ecliptic_frame
 
-EPHE_PATH = "/workspace/research/towel-day-420-ephemeris/ephe"
+# Portable paths: works from a fresh clone with no edits.
+# Ephemeris folder lookup order: --ephe-dir DIR, $SE_EPHE_PATH, ./ephe next to this script, ../ephe.
+import os, sys
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+
+def _opt(name):
+    if name in sys.argv:
+        i = sys.argv.index(name)
+        if i + 1 < len(sys.argv):
+            return sys.argv[i + 1]
+        sys.exit(f"{name} needs a value")
+    for a in sys.argv[1:]:
+        if a.startswith(name + "="):
+            return a.split("=", 1)[1]
+    return None
+
+def find_ephe_dir():
+    chosen = _opt("--ephe-dir") or os.environ.get("SE_EPHE_PATH")
+    if chosen:
+        p = Path(chosen).expanduser().resolve()
+        if not p.is_dir():
+            sys.exit(f"Ephemeris folder not found: {p}")
+        return p
+    for p in (HERE / "ephe", HERE.parent / "ephe"):
+        if p.is_dir() and any(p.glob("*.se1")):
+            return p
+    sys.exit("Swiss Ephemeris .se1 files not found. Put them in verification/ephe/, or pass --ephe-dir DIR, or set SE_EPHE_PATH. See README.md.")
+
+def find_de440s():
+    chosen = _opt("--de440s") or os.environ.get("DE440S_PATH")
+    if chosen:
+        p = Path(chosen).expanduser().resolve()
+        if not p.is_file():
+            sys.exit(f"de440s.bsp not found: {p}")
+        return p
+    for p in (HERE / "de440s.bsp", HERE / "ephe" / "de440s.bsp", HERE.parent / "de440s.bsp", HERE.parent / "ephe" / "de440s.bsp"):
+        if p.is_file():
+            return p
+    sys.exit("de440s.bsp not found. Put it in verification/ or verification/ephe/, or pass --de440s FILE, or set DE440S_PATH. See README.md.")
+
+EPHE_PATH = str(find_ephe_dir())
 swe.set_ephe_path(EPHE_PATH)
 
 SIGNS = [
@@ -76,7 +117,7 @@ swe_span_sec = (max(swe_jds) - min(swe_jds)) * 86400.0
 
 # --- 2. Skyfield (JPL DE440s) independent cross-check of 25 May 2001 ---
 ts = load.timescale()
-eph = load("/workspace/ephem/de440s.bsp")
+eph = load(str(find_de440s()))
 earth = eph["earth"]
 sf_bodies = {
     "Saturn": eph["saturn barycenter"],
@@ -142,7 +183,7 @@ xx_jup_at_vtx, _ = swe.calc_ut(jd_vtx_420, swe.JUPITER, swe.FLG_SWIEPH)
 out = {
     "towel_day_2001_05_25": {
         "swiss_ephemeris": {
-            "backend": f"pyswisseph {swe.version}, FLG_SWIEPH (JPL DE431-derived .se1), apparent geocentric tropical ecliptic of date",
+            "backend": f"pyswisseph {swe.version}, FLG_SWIEPH (JPL DE441-based .se1), apparent geocentric tropical ecliptic of date",
             "crossings": swe_results,
             "chronological_order": sorted(swe_results.keys(), key=lambda k: swe_results[k]["jd_ut"]),
             "elapsed_seconds": round(swe_span_sec, 3),
@@ -173,7 +214,7 @@ out = {
     }
 }
 
-with open("/workspace/research/towel-day-420-ephemeris/towel_day_and_elon.json", "w") as f:
+with open(HERE / "towel_day_and_elon.json", "w") as f:
     json.dump(out, f, indent=2)
 
 print(json.dumps(out, indent=2))

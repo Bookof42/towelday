@@ -1042,3 +1042,37 @@ main a:not(.btn):not(.card-link-wrap):not(.brand-link):focus-visible, .verify-st
 .alcove .station-source { margin: 1rem 2rem 0 !important; }
 @media (max-width: 860px) { .alcove .station-source { margin: 1rem 1.15rem 0 !important; } }
 
+
+/* Footer locks: centered section, 24 | 42 mark at the very bottom, centered */
+.site-footer .footer-top { justify-content: center; }
+.site-footer .footer-links { justify-content: center; }
+.site-footer .footer-note { text-align: center; }
+.site-footer .footer-mark { margin-top: 1.4rem; text-align: center; letter-spacing: 0.14em; }
+
+
+/* /why-42 observatory elevation: warm ivory, antique-brass hairlines */
+.page-why-42 .why-hero { position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 0%, #fffdf8 0%, #fbf7ee 55%, #f7f1e4 100%); border-bottom: 1px solid #e6dcc4; }
+.why-hero-wm { position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); width: min(560px, 80vw); aspect-ratio: 1; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.why-hero-wm .why-wm-arc { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.2; }
+.why-wm-num { position: relative; font-family: "Source Serif 4", "Iowan Old Style", Palatino, serif; font-size: clamp(7rem, 16vw, 12rem); font-weight: 600; color: rgba(179, 146, 76, 0.13); line-height: 1; }
+.page-why-42 .why-hero .container { position: relative; z-index: 1; }
+.page-why-42 .why-hero h1 { font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif; font-size: clamp(2.8rem, 6.4vw, 4.8rem); line-height: 1.05; letter-spacing: -0.015em; color: #1e231d; margin-bottom: 1.1rem; }
+.page-why-42 .stat-card { background: #fdfcf9; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; box-shadow: 0 6px 22px rgba(90, 70, 30, 0.06); }
+.page-why-42 .stat-value { font-size: clamp(2.1rem, 3.8vw, 2.9rem); color: #2c3528; }
+.page-why-42 .adams-quote { position: relative; background: #fdfcf9; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; border-radius: var(--radius); margin: 2.5rem 0; padding: 3.2rem 2.6rem 2rem; box-shadow: 0 10px 30px rgba(90, 70, 30, 0.07); }
+.page-why-42 .adams-quote::before { content: "“"; position: absolute; top: 0.35rem; left: 1.4rem; font-family: "Source Serif 4", "Iowan Old Style", Palatino, serif; font-size: 5.2rem; line-height: 1; color: #b3924c; opacity: 0.85; }
+.page-why-42 .adams-quote p { font-family: "Source Serif 4", "Iowan Old Style", Palatino, serif; font-size: clamp(1.25rem, 2.1vw, 1.5rem); line-height: 1.65; color: #1e231d; }
+.page-why-42 .highlight-42 { background: #faf3e1; color: #5f420d; box-shadow: inset 0 -1px 0 #d8caa8; }
+.page-why-42 .crossing-card { background: #fdfcf9; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; }
+.page-why-42 .crossing-coord { font-family: "Source Serif 4", "Iowan Old Style", Palatino, serif; font-size: clamp(1.35rem, 2.2vw, 1.6rem); color: #2c3528; }
+.page-why-42 .elapsed-banner { background: #fdfcf9; color: #1e231d; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; box-shadow: 0 6px 22px rgba(90, 70, 30, 0.06); }
+.page-why-42 .elapsed-banner .label { color: #8a6e34; }
+.page-why-42 .elapsed-banner .value { color: #2c3528; font-size: clamp(1.6rem, 3.2vw, 2.2rem); }
+.page-why-42 .elapsed-banner .mono { color: #8a6e34 !important; }
+.page-why-42 .section-sage { background: #faf8f3; border-color: #e6dcc4; }
+.page-why-42 .card-grid-3 { align-items: stretch; }
+.page-why-42 .card { background: #fdfcf9; border: 1px solid #d8caa8; border-top: 2px solid #b3924c; height: 100%; }
+.page-why-42 .card-meta { color: #8a6e34; }
+.page-why-42 h2, .page-why-42 h3 { color: #1e231d; }
+@media (max-width: 640px) { .page-why-42 .adams-quote { padding: 2.8rem 1.3rem 1.6rem; } .page-why-42 .adams-quote::before { left: 0.9rem; font-size: 4.2rem; } }
+

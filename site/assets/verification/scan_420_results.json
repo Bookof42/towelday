@@ -1,5 +1,5 @@
 {
-  "ephemeris": "pyswisseph 2.10.03, FLG_SWIEPH (JPL DE431-derived .se1), apparent geocentric tropical ecliptic of date",
+  "ephemeris": "pyswisseph 2.10.03, FLG_SWIEPH (JPL DE441-based .se1), apparent geocentric tropical ecliptic of date",
   "sun_crossing_counts": {
     "5000_BCE_to_AD_3000": 96001,
     "5000_BCE_to_1_BCE": 60001,
@@ -962,5 +962,5 @@
       "closest_5": []
     }
   },
-  "total_wall_seconds": 14.62
+  "total_wall_seconds": 13.88
 }

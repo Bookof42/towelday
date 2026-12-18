@@ -1,5 +1,5 @@
 {
-  "ephemeris": "pyswisseph 2.10.03, FLG_SWIEPH (JPL DE431-derived .se1), apparent geocentric tropical ecliptic of date",
+  "ephemeris": "pyswisseph 2.10.03, FLG_SWIEPH (JPL DE441-based .se1), apparent geocentric tropical ecliptic of date",
   "sun_saturn_conjunctions_AD_1_3000": 2898,
   "completeness_check": {
     "search_half_width_deg": 0.35,
@@ -168,5 +168,5 @@
       }
     ]
   },
-  "wall_seconds": 13.93
+  "wall_seconds": 13.23
 }

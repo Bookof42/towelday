@@ -1,5 +1,5 @@
 {
-  "ephemeris": "pyswisseph 2.10.03, FLG_SWIEPH, ephe path /workspace/research/towel-day-420-ephemeris/ephe",
+  "ephemeris": "pyswisseph 2.10.03, FLG_SWIEPH, Swiss Ephemeris .se1 files (JPL DE441-based)",
   "sun_saturn_conjunction": {
     "jd_ut": 2149956.9493106906,
     "julian": "1174-04-06 10:47:00.44",

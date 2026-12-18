@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 100% Exhaustive Ephemeris Verification of 4°20' Triple Crossings (Sun + Planet at 4°20' sign k,
-Moon at 4°20' sign (k+1)%12) using Swiss Ephemeris FLG_SWIEPH (JPL DE431-derived .se1 files).
+Moon at 4°20' sign (k+1)%12) using Swiss Ephemeris FLG_SWIEPH (JPL DE441-based .se1 files).
 
 Covers:
   - Task 3: Exhaustive AD 1–3000 (36,000 Sun crossings, Saturn) + Top 10 closest runner-ups
@@ -13,7 +13,48 @@ import time
 import swisseph as swe
 from scipy.optimize import brentq
 
-EPHE_PATH = "/workspace/research/towel-day-420-ephemeris/ephe"
+# Portable paths: works from a fresh clone with no edits.
+# Ephemeris folder lookup order: --ephe-dir DIR, $SE_EPHE_PATH, ./ephe next to this script, ../ephe.
+import os, sys
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+
+def _opt(name):
+    if name in sys.argv:
+        i = sys.argv.index(name)
+        if i + 1 < len(sys.argv):
+            return sys.argv[i + 1]
+        sys.exit(f"{name} needs a value")
+    for a in sys.argv[1:]:
+        if a.startswith(name + "="):
+            return a.split("=", 1)[1]
+    return None
+
+def find_ephe_dir():
+    chosen = _opt("--ephe-dir") or os.environ.get("SE_EPHE_PATH")
+    if chosen:
+        p = Path(chosen).expanduser().resolve()
+        if not p.is_dir():
+            sys.exit(f"Ephemeris folder not found: {p}")
+        return p
+    for p in (HERE / "ephe", HERE.parent / "ephe"):
+        if p.is_dir() and any(p.glob("*.se1")):
+            return p
+    sys.exit("Swiss Ephemeris .se1 files not found. Put them in verification/ephe/, or pass --ephe-dir DIR, or set SE_EPHE_PATH. See README.md.")
+
+def find_de440s():
+    chosen = _opt("--de440s") or os.environ.get("DE440S_PATH")
+    if chosen:
+        p = Path(chosen).expanduser().resolve()
+        if not p.is_file():
+            sys.exit(f"de440s.bsp not found: {p}")
+        return p
+    for p in (HERE / "de440s.bsp", HERE / "ephe" / "de440s.bsp", HERE.parent / "de440s.bsp", HERE.parent / "ephe" / "de440s.bsp"):
+        if p.is_file():
+            return p
+    sys.exit("de440s.bsp not found. Put it in verification/ or verification/ephe/, or pass --de440s FILE, or set DE440S_PATH. See README.md.")
+
+EPHE_PATH = str(find_ephe_dir())
 swe.set_ephe_path(EPHE_PATH)
 FLG = swe.FLG_SWIEPH
 
@@ -212,7 +253,7 @@ for pname, pcode in PLANETS:
     print(f"Q2 {pname:8s}: <=260.5m: {q2_results[pname]['count_le_260_5_min']}, <=261.0m: {len(matches_p)} ({time.time()-t1:.1f}s)")
 
 results = {
-    "ephemeris": f"pyswisseph {swe.version}, FLG_SWIEPH (JPL DE431-derived .se1), apparent geocentric tropical ecliptic of date",
+    "ephemeris": f"pyswisseph {swe.version}, FLG_SWIEPH (JPL DE441-based .se1), apparent geocentric tropical ecliptic of date",
     "sun_crossing_counts": {
         "5000_BCE_to_AD_3000": len(all_sun),
         "5000_BCE_to_1_BCE": len(bce_sun),
@@ -232,7 +273,7 @@ results = {
     "total_wall_seconds": round(time.time() - t0_wall, 2),
 }
 
-out_path = "/workspace/research/towel-day-420-ephemeris/scan_420_results.json"
+out_path = str(HERE / "scan_420_results.json")
 with open(out_path, "w") as f:
     json.dump(results, f, indent=2)
 print(f"Saved {out_path} in {time.time()-t0_wall:.1f}s")

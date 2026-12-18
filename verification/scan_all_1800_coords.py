@@ -14,7 +14,48 @@ import time
 import swisseph as swe
 from scipy.optimize import brentq
 
-EPHE_PATH = "/workspace/research/towel-day-420-ephemeris/ephe"
+# Portable paths: works from a fresh clone with no edits.
+# Ephemeris folder lookup order: --ephe-dir DIR, $SE_EPHE_PATH, ./ephe next to this script, ../ephe.
+import os, sys
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+
+def _opt(name):
+    if name in sys.argv:
+        i = sys.argv.index(name)
+        if i + 1 < len(sys.argv):
+            return sys.argv[i + 1]
+        sys.exit(f"{name} needs a value")
+    for a in sys.argv[1:]:
+        if a.startswith(name + "="):
+            return a.split("=", 1)[1]
+    return None
+
+def find_ephe_dir():
+    chosen = _opt("--ephe-dir") or os.environ.get("SE_EPHE_PATH")
+    if chosen:
+        p = Path(chosen).expanduser().resolve()
+        if not p.is_dir():
+            sys.exit(f"Ephemeris folder not found: {p}")
+        return p
+    for p in (HERE / "ephe", HERE.parent / "ephe"):
+        if p.is_dir() and any(p.glob("*.se1")):
+            return p
+    sys.exit("Swiss Ephemeris .se1 files not found. Put them in verification/ephe/, or pass --ephe-dir DIR, or set SE_EPHE_PATH. See README.md.")
+
+def find_de440s():
+    chosen = _opt("--de440s") or os.environ.get("DE440S_PATH")
+    if chosen:
+        p = Path(chosen).expanduser().resolve()
+        if not p.is_file():
+            sys.exit(f"de440s.bsp not found: {p}")
+        return p
+    for p in (HERE / "de440s.bsp", HERE / "ephe" / "de440s.bsp", HERE.parent / "de440s.bsp", HERE.parent / "ephe" / "de440s.bsp"):
+        if p.is_file():
+            return p
+    sys.exit("de440s.bsp not found. Put it in verification/ or verification/ephe/, or pass --de440s FILE, or set DE440S_PATH. See README.md.")
+
+EPHE_PATH = str(find_ephe_dir())
 swe.set_ephe_path(EPHE_PATH)
 FLG = swe.FLG_SWIEPH
 
@@ -224,7 +265,7 @@ for yr in range(1, 3001):
             jup_june28_arcmin.append(rec)
 
 out = {
-    "ephemeris": f"pyswisseph {swe.version}, FLG_SWIEPH (JPL DE431-derived .se1), apparent geocentric tropical ecliptic of date",
+    "ephemeris": f"pyswisseph {swe.version}, FLG_SWIEPH (JPL DE441-based .se1), apparent geocentric tropical ecliptic of date",
     "sun_saturn_conjunctions_AD_1_3000": len(conjunctions),
     "completeness_check": {
         "search_half_width_deg": 0.35,
@@ -269,7 +310,7 @@ out = {
     "wall_seconds": round(time.time() - t0_wall, 2),
 }
 
-with open("/workspace/research/towel-day-420-ephemeris/q3_q4_and_jupiter_results.json", "w") as f:
+with open(HERE / "q3_q4_and_jupiter_results.json", "w") as f:
     json.dump(out, f, indent=2)
 
 print(json.dumps({

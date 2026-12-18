@@ -1,7 +1,7 @@
 {
   "towel_day_2001_05_25": {
     "swiss_ephemeris": {
-      "backend": "pyswisseph 2.10.03, FLG_SWIEPH (JPL DE431-derived .se1), apparent geocentric tropical ecliptic of date",
+      "backend": "pyswisseph 2.10.03, FLG_SWIEPH (JPL DE441-based .se1), apparent geocentric tropical ecliptic of date",
       "crossings": {
         "Saturn": {
           "jd_ut": 2452054.813967471,
