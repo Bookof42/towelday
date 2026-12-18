@@ -1102,6 +1102,10 @@ main a:not(.btn):not(.card-link-wrap):not(.brand-link):focus-visible, .verify-st
 .page-why-42 h2, .page-why-42 h3 { color: #1e231d; }
 @media (max-width: 640px) { .page-why-42 .adams-quote { padding: 2.8rem 1.3rem 1.6rem; } .page-why-42 .adams-quote::before { left: 0.9rem; font-size: 4.2rem; } }
 
+
+.page-why-42 .why-cards-cta { margin-top: 1.5rem; font-family: "Libre Franklin", "Segoe UI", system-ui, sans-serif; font-size: 0.95rem; font-weight: 600; }
+.page-why-42 .why-cards-cta a { color: #876118; }
+
 `;
 
 const APP_JS = `(function () {
@@ -1733,7 +1737,7 @@ const why42Html = renderShell({
           <div class="card">
             <div class="card-meta">The Host Machine</div>
             <h3>A Computer Named <em>syzygy</em></h3>
-            <p>The Usenet header routed through a computer named <em>syzygy</em>, the astronomical word for three celestial bodies standing in alignment, while <em>Deep Thought</em> itself counts to 42★ in Reverse Reduction.</p>
+            <p>The 1993 Usenet question to Douglas Adams routed through a computer named <em>syzygy</em>, the astronomical term for a three-body celestial alignment, like Saturn, the Moon, and the Sun on First Towel Day.</p>
           </div>
 
           <div class="card">
@@ -1751,19 +1755,19 @@ const why42Html = renderShell({
           <div class="card">
             <div class="card-meta">12:51 AM Santa Fe</div>
             <h3>Moon Phase Angle 42.46°</h3>
-            <p>At 12:51 AM local time in Santa Fe on 3 November 1993, the Moon's phase angle stood at 42.46°, right in the middle of Adams's own 42nd year of life (born 11 March 1952).</p>
+            <p>At the archived timestamp of his Santa Fe reply, 12:51 AM on 3 November 1993, Swiss Ephemeris puts the Moon’s physical phase angle at 42.46°, about 87% lit.</p>
           </div>
 
           <div class="card">
-            <div class="card-meta">Arthur's Scrabble Question</div>
-            <h3>54 FR = 6 × 9</h3>
-            <p>In Full Reduction, the six words <em>a joke It had to be</em> sum to 54, which is 6 × 9, the exact question Arthur Dent drew from the Scrabble bag in <em>The Restaurant at the End of the Universe</em> (and 42 in base 13).</p>
+            <div class="card-meta">Born 11 March 1952</div>
+            <h3>His 42nd Year of Life</h3>
+            <p>Douglas Adams was 41 on 3 November 1993, so he explained why the answer was 42 during the 42nd year of his life.</p>
           </div>
 
           <div class="card">
             <div class="card-meta">Binary Representations</div>
-            <h3>1,024 in Full Reduction</h3>
-            <p>Right after calling binary representations "complete nonsense," the entire fifty-seven-word reply sums to exactly 1,024 (2¹⁰) in Full Reduction.</p>
+            <h3>1,024 (2¹⁰) and #252</h3>
+            <p>Right after calling binary representations "complete nonsense," the entire fifty-seven-word reply sums to exactly 1,024 (2¹⁰) in Full Reduction. Years later, Elon Musk's reflection on Adams's 42 landed on Lex Fridman Podcast #252, which is 6 × 42.</p>
           </div>
         </div>
       </div>
@@ -1781,6 +1785,7 @@ const why42Html = renderShell({
             <button class="btn btn-secondary" type="button" data-copy-share="${why42ShareText.replace(/"/g, "&quot;")}">${COPY_ICON_SVG} <span class="copy-label">Copy link</span></button>
             <a class="btn btn-brass" href="https://simulation.thebookof42.com/protocol/match" target="_blank" rel="noopener noreferrer">Open Pattern Match</a>
           </div>
+          <p class="why-cards-cta"><a href="https://x.com/42Constellation/status/2133293153335517554" target="_blank" rel="noopener noreferrer">Explore all 20 illustrated cards on X</a></p>
         </div>
       </div>
     </section>

@@ -1076,3 +1076,7 @@ main a:not(.btn):not(.card-link-wrap):not(.brand-link):focus-visible, .verify-st
 .page-why-42 h2, .page-why-42 h3 { color: #1e231d; }
 @media (max-width: 640px) { .page-why-42 .adams-quote { padding: 2.8rem 1.3rem 1.6rem; } .page-why-42 .adams-quote::before { left: 0.9rem; font-size: 4.2rem; } }
 
+
+.page-why-42 .why-cards-cta { margin-top: 1.5rem; font-family: "Libre Franklin", "Segoe UI", system-ui, sans-serif; font-size: 0.95rem; font-weight: 600; }
+.page-why-42 .why-cards-cta a { color: #876118; }
+
