@@ -1241,3 +1241,13 @@ h1, h2, h3, .alcove h2, .page-why-42 h2, .page-why-42 h3, .drawer-heading { colo
 .site-footer { background: #ffffff !important; border-top: 1px solid var(--u-line) !important; }
 .footer-mark { color: var(--u-ink) !important; }
 
+/* Audit repairs 18 Dec */
+.detail-index-grid .card { min-width: 0; }
+.detail-index-grid .card-meta { flex-wrap: wrap; }
+.detail-index-grid, .card-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .detail-index-grid, .card-grid-3 { grid-template-columns: minmax(0, 1fr); } }
+.why-hero-wm svg, .why-wm-arc { stroke: #8fa39a !important; }
+.file-name, .file-name a, .verify-strip a { word-break: normal !important; overflow-wrap: break-word !important; }
+.page-why-42 .elapsed-banner { flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.page-why-42 .elapsed-banner > div { width: 100%; text-align: center; }
+

@@ -1267,6 +1267,16 @@ h1, h2, h3, .alcove h2, .page-why-42 h2, .page-why-42 h3, .drawer-heading { colo
 .site-footer { background: #ffffff !important; border-top: 1px solid var(--u-line) !important; }
 .footer-mark { color: var(--u-ink) !important; }
 
+/* Audit repairs 18 Dec */
+.detail-index-grid .card { min-width: 0; }
+.detail-index-grid .card-meta { flex-wrap: wrap; }
+.detail-index-grid, .card-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .detail-index-grid, .card-grid-3 { grid-template-columns: minmax(0, 1fr); } }
+.why-hero-wm svg, .why-wm-arc { stroke: #8fa39a !important; }
+.file-name, .file-name a, .verify-strip a { word-break: normal !important; overflow-wrap: break-word !important; }
+.page-why-42 .elapsed-banner { flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.page-why-42 .elapsed-banner > div { width: 100%; text-align: center; }
+
 `;
 
 const APP_JS = `(function () {
@@ -1368,13 +1378,13 @@ function renderShell({ title, description, canonicalPath, ogImage, currentNav, j
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital@0;1&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap" rel="stylesheet" />
-  <link rel="icon" href="/favicon.ico?v=9" sizes="any" />
-  <link rel="icon" href="/favicon-32.png?v=9" type="image/png" sizes="32x32" />
-  <link rel="icon" href="/favicon-16.png?v=9" type="image/png" sizes="16x16" />
-  <link rel="shortcut icon" href="/favicon.ico?v=9" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9" sizes="180x180" />
-  <link rel="icon" href="/icon-192.png?v=9" type="image/png" sizes="192x192" />
-  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
+  <link rel="icon" href="/favicon-32.png?v=2" type="image/png" sizes="32x32" />
+  <link rel="icon" href="/favicon-16.png?v=2" type="image/png" sizes="16x16" />
+  <link rel="shortcut icon" href="/favicon.ico?v=2" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" sizes="180x180" />
+  <link rel="icon" href="/icon-192.png?v=2" type="image/png" sizes="192x192" />
+  <link rel="manifest" href="/site.webmanifest?v=2" />
   <link rel="stylesheet" href="/styles.css" />
   <script type="application/ld+json">${JSON.stringify(jsonLd)}<\/script>
 </head>
@@ -1470,7 +1480,7 @@ const homeHtml = renderShell({
     <section class="section">
       <div class="container">
         <div class="hero-center" style="margin-bottom: 2.25rem;">
-          <p class="kicker">Rooms in This House</p>
+          <p class="kicker">Inside the Conservatory</p>
           <h2>Two Stories Around One Joke</h2>
         </div>
 
@@ -1803,7 +1813,7 @@ const why42Html = renderShell({
   },
   bodyHtml: `
     <section class="framed-hero why-hero">
-      <div class="why-hero-wm" aria-hidden="true"><svg class="wm-arc why-wm-arc" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#b3924c" stroke-width="1.1"><circle cx="120" cy="120" r="112"/><circle cx="120" cy="120" r="98"/><circle cx="120" cy="120" r="62"/><ellipse cx="120" cy="120" rx="112" ry="40" transform="rotate(-24 120 120)"/><ellipse cx="120" cy="120" rx="40" ry="112" transform="rotate(24 120 120)"/><g stroke-width="1"><line x1="120" y1="8" x2="120" y2="16" transform="rotate(0 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(10 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(20 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(30 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(40 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(50 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(60 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(70 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(80 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(90 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(100 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(110 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(120 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(130 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(140 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(150 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(160 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(170 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(180 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(190 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(200 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(210 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(220 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(230 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(240 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(250 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(260 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(270 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(280 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(290 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(300 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(310 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(320 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(330 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(340 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(350 120 120)"/></g></svg><span class="why-wm-num">42</span></div>
+      <div class="why-hero-wm" aria-hidden="true"><svg class="wm-arc why-wm-arc" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#8fa39a" stroke-width="1.1"><circle cx="120" cy="120" r="112"/><circle cx="120" cy="120" r="98"/><circle cx="120" cy="120" r="62"/><ellipse cx="120" cy="120" rx="112" ry="40" transform="rotate(-24 120 120)"/><ellipse cx="120" cy="120" rx="40" ry="112" transform="rotate(24 120 120)"/><g stroke-width="1"><line x1="120" y1="8" x2="120" y2="16" transform="rotate(0 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(10 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(20 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(30 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(40 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(50 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(60 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(70 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(80 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(90 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(100 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(110 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(120 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(130 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(140 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(150 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(160 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(170 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(180 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(190 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(200 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(210 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(220 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(230 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(240 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(250 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(260 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(270 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(280 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(290 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(300 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(310 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(320 120 120)"/><line x1="120" y1="8" x2="120" y2="16" transform="rotate(330 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(340 120 120)"/><line x1="120" y1="8" x2="120" y2="13" transform="rotate(350 120 120)"/></g></svg><span class="why-wm-num">42</span></div>
       <div class="container">
         <div class="hero-center">
           <p class="kicker">The Book of 42 · Usenet Archive · 3 November 1993</p>
@@ -2002,12 +2012,40 @@ const verificationIndexHtml = renderShell({
 });
 
 // Write CSS, JS, HTML, SEO/AEO files
+const notFoundHtml = renderShell({
+  title: "Page Not Found · Towel Day",
+  description: "This page could not be found. Return to the Conservatory, First Towel Day, Why 42, or the Verification Files.",
+  canonicalPath: "/",
+  ogImage: "/og/og-home.jpg?v=2",
+  currentNav: "",
+  bodyHtml: `
+  <main>
+    <section class="framed-hero">
+      <div class="container">
+        <div class="hero-center">
+          <p class="kicker">404 · Page Not Found</p>
+          <h1>This Page Isn’t Here.</h1>
+          <p class="lead">The address you followed doesn’t lead anywhere in the Conservatory. The stories are still here, though.</p>
+          <div class="action-bar" style="justify-content: center; margin-top: 1.75rem;">
+            <a class="btn btn-primary" href="/">Return to the Conservatory</a>
+            <a class="btn btn-secondary" href="/towel-day/">First Towel Day</a>
+            <a class="btn btn-secondary" href="/why-42/">Why 42</a>
+            <a class="btn btn-secondary" href="/verification/">Verification Files</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+`
+}).replace('<meta name="viewport" content="width=device-width, initial-scale=1" />', '<meta name="viewport" content="width=device-width, initial-scale=1" />\n  <meta name="robots" content="noindex" />')
+  .replace(/<link rel="canonical"[^>]*>\n\s*/, "");
+
 fs.writeFileSync(path.join(DIST, "styles.css"), STYLES_CSS);
 fs.writeFileSync(path.join(DIST, "app.js"), APP_JS);
 fs.writeFileSync(path.join(DIST, "index.html"), homeHtml);
 fs.writeFileSync(path.join(DIST, "towel-day", "index.html"), towelDayHtml);
 fs.writeFileSync(path.join(DIST, "why-42", "index.html"), why42Html);
-fs.writeFileSync(path.join(DIST, "404.html"), homeHtml);
+fs.writeFileSync(path.join(DIST, "404.html"), notFoundHtml);
 fs.writeFileSync(path.join(DIST, "verification", "index.html"), verificationIndexHtml);
 
 fs.writeFileSync(path.join(DIST, "robots.txt"), `User-agent: *
@@ -2073,6 +2111,18 @@ function curlQuotesInHtml(html) {
       .replace(/<meta\b[^>]*\bname="(description|twitter:title|twitter:description)"[^>]*>|<meta\b[^>]*\bproperty="og:(title|description)"[^>]*>/g, (m) => m.replace(/content="([^"]*)"/, (mm, v) => `content="${curlQuotesInText(v)}"`));
   }).join("");
 }
+// Filename wrapping: allow breaks after underscores and hyphens only
+function wbrFilenames(html) {
+  const fix = (inner) => inner.replace(/([_-])(?=[A-Za-z0-9])/g, "$1<wbr>");
+  html = html.replace(/(<div class="file-name">)([\s\S]*?)(<\/div>)/g, (m, a, inner, c) => a + inner.replace(/>([^<]+)</g, (mm, t) => ">" + fix(t) + "<").replace(/^([^<]+)$/, (mm, t) => fix(t)) + c);
+  html = html.replace(/(<div class="verify-strip">)([\s\S]*?)(<\/div>)/g, (m, a, inner, c) => a + inner.replace(/>([^<]+)</g, (mm, t) => ">" + fix(t) + "<") + c);
+  return html;
+}
+for (const rel of ["towel-day/index.html", "verification/index.html"]) {
+  const fp = path.join(DIST, rel);
+  if (fs.existsSync(fp)) fs.writeFileSync(fp, wbrFilenames(fs.readFileSync(fp, "utf8")));
+}
+
 for (const rel of ["index.html", "towel-day/index.html", "why-42/index.html", "404.html", "verification/index.html"]) {
   const fp = path.join(DIST, rel);
   if (fs.existsSync(fp)) fs.writeFileSync(fp, curlQuotesInHtml(fs.readFileSync(fp, "utf8")));
