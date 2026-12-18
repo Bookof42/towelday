@@ -11,7 +11,7 @@ fs.mkdirSync(path.join(DIST, "why-42"), { recursive: true });
 fs.mkdirSync(path.join(DIST, "images"), { recursive: true });
 fs.mkdirSync(path.join(DIST, "og"), { recursive: true });
 fs.mkdirSync(path.join(DIST, "verification"), { recursive: true });
-for (const f of ["favicon.svg", "favicon.ico"]) fs.copyFileSync(path.join(ROOT, "assets", f), path.join(DIST, f));
+for (const f of ["favicon.ico", "favicon-32.png", "favicon-16.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest"]) fs.copyFileSync(path.join(ROOT, "assets", f), path.join(DIST, f));
 
 // Copy optimized assets & v1.3 verification files
 for (const sub of ["images", "og", "verification"]) {
@@ -1143,6 +1143,130 @@ details[open] .drawer-kicker { color: #6b5016 !important; }
 .footer-more { font-weight: 600; }
 @media (max-width: 700px) { .verification-index-list { grid-template-columns: 1fr; } }
 
+/* ===== Unified contemporary Observatory system: simulation meets physics meets observatory and beauty ===== */
+:root {
+  --bg-ivory: #f6f8f7;
+  --bg-white: #ffffff;
+  --bg-sage: #f4f6f5;
+  --bg-sage-deep: #e9eeec;
+  --green-deep: #14452f;
+  --green-mid: #1b5439;
+  --green-soft: #2a5f49;
+  --brass: #4d5b63;
+  --brass-light: #cfd8d3;
+  --ink: #11181c;
+  --ink-body: #1f292e;
+  --ink-muted: #46535a;
+  --border: #dfe5e2;
+  --shadow-soft: 0 1px 2px rgba(17, 24, 28, 0.04), 0 8px 28px rgba(17, 24, 28, 0.05);
+  --radius: 10px;
+  --u-line: #dfe5e2;
+  --u-line-strong: #cfd8d3;
+  --u-emerald: #14452f;
+  --u-ink: #11181c;
+}
+html, body { background: #f8f9fa; color: var(--u-ink); }
+
+/* Header: frosted architectural glass */
+.site-header { background: rgba(255, 255, 255, 0.78) !important; backdrop-filter: blur(12px) saturate(1.2); -webkit-backdrop-filter: blur(12px) saturate(1.2); border-bottom: 1px solid var(--u-line) !important; }
+.brand-name, .site-nav a { color: var(--u-ink); }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--u-emerald); }
+
+/* Buttons: sleek 8px architectural, no pills, no beige */
+.btn, .btn-small, .lightbox-close { border-radius: 8px !important; letter-spacing: 0.01em; }
+.btn-primary { background: var(--u-ink) !important; color: #ffffff !important; border-color: var(--u-ink) !important; }
+.btn-primary:hover { background: var(--u-emerald) !important; border-color: var(--u-emerald) !important; }
+.btn-secondary { background: #ffffff !important; color: var(--u-ink) !important; border: 1px solid var(--u-line-strong) !important; }
+.btn-secondary:hover { background: #f4f6f5 !important; border-color: #9fb0a8 !important; color: var(--u-ink) !important; }
+.btn-brass { background: #ffffff !important; color: var(--u-emerald) !important; border: 1px solid var(--u-emerald) !important; }
+.btn-brass:hover { background: #eef4f0 !important; color: #0f3726 !important; }
+.cipher-chip { border-radius: 6px !important; background: #f4f6f5 !important; border-color: var(--u-line) !important; color: var(--u-ink) !important; }
+
+/* Links: precision graphite/emerald, thin hairline */
+main a:not(.btn):not(.card-link-wrap):not(.brand-link), .verify-strip a, .footer-links a {
+  color: #14452f !important; border-bottom-color: rgba(20, 69, 47, 0.28) !important;
+}
+main a:not(.btn):not(.card-link-wrap):not(.brand-link):hover, .verify-strip a:hover, .footer-links a:hover { color: #0f3726 !important; border-bottom-color: #14452f !important; }
+
+/* Surfaces: luminous white, cool silver hairlines */
+.card, .stat-card, .alcove, .crossing-card, .file-item, .drawer, .heirloom-quote, .question-box, .why-plate, .verification-index-list .file-item,
+.page-why-42 .stat-card, .page-why-42 .card, .page-why-42 .crossing-card, .page-why-42 .adams-quote, .page-why-42 .elapsed-banner {
+  background: #ffffff !important; border-color: var(--u-line) !important; box-shadow: var(--shadow-soft) !important;
+}
+.alcove, .page-why-42 .stat-card, .page-why-42 .card, .page-why-42 .crossing-card, .page-why-42 .elapsed-banner, .verification-index-list .file-item, .why-plate { border-top: 1px solid var(--u-line) !important; }
+.crossing-card { border-top: 2px solid var(--u-emerald) !important; }
+.card-link-wrap:hover { border-color: var(--u-line-strong) !important; }
+.section-sage, .page-why-42 .section-sage { background: #f4f6f5 !important; border-color: var(--u-line) !important; }
+.framed-hero, .page-why-42 .why-hero { background: linear-gradient(180deg, #ffffff 0%, #f6f8f7 100%) !important; border-bottom: 1px solid var(--u-line) !important; }
+.hero-visual-full, .why-plate img, .card-thumb, .station-art img { border-color: var(--u-line) !important; }
+.why-plate { padding: 0.5rem; }
+
+/* Ink */
+h1, h2, h3, .alcove h2, .page-why-42 h2, .page-why-42 h3, .drawer-heading { color: var(--u-ink) !important; }
+.kicker, .card-meta, .station-kicker, .drawer-kicker, details[open] .drawer-kicker, .verify-label, .vo-k, .crossing-step, .walk-cue,
+.page-why-42 .card-meta, .elapsed-banner .label, .page-why-42 .elapsed-banner .label, .runner-list dt, .turabian li::before { color: #3f4d54 !important; }
+.footer-note, .turabian-note, .station-source, .vo-n, .file-desc, .runner-list dd i, .runner-list dd small, .station-figure span, .crossing-time { color: #46535a !important; }
+.station-figure, .runner-list dd, .facts dt, .page-why-42 .stat-value, .page-why-42 .crossing-coord, .page-why-42 .elapsed-banner .value, .vo-v, .stat-value { color: #11181c !important; }
+.highlight-42, .page-why-42 .highlight-42 { background: #e9f1ec !important; color: #0f3726 !important; box-shadow: inset 0 -1px 0 #b9cec2 !important; }
+.elapsed-banner, .page-why-42 .elapsed-banner { color: var(--u-ink) !important; }
+.elapsed-banner .mono, .page-why-42 .elapsed-banner .mono { color: #3f4d54 !important; }
+.verify-strip { background: #f8f9fa !important; border-color: var(--u-line) !important; }
+.verify-sep { color: #8a979d !important; }
+
+/* Hero telemetry strips: hairline, single line values */
+.stat-strip { gap: 0 !important; border-top: 1px solid var(--u-line-strong); border-bottom: 1px solid var(--u-line-strong); background: transparent; }
+.stat-strip .stat-card, .page-why-42 .stat-strip .stat-card { background: transparent !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; padding: 1.35rem 1rem !important; }
+.stat-strip .stat-card + .stat-card { border-left: 1px solid var(--u-line) !important; }
+.stat-value, .page-why-42 .stat-value { white-space: nowrap; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.hero-stats .stat-value { font-size: clamp(1.9rem, 3.4vw, 2.7rem) !important; }
+@media (max-width: 640px) {
+  .stat-strip { grid-template-columns: 1fr !important; }
+  .stat-strip .stat-card + .stat-card { border-left: 0 !important; border-top: 1px solid var(--u-line) !important; }
+}
+
+/* Spine */
+.observatory { background: linear-gradient(90deg, #f4f6f5 0%, #fbfcfc 18%, #ffffff 50%, #fbfcfc 82%, #f4f6f5 100%) !important; }
+.node { background: #ffffff !important; border-color: var(--u-line-strong) !important; color: var(--u-emerald) !important; }
+
+/* Drawer: clean inline Open + chevron */
+.drawer summary { background: #ffffff !important; }
+.drawer summary:hover { background: #f6f8f7 !important; }
+.drawer-toggle { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.35rem 0.2rem !important; border: 0 !important; border-radius: 0 !important; background: transparent !important; color: var(--u-emerald) !important; }
+.drawer-chevron { display: inline-flex !important; align-items: center; justify-content: center; width: auto !important; height: auto !important; border: 0 !important; border-radius: 0 !important; background: transparent !important; color: var(--u-emerald) !important; transition: transform 0.25s ease; }
+.drawer[open] .drawer-chevron { background: transparent !important; }
+.drawer-toggle-open .drawer-chevron { transform: rotate(180deg); }
+
+/* Why 42: editorial quote with vertical accent rule, no giant quote glyph */
+.page-why-42 .adams-quote::before { content: none !important; }
+.page-why-42 .adams-quote { border-left: 3px solid var(--u-emerald) !important; border-radius: 0 10px 10px 0 !important; padding: 2rem 2.4rem !important; margin: 2.25rem 0 !important; }
+.page-why-42 .adams-quote p { color: var(--u-ink) !important; }
+.why-wm-num { color: rgba(77, 91, 99, 0.10) !important; }
+
+/* Why 42: precision-instrument band */
+.precision-band { border-top: 1px solid var(--u-line-strong); border-bottom: 1px solid var(--u-line-strong); gap: 0 !important; }
+.precision-band .crossing-card { background: transparent !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+.precision-band .crossing-card + .crossing-card { border-left: 1px solid var(--u-line) !important; }
+@media (max-width: 700px) { .precision-band .crossing-card + .crossing-card { border-left: 0 !important; border-top: 1px solid var(--u-line) !important; } }
+
+/* Why 42: numbered architectural index */
+.detail-index-grid .card { border-top: 1px solid var(--u-line) !important; }
+.detail-index { font-family: "IBM Plex Mono", ui-monospace, monospace; color: var(--u-emerald); margin-right: 0.7rem; letter-spacing: 0.04em; }
+.detail-index-grid .card-meta { display: flex; align-items: baseline; }
+
+/* Footer */
+
+.alcove, .verify-overview-item { border-top: 1px solid var(--u-line) !important; background: #ffffff !important; border-color: var(--u-line) !important; }
+.verify-overview-item { border-top: 2px solid var(--u-emerald) !important; }
+.precision-band .crossing-coord { white-space: nowrap; font-size: clamp(1.05rem, 1.7vw, 1.35rem); }
+@media (max-width: 700px) { .precision-band .crossing-coord { white-space: normal; } }
+
+.spine::before { background: linear-gradient(180deg, rgba(20,69,47,0) 0%, #9fb5aa 4%, #6f8f80 50%, #9fb5aa 96%, rgba(20,69,47,0) 100%) !important; }
+.spine::after { background: repeating-linear-gradient(180deg, transparent 0 22px, rgba(111,143,128,0.35) 22px 23px) !important; }
+.alcove::before { background: #cfd8d3 !important; }
+.station-watermark svg, .station-watermark .wm-arc { stroke: #8fa39a !important; }
+.site-footer { background: #ffffff !important; border-top: 1px solid var(--u-line) !important; }
+.footer-mark { color: var(--u-ink) !important; }
+
 `;
 
 const APP_JS = `(function () {
@@ -1244,8 +1368,13 @@ function renderShell({ title, description, canonicalPath, ogImage, currentNav, j
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital@0;1&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap" rel="stylesheet" />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="alternate icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon.ico?v=9" sizes="any" />
+  <link rel="icon" href="/favicon-32.png?v=9" type="image/png" sizes="32x32" />
+  <link rel="icon" href="/favicon-16.png?v=9" type="image/png" sizes="16x16" />
+  <link rel="shortcut icon" href="/favicon.ico?v=9" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9" sizes="180x180" />
+  <link rel="icon" href="/icon-192.png?v=9" type="image/png" sizes="192x192" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="stylesheet" href="/styles.css" />
   <script type="application/ld+json">${JSON.stringify(jsonLd)}<\/script>
 </head>
@@ -1285,6 +1414,7 @@ ${bodyHtml}
         <a href="https://dontpanic.thebookof42.com/" target="_blank" rel="noopener noreferrer">Don’t Panic</a>
         <a href="https://the42index.com/" target="_blank" rel="noopener noreferrer">The 42 Index</a>
         <a href="https://the420memes.com/" target="_blank" rel="noopener noreferrer">The 420 Memes</a>
+        <a href="https://theconstellationacademy.com/" target="_blank" rel="noopener noreferrer">The Constellation Academy</a>
       <a class="footer-more" href="https://www.theconstellationstudio.com/" target="_blank" rel="noopener noreferrer">Over 100 sites →</a>
       </div>
       <p class="footer-note">A Human-Grok Collaboration ♥</p>
@@ -1574,8 +1704,7 @@ const towelDayHtml = renderShell({
               <span class="drawer-kicker">Open Science · Reproducible Astronomy · Turabian Sources</span>
               <span class="drawer-heading">Open Verification, Code &amp; Sources</span>
             </div>
-            <span class="drawer-toggle drawer-toggle-closed">Open</span><span class="drawer-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
-            <span class="drawer-toggle drawer-toggle-open">Close</span>
+            <span class="drawer-toggle drawer-toggle-closed">Open <span class="drawer-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></span><span class="drawer-toggle drawer-toggle-open">Close <span class="drawer-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></span>
           </summary>
           <div class="drawer-body">
             <div class="verify-overview">
@@ -1705,7 +1834,7 @@ const why42Html = renderShell({
           <p class="kicker">The Original 3 November 1993 Reply</p>
           <h2>Fifty-Seven Words to End the Story</h2>
 
-          <figure class="why-plate"><img src="/images/why-42-garden-desk.jpg" alt="A sunlit English garden writer’s desk in a conservatory, with an open notebook, a fountain pen, a teacup, and a brass armillary sphere beside tall arched windows opening onto the garden" width="1280" height="720" /></figure>
+          <figure class="why-plate"><img src="/images/why-42-garden-desk.jpg" alt="A sleek brushed-silver desk in a white-marble conservatory, with an open notebook and pen, beside tall windows opening onto a sunlit garden" width="1280" height="720" /></figure>
 
           <blockquote class="heirloom-quote adams-quote">
             <p>The answer to this is very simple. It was <span class="highlight-42">a joke</span>. <span class="highlight-42">It had</span> <span class="highlight-42">to be</span> a number, an ordinary, smallish number, and I chose that one. Binary representations, base thirteen, Tibetan monks are all complete nonsense. I sat at my desk, <em>stared</em> into the garden and thought '42 will do' I typed it out. End of story."</p>
@@ -1715,7 +1844,7 @@ const why42Html = renderShell({
           <p>Look closely at the six consecutive words right at the heart of his dismissal: <em>a joke</em>, <em>It had</em>, <em>to be</em>. In English Ordinal (A=1 through Z=26), each two-word pair counts to 42★ on its own.</p>
         </div>
 
-        <div class="timeline-grid">
+        <div class="timeline-grid precision-band">
           <div class="crossing-card">
             <div class="crossing-step">Pair One</div>
             <div class="crossing-body"><em>a joke</em></div>
@@ -1756,40 +1885,40 @@ const why42Html = renderShell({
 
         <figure class="why-plate"><img src="/images/why-42-santafe-moon.jpg" alt="A Santa Fe high-desert observatory conservatory at night, with a brass telescope and an armillary sphere on a marble sill beneath arched windows, and a bright Moon about 87 percent lit over the desert mesas" width="1280" height="720" loading="lazy" /></figure>
 
-        <div class="card-grid-3">
+        <div class="card-grid-3 detail-index-grid">
           <div class="card">
-            <div class="card-meta">The Host Machine</div>
+            <div class="card-meta"><span class="detail-index">01</span>The Host Machine</div>
             <h3>A Computer Named <em>syzygy</em></h3>
             <p>The 1993 Usenet question to Douglas Adams routed through a computer named <em>syzygy</em>, the astronomical term for a three-body celestial alignment, like Saturn, the Moon, and the Sun on First Towel Day.</p>
           </div>
 
           <div class="card">
-            <div class="card-meta">Word Position 42</div>
+            <div class="card-meta"><span class="detail-index">02</span>Word Position 42</div>
             <h3>The 42nd Word Is <em>stared</em></h3>
             <p>Count word by word from "The" through the fifty-seven-word reply. Word number 42 is <em>stared</em>, the exact moment Adams looked out into the garden and chose the number.</p>
           </div>
 
           <div class="card">
-            <div class="card-meta">Santa Fe, New Mexico</div>
+            <div class="card-meta"><span class="detail-index">03</span>Santa Fe, New Mexico</div>
             <h3>42★ and 111★ on the Map</h3>
             <p>Adams posted from Santa Fe, New Mexico, where <em>Santa Fe</em> counts to 42★ in Reverse Reduction and <em>New Mexico</em> counts to 111★ in English Ordinal and 42★ in Reverse Reduction.</p>
           </div>
 
           <div class="card">
-            <div class="card-meta">12:51 AM Santa Fe</div>
+            <div class="card-meta"><span class="detail-index">04</span>12:51 AM Santa Fe</div>
             <h3>Moon Phase Angle 42.46°, in His 42nd Year</h3>
             <p>At the archived timestamp of his Santa Fe reply, 12:51 AM on 3 November 1993, Swiss Ephemeris puts the Moon’s physical phase angle at 42.46°, about 87% lit.</p>
             <p>Born 11 March 1952, Douglas Adams was 41 on 3 November 1993, so he explained why the answer was 42 during the 42nd year of his life.</p>
           </div>
 
           <div class="card">
-            <div class="card-meta">Arthur’s Scrabble Question</div>
+            <div class="card-meta"><span class="detail-index">05</span>Arthur’s Scrabble Question</div>
             <h3>54 FR = 6 × 9</h3>
             <p>In Full Reduction, the six words <em>a joke It had to be</em> sum to 54, which is 6 × 9, the exact question Arthur Dent drew from the Scrabble bag in <em>The Restaurant at the End of the Universe</em> (and 42 in base 13).</p>
           </div>
 
           <div class="card">
-            <div class="card-meta">Binary Representations</div>
+            <div class="card-meta"><span class="detail-index">06</span>Binary Representations</div>
             <h3>1,024 (2¹⁰) and #252</h3>
             <p>Right after calling binary representations "complete nonsense," the entire fifty-seven-word reply sums to exactly 1,024 (2¹⁰) in Full Reduction. Years later, Elon Musk's reflection on Adams's 42 landed on Lex Fridman Podcast #252, which is 6 × 42.</p>
           </div>
