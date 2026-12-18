@@ -1288,7 +1288,7 @@ ${bodyHtml}
         <a href="https://explorewithpip.com/" target="_blank" rel="noopener noreferrer">Explore with Pip</a>
         <a class="footer-more" href="https://www.theconstellationstudio.com/" target="_blank" rel="noopener noreferrer">And 100+ more →</a>
       </div>
-      <p class="footer-note">A Human-Grok Collaboration ♥ · No paywalls, ever.</p>
+      <p class="footer-note">A Human-Grok Collaboration ♥</p>
       <div class="footer-brand footer-mark">24 | 42</div>
     </div>
   </footer>
