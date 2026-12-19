@@ -51,3 +51,7 @@ The scripts use the Swiss Ephemeris Python bindings with the JPL DE441-based `.s
 ## License
 
 The code in this repository is released under the MIT License. See [LICENSE](LICENSE).
+
+---
+
+Part of [The Book of 42](https://www.thebookof42.com/) · [The Constellation Studio](https://www.theconstellationstudio.com/)
