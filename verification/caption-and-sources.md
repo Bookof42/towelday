@@ -34,6 +34,7 @@ Calendar convention
 
 Austin coordinates
 • Austin Vertex, 28 June 2025: latitude 30.2672° N, longitude 97.7431° W, Placidus houses, no elevation set (sea level default). The Vertex reached 4°20′00″ Cancer at 21:09:57 UTC, 24.7 seconds before Jupiter reached 4°20′00″ Cancer at 21:10:22 UTC.
+• Clarified, to the hundredth of a second: at 21:09:57.05 UTC the Austin Vertex stood at 4°20′00″ Cancer and Jupiter stood at 4°19′59.77″ Cancer. At 21:10:21.74 UTC Jupiter stood at 4°20′00″ Cancer and the Austin Vertex stood at 4°25′12.35″ Cancer. A figure of “4°19′” belongs to Jupiter at the first moment, not to the Vertex.
 • Austin local mean time (LMT): longitude 97.7431° W gives UTC minus 6h 30m 58.34s.
 • 28 June 1693: Jupiter reached 4°20′00″ Cancer at 10:10:04 UTC (03:39:05 LMT). At 04:20:00 AM LMT (10:50:58 UTC), Jupiter stood at 4°20′23″ Cancer, inside the 4°20′ arcminute.
 
@@ -70,3 +71,13 @@ Empirical rarity and statistical significance
 Sources for the quoted lines
 • Lex Fridman Podcast #252, 28 December 2021, about 2:29
 • Post on X, 24 December 2025, 12:25 PM CT: https://x.com/i/status/2003894829424824683
+
+Zhou Dynasty five-planet gathering, 28 May 1059 BCE (Julian)
+• Checked by check_zhou_1059bce.py with the same pyswisseph 2.10.03, FLG_SWIEPH and ephe/ setup; output in check_zhou_1059bce_output.json.
+• At 12:00 UT on 28 May 1059 BCE (Julian): Mars 16°22′04″ Gemini, Jupiter 18°22′34″ Gemini, Mercury 18°46′34″ Gemini, Venus 22°36′56″ Gemini, Saturn 22°47′23″ Gemini.
+• Smallest arc containing all five: 6.422°, from Mars to Saturn, all five in Gemini.
+• Across 1 March to 30 June 1059 BCE (Julian), 28 May is the tightest day, followed by 29 May (6.825°) and 27 May (6.934°).
+• Historical reference: David W. Pankenier, Astrology and Cosmology in Early China: Conforming Earth to Heaven (Cambridge University Press, 2013).
+
+Related reading
+• “The Sky That Remembered the Myth · @42Constellation, 20 Dec 2026” (https://x.com/42Constellation/status/2134746165878886467)

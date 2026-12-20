@@ -1559,10 +1559,12 @@ const verificationFiles = [
   { name: "scan_exhaustive_420.py", desc: "Executable 8,000-year exhaustive sweep (5000 BCE to AD 3000) across all 96,001 Sun crossings with zero prefilters." },
   { name: "scan_all_1800_coords.py", desc: "Executable scan of all 1,800 degree-minute coordinates across 2,898 Sun and Saturn conjunctions (AD 1 to AD 3000)." },
   { name: "check_5_april_1174.py", desc: "Independent recomputation of the only other self-encoding alignment (5 April 1174 Julian, 22°41′ in 22h 41m 10.89s)." },
+  { name: "check_zhou_1059bce.py", desc: "Read-only check of the Zhou Dynasty five-planet gathering (28 May 1059 BCE Julian): all five naked-eye planets in Gemini within 6.422°, the tightest day of that spring." },
   { name: "towel_day_and_elon.json", desc: "Raw JSON output for First Towel Day crossings, DE440s cross-check (-0.047s delta), and 28 June 2025 Jupiter/Vertex." },
   { name: "scan_420_results.json", desc: "Raw JSON output from the 8,000-year exhaustive sweep ranking every close occurrence." },
   { name: "q3_q4_and_jupiter_results.json", desc: "Raw JSON output for all 1,800 coordinates, self-encoding hits, and 28 June Jupiter crossings." },
   { name: "check_5_april_1174_output.json", desc: "Raw JSON output confirming the 5 April 1174 (Julian) crossing times to the hundredth of a second." },
+  { name: "check_zhou_1059bce_output.json", desc: "Raw JSON output for the Zhou Dynasty five-planet gathering, 28 May 1059 BCE (Julian), with the spring scan." },
   { name: "README.md", desc: "Full public verification package notes: ephemeris flags, DE441 headers, calendar conventions, and reproducibility steps." },
   { name: "5-april-1174-configuration.md", desc: "Complete astronomical configuration table for the 5 April 1174 (Julian) 22°41′ alignment." },
   { name: "ephe-sha256.txt", desc: "SHA-256 checksums for all 30 Swiss Ephemeris DE441 .se1 data files (5400 BCE to AD 3600)." }
@@ -1742,7 +1744,7 @@ const towelDayHtml = renderShell({
             <div class="verify-overview">
               <div class="verify-overview-item"><span class="vo-k">Primary Engine</span><span class="vo-v">Swiss Ephemeris · <span class="mono">pyswisseph 2.10.03</span></span><span class="vo-n">All 30 <span class="mono">.se1</span> data files headed “based on JPL Ephemeris DE441”</span></div>
               <div class="verify-overview-item"><span class="vo-k">Independent Cross-Check</span><span class="vo-v">Skyfield 1.55 · NASA JPL DE440s</span><span class="vo-n">Agrees with DE441 on the 25 May 2001 span to 0.047 seconds</span></div>
-              <div class="verify-overview-item"><span class="vo-k">Open Package</span><span class="vo-v">4 scripts · 4 raw JSON outputs</span><span class="vo-n">Plus <span class="mono">README.md</span>, the 5 April 1174 configuration, and SHA-256 checksums</span></div>
+              <div class="verify-overview-item"><span class="vo-k">Open Package</span><span class="vo-v">5 scripts · 5 raw JSON outputs</span><span class="vo-n">Plus <span class="mono">README.md</span>, the 5 April 1174 configuration, and SHA-256 checksums</span></div>
             </div>
 
             
@@ -1764,6 +1766,7 @@ const towelDayHtml = renderShell({
               <li>Adams, Douglas. “Re: What Is the Question to 42?” Post to <em>alt.fan.douglas-adams</em>, Usenet, November 3, 1993.</li>
               <li>Musk, Elon. Interview by Lex Fridman. <em>Lex Fridman Podcast</em>, no. 252, December 28, 2021, ca. 2:29.</li>
               <li>Musk, Elon (@elonmusk). “The goal of SpaceX is expansion of consciousness to the stars so that we may understand what questions to ask about the answer that is the Universe.” X, December 24, 2025, 12:25 p.m. CT. <a href="https://x.com/i/status/2003894829424824683" target="_blank" rel="noopener noreferrer">https://x.com/i/status/2003894829424824683</a>.</li>
+              <li>Pankenier, David W. <em>Astrology and Cosmology in Early China: Conforming Earth to Heaven</em>. Cambridge: Cambridge University Press, 2013.</li>
               <li>Park, Robert S., William M. Folkner, James G. Williams, and Dale H. Boggs. “The JPL Planetary and Lunar Ephemerides DE440 and DE441.” <em>Astronomical Journal</em> 161, no. 3 (2021): 105.</li>
               <li>Rhodes, Brandon. <em>Skyfield: High Precision Research-Grade Positions for Planets and Earth Satellites Generator</em>. Version 1.55. Astrophysics Source Code Library, ascl:1907.024.</li>
               <li>Swiss Ephemeris. Compressed ephemeris data files (<span class="mono">sepl</span> and <span class="mono">semo</span>, blocks m54 through 30), each with the header “based on JPL Ephemeris DE441.” Astrodienst AG. Checksums in <a href="/verification/ephe-sha256.txt" target="_blank" rel="noopener noreferrer"><span class="mono">ephe-sha256.txt</span></a>.</li>
@@ -1772,8 +1775,10 @@ const towelDayHtml = renderShell({
               <li>Written in the Stars. <em>Written in the Stars</em>, Book 1. The Constellation.</li>
             </ol>
             <p class="turabian-note">Entries follow Turabian notes-bibliography style, arranged alphabetically by author. Ephemeris citations name the software release and the JPL ephemeris recorded in each data file header.</p>
+            <h3 class="drawer-subhead">Related Reading</h3>
+            <p style="font-size: 1.04rem;"><a href="https://x.com/42Constellation/status/2134746165878886467" target="_blank" rel="noopener noreferrer">The Sky That Remembered the Myth · @42Constellation, 20 Dec 2026</a></p>
 
-            <h3 class="drawer-subhead">Executable Scripts, Raw JSON Outputs, and Provenance Files (11 Files)</h3>
+            <h3 class="drawer-subhead">Executable Scripts, Raw JSON Outputs, and Provenance Files (13 Files)</h3>
             <div class="file-grid">
               ${verificationFiles.map(f => `
                 <div class="file-item">
@@ -1981,7 +1986,7 @@ const why42Html = renderShell({
 // Verification index page: /verification/
 const verificationIndexHtml = renderShell({
   title: "Verification Files · First Towel Day · Towel Day",
-  description: "The four Python scripts, raw JSON outputs, checksums, and notes that reproduce the First Towel Day astronomy with JPL DE441.",
+  description: "The five Python scripts, raw JSON outputs, checksums, and notes that reproduce the First Towel Day astronomy with JPL DE441.",
   canonicalPath: "/verification/",
   ogImage: "/og/og-towel-day.jpg?v=2",
   currentNav: "towel-day",
@@ -2027,6 +2032,7 @@ const verificationIndexHtml = renderShell({
         <div class="prose verification-index-notes">
           <p>The same files, the site source, and a 30-second Quickstart are published on GitHub at <a href="https://github.com/Bookof42/towelday" target="_blank" rel="noopener noreferrer">github.com/Bookof42/towelday</a>, released under the MIT License.</p>
           <p>Return to the <a href="/towel-day/#verification-drawer">Open Verification, Code &amp; Sources drawer</a> on the First Towel Day page for the method notes and Turabian bibliography.</p>
+          <p>Related reading: <a href="https://x.com/42Constellation/status/2134746165878886467" target="_blank" rel="noopener noreferrer">The Sky That Remembered the Myth · @42Constellation, 20 Dec 2026</a>.</p>
         </div>
       </div>
     </section>

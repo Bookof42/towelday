@@ -1,0 +1,76 @@
+{
+  "ephemeris": "pyswisseph 2.10.03, FLG_SWIEPH, Swiss Ephemeris .se1 files (JPL DE441-based)",
+  "frame": "apparent geocentric tropical ecliptic longitude of date",
+  "event": "Zhou Dynasty five-planet gathering",
+  "date": "28 May 1059 BCE (Julian), 12:00 UT",
+  "jd_ut": 1334771.0,
+  "planets": {
+    "Mars": {
+      "longitude_deg": 76.36779,
+      "formatted": "16°22′04.04″ Gemini"
+    },
+    "Jupiter": {
+      "longitude_deg": 78.376186,
+      "formatted": "18°22′34.27″ Gemini"
+    },
+    "Mercury": {
+      "longitude_deg": 78.776164,
+      "formatted": "18°46′34.19″ Gemini"
+    },
+    "Venus": {
+      "longitude_deg": 82.615673,
+      "formatted": "22°36′56.42″ Gemini"
+    },
+    "Saturn": {
+      "longitude_deg": 82.789795,
+      "formatted": "22°47′23.26″ Gemini"
+    }
+  },
+  "sun": {
+    "longitude_deg": 55.525463,
+    "formatted": "25°31′31.67″ Taurus"
+  },
+  "minimum_arc": {
+    "span_deg": 6.422005,
+    "span_deg_3dp": 6.422,
+    "from": "16°22′04.04″ Gemini",
+    "to": "22°47′23.26″ Gemini"
+  },
+  "spring_scan_1_march_to_30_june_1059_bce_julian_12ut": {
+    "days_scanned": 122,
+    "five_tightest_days": [
+      {
+        "julian_date": "28 May 1059 BCE",
+        "span_deg": 6.422,
+        "all_five_in_gemini": true
+      },
+      {
+        "julian_date": "29 May 1059 BCE",
+        "span_deg": 6.8248,
+        "all_five_in_gemini": true
+      },
+      {
+        "julian_date": "27 May 1059 BCE",
+        "span_deg": 6.9341,
+        "all_five_in_gemini": true
+      },
+      {
+        "julian_date": "30 May 1059 BCE",
+        "span_deg": 7.4012,
+        "all_five_in_gemini": true
+      },
+      {
+        "julian_date": "26 May 1059 BCE",
+        "span_deg": 7.4467,
+        "all_five_in_gemini": true
+      }
+    ]
+  },
+  "checks": {
+    "all_five_in_gemini": true,
+    "span_rounds_to_6.422_deg": true,
+    "tightest_day_of_spring_is_28_may": true
+  },
+  "all_checks_passed": true,
+  "reference": "David W. Pankenier, Astrology and Cosmology in Early China: Conforming Earth to Heaven (Cambridge: Cambridge University Press, 2013)."
+}
