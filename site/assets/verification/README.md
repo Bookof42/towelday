@@ -10,6 +10,7 @@ All positions are apparent geocentric tropical ecliptic longitudes of date, comp
 2. Exhaustive sweep, 5000 BCE to AD 3000: every occurrence of the same pattern at 4°20′, ranked by elapsed span.
 3. All 1,800 coordinates, AD 1 to AD 3000: for every degree-minute coordinate, how often the pattern occurs, and how often the elapsed span spells the coordinate itself.
 4. Jupiter at 4°20′ Cancer on 28 June, AD 1 to AD 3000, with the Austin Vertex and Austin local mean time.
+5. Zhou Dynasty five-planet gathering, 28 May 1059 BCE (Julian): the longitudes of Mercury, Venus, Mars, Jupiter and Saturn, and the smallest arc of the ecliptic containing all five.
 
 ## 2. Ephemeris, flags and data files
 
@@ -38,6 +39,7 @@ All positions are apparent geocentric tropical ecliptic longitudes of date, comp
 
 * Austin Vertex on 28 June 2025 (verify_towel_day_and_elon.py): swe.houses(jd, 30.2672, -97.7431, b'P'), latitude 30.2672° N, longitude 97.7431° W, Placidus. No elevation is passed, so the sea level default applies. The Vertex is ascmc[3].
 * Result: the Austin Vertex reached 4°20′00″ Cancer at 21:09:57.05 UTC. Jupiter reached 4°20′00″ Cancer at 21:10:21.74 UTC, 24.69 seconds later, when the Vertex stood at 4°25′12.35″ Cancer.
+* Clarification of the two moments: at 21:09:57.05 UTC the Austin Vertex stood at 4°20′00″ Cancer and Jupiter stood at 4°19′59.77″ Cancer. At 21:10:21.74 UTC Jupiter stood at 4°20′00″ Cancer and the Austin Vertex stood at 4°25′12.35″ Cancer. A figure of “4°19′” therefore belongs to Jupiter at the first moment, not to the Vertex.
 * Austin LMT (scan_all_1800_coords.py): AUSTIN_LON = -97.7431, LMT_OFFSET_HOURS = AUSTIN_LON / 15 = -6.5162067 h, that is UTC minus 6h 30m 58.34s. The same script uses swe.houses(jd_ex, 30.2672, AUSTIN_LON, b'P') for the Vertex at each Jupiter crossing.
 * 28 June 1693: Jupiter reached 4°20′00″ Cancer at 10:10:03.73 UT, which is 03:39:05.39 LMT. At 04:20:00 AM LMT (10:50:58.34 UT) Jupiter stood at 4°20′23.2″ Cancer.
 
@@ -79,6 +81,17 @@ All positions are apparent geocentric tropical ecliptic longitudes of date, comp
 * Self-encoding: |elapsed span minus (D × 60 + MM) minutes| of 60 seconds or less. Also counted at 35, 30 and 10 seconds.
 * Results within 60 seconds: 2 alignments. 5 April 1174 Julian, 22°41′ Aries and Taurus, 22h 41m 10.89s (+10.89 s). First Towel Day, 25 May 2001, 4°20′ Gemini and Cancer, 4h 20m 31.28s (+31.28 s). Within 30 seconds: 1 (1174). Within 10 seconds: 0.
 
+### 6.3 Zhou Dynasty five-planet gathering (check_zhou_1059bce.py)
+
+* Date: 28 May 1059 BCE, Julian calendar (astronomical year -1058), 12:00 UT. Positions are apparent geocentric tropical ecliptic longitudes of date, as elsewhere in this package.
+* Bodies: the five naked-eye planets, Mercury, Venus, Mars, Jupiter and Saturn.
+* Span: the smallest arc of the ecliptic that contains all five longitudes, that is 360° minus the largest gap between neighbouring planets in longitude order.
+* Result at 12:00 UT: Mars 16°22′04.04″ Gemini, Jupiter 18°22′34.27″ Gemini, Mercury 18°46′34.19″ Gemini, Venus 22°36′56.42″ Gemini, Saturn 22°47′23.26″ Gemini. All five are in Gemini. The span runs from Mars to Saturn and is 6.422005°, which rounds to 6.422°.
+* Spring scan: every day from 1 March to 30 June 1059 BCE (Julian), 122 days, at 12:00 UT. The tightest day is 28 May (6.422°), followed by 29 May (6.825°), 27 May (6.934°), 30 May (7.401°) and 26 May (7.447°).
+* The span changes through the day as the planets move: 6.678° at 00:00 UT, 6.422° at 12:00 UT, and a minimum of about 6.340° near 15:50 UT on 28 May. The figure 6.42° quoted in the related reading is the 12:00 UT value.
+* Historical reference: David W. Pankenier, *Astrology and Cosmology in Early China: Conforming Earth to Heaven* (Cambridge: Cambridge University Press, 2013).
+* The script is read-only, prints JSON to stdout, and exits with status 0 when all three checks pass (all five planets in Gemini, span rounds to 6.422°, and 28 May is the tightest day of the spring). Its printed output is stored in check_zhou_1059bce_output.json.
+
 ## 7. Empirical rarity and statistical significance
 
 An exhaustive ephemeris sweep measures empirical frequency: how many times a precisely defined configuration occurs within a defined window of years, under a defined threshold. The figures above are counts of that kind: 1 match in 8,000 years for the 4°20′ pattern, and 2 self-encoding alignments across 1,800 coordinates in 3,000 years.
@@ -91,12 +104,13 @@ We therefore publish the exact coordinates, methods, code and raw outputs, so th
 
 Dependencies: Python 3, pyswisseph 2.10.03, scipy, numpy; skyfield 1.55 and de440s.bsp only for verify_towel_day_and_elon.py.
 
-All four scripts find their files relative to their own location, so a fresh clone runs without editing any path. The ephemeris folder is looked up in this order: `--ephe-dir DIR`, the `SE_EPHE_PATH` environment variable, `ephe/` next to the script, then `ephe/` in the parent folder. `verify_towel_day_and_elon.py` finds `de440s.bsp` through `--de440s FILE`, `DE440S_PATH`, or the same folders. Each script writes its JSON output next to itself.
+All five scripts find their files relative to their own location, so a fresh clone runs without editing any path. The ephemeris folder is looked up in this order: `--ephe-dir DIR`, the `SE_EPHE_PATH` environment variable, `ephe/` next to the script, then `ephe/` in the parent folder. `verify_towel_day_and_elon.py` finds `de440s.bsp` through `--de440s FILE`, `DE440S_PATH`, or the same folders. Each script writes its JSON output next to itself.
 
     python3 verify_towel_day_and_elon.py
     python3 scan_exhaustive_420.py
     python3 scan_all_1800_coords.py
     python3 check_5_april_1174.py
+    python3 check_zhou_1059bce.py
 
 check_5_april_1174.py is new in this package. It is read-only, finds the ephe folder relative to itself, and prints the 1174 configuration as JSON.
 
@@ -109,6 +123,8 @@ check_5_april_1174.py is new in this package. It is read-only, finds the ephe fo
 | 5-april-1174-configuration.md | Full configuration of the 5 April 1174 alignment in both calendars |
 | check_5_april_1174.py | Read-only recomputation of the 1174 configuration |
 | check_5_april_1174_output.json | Output of that recomputation |
+| check_zhou_1059bce.py | Read-only check of the Zhou Dynasty five-planet gathering, 28 May 1059 BCE (Julian) |
+| check_zhou_1059bce_output.json | Output of that check |
 | verify_towel_day_and_elon.py | First Towel Day crossings, DE440s cross-check, natal chart, 2025 Jupiter and Austin Vertex |
 | scan_exhaustive_420.py | Exhaustive 4°20′ sweep, 5000 BCE to AD 3000, and the other planets in AD 1 to AD 3000 |
 | scan_all_1800_coords.py | All 1,800 coordinates, self-encoding test, and the 28 June Jupiter search |
@@ -119,3 +135,6 @@ check_5_april_1174.py is new in this package. It is read-only, finds the ephe fo
 
 The .se1 files and de440s.bsp are not included; they are available from the Swiss Ephemeris and NASA JPL distributions, and the checksums identify the exact files used.
 
+## 10. Related reading
+
+* “The Sky That Remembered the Myth · @42Constellation, 20 Dec 2026” (https://x.com/42Constellation/status/2134746165878886467)

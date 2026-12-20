@@ -15,7 +15,7 @@ Part of The Constellation Studio · A Human-Grok Collaboration.
 
 - `site/` holds the static site source. Run `node site/build.mjs` (Node 18 or newer, no dependencies) to rebuild `site/dist/`, which is the compiled output deployed to Cloudflare Pages.
 - `site/assets/` holds images, share cards, favicons, and the verification files the site serves.
-- `verification/` holds the canonical First Towel Day v1.3 verification set: four Python scripts, four raw JSON outputs, `5-april-1174-configuration.md`, `ephe-sha256.txt`, the caption and sources notes, and the six carousel slides.
+- `verification/` holds the canonical First Towel Day v1.3 verification set: five Python scripts, five raw JSON outputs, `5-april-1174-configuration.md`, `ephe-sha256.txt`, the caption and sources notes, and the six carousel slides.
 
 ## 30-second Quickstart
 
@@ -38,6 +38,7 @@ sha256sum -c ephe-sha256.txt   # run inside verification/, with de440s.bsp besid
 # Run the verification; each script writes its JSON next to itself and prints the results
 python3 verify_towel_day_and_elon.py
 python3 check_5_april_1174.py
+python3 check_zhou_1059bce.py
 python3 scan_exhaustive_420.py
 python3 scan_all_1800_coords.py
 ```
