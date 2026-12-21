@@ -4,6 +4,8 @@ First Towel Day (25 May 2001): once-in-8,000-years JPL DE441 astronomical verifi
 
 Part of The Constellation Studio · A Human-Grok Collaboration.
 
+For an audit guide that separates what the ephemeris establishes from what remains open or interpretive, and lists the commands that reproduce every table, see [METHODOLOGY.md](METHODOLOGY.md).
+
 ## Live site
 
 - Front door: https://towelday.thebookof42.com/
@@ -15,7 +17,7 @@ Part of The Constellation Studio · A Human-Grok Collaboration.
 
 - `site/` holds the static site source. Run `node site/build.mjs` (Node 18 or newer, no dependencies) to rebuild `site/dist/`, which is the compiled output deployed to Cloudflare Pages.
 - `site/assets/` holds images, share cards, favicons, and the verification files the site serves.
-- `verification/` holds the canonical First Towel Day v1.3 verification set plus the look-elsewhere sensitivity script: six Python scripts (the five v1.3 scripts plus `look_elsewhere_sensitivity.py`), their raw JSON outputs (including `verification/results/`), `5-april-1174-configuration.md`, `ephe-sha256.txt`, the caption and sources notes, and the six carousel slides.
+- `verification/` holds the canonical First Towel Day v1.3 verification set plus the look-elsewhere sensitivity script and the body-frequency and ΔT checks: eight Python scripts (the five v1.3 scripts, `look_elsewhere_sensitivity.py`, `analyze_body_frequencies.py`, and `check_delta_t_sensitivity.py`), their raw JSON outputs (including `verification/results/`), `5-april-1174-configuration.md`, `ephe-sha256.txt`, the caption and sources notes, and the six carousel slides.
 
 ## Quickstart
 
@@ -41,6 +43,8 @@ python3 scan_exhaustive_420.py         # First Towel Day 8,000-year sweep (5000 
 python3 scan_all_1800_coords.py        # First Towel Day AD 1–3000 all-1,800-marks baseline (102 hits)
 python3 check_zhou_1059bce.py          # Separate companion inquiry: May 1059 BCE Zhou Dynasty five-planet gathering (6.42° span)
 python3 check_5_april_1174.py          # Separate companion check: 5 April 1174 historical configuration
+python3 analyze_body_frequencies.py    # Body frequencies, descriptive comparisons, and span distribution (reads results JSON only)
+python3 check_delta_t_sensitivity.py   # ΔT sensitivity of the five 4h 20m XXs elapsed spans (needs pyswisseph, not the .se1 files)
 ```
 
 If you keep the ephemeris files somewhere else, pass `--ephe-dir /path/to/ephe` (and `--de440s /path/to/de440s.bsp`), or set `SE_EPHE_PATH` and `DE440S_PATH`. The two long sweeps take about 15 seconds each. `de440s.bsp` is only needed by `verify_towel_day_and_elon.py`, for the independent Skyfield DE440s cross-check.
@@ -73,6 +77,8 @@ Whereas `scan_exhaustive_420.py` and `scan_all_1800_coords.py` run the original 
 Over the full 8,000 years, three bodies cross 4°20′ in 4 h 20 m XX s five times when signs and order are ignored. Only one of those five, 25 May 2001, has the adjacent-sign geometry, and it is the Sun, Moon, and Saturn alignment of the First Towel Day. Even allowing any three of the nine bodies, that geometry at 4°20′ in 4 h 20 m XX s occurs once in 8,000 years.
 
 **Search completeness and body-frequency baseline (799 comparable events):** The unconstrained row searches all 84 unordered triplets (`C(9, 3)`) of the nine bodies across all 12 zodiac signs in any order, with the narrow clock window defined as `260.0 ≤ span < 261.0` min (`4 h 20 m 00.00 s` through `4 h 20 m 59.99 s`). Across all 799 comparable `4°20′` hits within 4 h 21 min in `headline_8000yr_420_4h20m.json`, the Moon appears in **770 / 799 (96.4%)**, Moon + Mercury in **406 / 799 (50.8%)**, Moon + Venus in **401 / 799 (50.2%)**, Moon + Sun in **322 / 799 (40.3%)**, and Saturn in **35 / 799 (4.4%)**. Both the Moon’s presence in all five `4 h 20 m XX s` hits and the Moon + Venus pairing in the four earlier hits (~19% binomial probability for 4 or more of 5 at `p = 0.502`) are therefore consistent with normal fast-body orbital frequencies, whereas Saturn’s presence in the lone adjacent-sign conjunction on 25 May 2001 is the rare slow-planet outlier.
+
+The full body, pair, and triplet frequencies, the descriptive binomial and hypergeometric comparisons, and the 1-minute elapsed-span distribution are in [verification/results/body_frequency_analysis.json](verification/results/body_frequency_analysis.json), and the ΔT sensitivity of the five elapsed spans is in [verification/results/delta_t_sensitivity.json](verification/results/delta_t_sensitivity.json). These comparisons are descriptive approximations, not formal significance tests, and the body participation rates are conditional frequencies that should not be multiplied by other conditions to form a composite probability. See [METHODOLOGY.md](METHODOLOGY.md).
 
 ```bash
 cd verification

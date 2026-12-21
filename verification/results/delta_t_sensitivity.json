@@ -1,0 +1,290 @@
+{
+  "analysis": "Delta T (TT - UT) sensitivity of the elapsed spans of the five exact 4h 20m XXs events at 4 degrees 20 minutes",
+  "source_file": "verification/results/headline_8000yr_420_4h20m.json",
+  "library": "pyswisseph 2.10.03; Delta T from swe.deltat (Swiss Ephemeris default Delta T model)",
+  "time_scales": {
+    "TT": "Terrestrial Time, the uniform time argument of the ephemeris; crossing instants are fixed in TT.",
+    "UT": "Universal Time, the rotating-Earth clock used for the published timestamps.",
+    "delta_t": "Delta T = TT - UT.",
+    "relation": "span_UT = span_TT - (Delta T_last - Delta T_first)"
+  },
+  "time_string_precision_note": "The listed UT strings are rounded to 0.01 s, so spans recomputed from them can differ from the published spans by up to about 0.02 s. The published spans come from full-precision Julian Days.",
+  "events": [
+    {
+      "date": "4445 BCE",
+      "first_crossing_ut": "4445 BCE-07-20 13:42:04.34 UT (Jul)",
+      "last_crossing_ut": "4445 BCE-07-20 18:02:10.23 UT (Jul)",
+      "bodies_in_time_order": [
+        "Venus",
+        "Mercury",
+        "Moon"
+      ],
+      "signs_in_time_order": [
+        "Leo",
+        "Cancer",
+        "Libra"
+      ],
+      "role_pattern": false,
+      "published_span": "4h 20m 05.89s",
+      "published_span_s": 15605.892,
+      "span_from_listed_ut_strings_s": 15605.89,
+      "delta_t_at_first_crossing_s": 127021.665875,
+      "delta_t_at_last_crossing_s": 127021.645754,
+      "delta_t_drift_over_window_s": -0.020121141,
+      "delta_t_drift_over_window_ms": -20.121141,
+      "abs_delta_t_drift_ms": 20.121141,
+      "elapsed_span_tt_s": 15605.86988,
+      "ut_span_minus_tt_span_ms": 20.121141,
+      "illustrative_delta_t_uncertainty_bound_s": 1800.0,
+      "constant_shift_tests": [
+        {
+          "delta_t_shift_s": -1800.0,
+          "ut_timestamps_shift_s": [
+            1800.002322,
+            1800.002321,
+            1800.002321
+          ],
+          "elapsed_span_ut_s": 15605.89,
+          "elapsed_span_change_s": -1.257e-06,
+          "max_tt_crossing_instant_change_ms": 0.0
+        },
+        {
+          "delta_t_shift_s": 1800.0,
+          "ut_timestamps_shift_s": [
+            -1800.002321,
+            -1800.002322,
+            -1800.002321
+          ],
+          "elapsed_span_ut_s": 15605.890001,
+          "elapsed_span_change_s": 0.0,
+          "max_tt_crossing_instant_change_ms": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2935 BCE",
+      "first_crossing_ut": "2935 BCE-05-29 12:25:50.55 UT (Jul)",
+      "last_crossing_ut": "2935 BCE-05-29 16:45:59.81 UT (Jul)",
+      "bodies_in_time_order": [
+        "Moon",
+        "Mercury",
+        "Venus"
+      ],
+      "signs_in_time_order": [
+        "Taurus",
+        "Gemini",
+        "Aries"
+      ],
+      "role_pattern": false,
+      "published_span": "4h 20m 09.26s",
+      "published_span_s": 15609.264,
+      "span_from_listed_ut_strings_s": 15609.26,
+      "delta_t_at_first_crossing_s": 72987.244132,
+      "delta_t_at_last_crossing_s": 72987.228854,
+      "delta_t_drift_over_window_s": -0.015277775,
+      "delta_t_drift_over_window_ms": -15.277775,
+      "abs_delta_t_drift_ms": 15.277775,
+      "elapsed_span_tt_s": 15609.244726,
+      "ut_span_minus_tt_span_ms": 15.277775,
+      "illustrative_delta_t_uncertainty_bound_s": 900.0,
+      "constant_shift_tests": [
+        {
+          "delta_t_shift_s": -900.0,
+          "ut_timestamps_shift_s": [
+            900.000882,
+            900.000882,
+            900.000882
+          ],
+          "elapsed_span_ut_s": 15609.260004,
+          "elapsed_span_change_s": 0.0,
+          "max_tt_crossing_instant_change_ms": 0.0
+        },
+        {
+          "delta_t_shift_s": 900.0,
+          "ut_timestamps_shift_s": [
+            -900.000882,
+            -900.000872,
+            -900.000882
+          ],
+          "elapsed_span_ut_s": 15609.260004,
+          "elapsed_span_change_s": 0.0,
+          "max_tt_crossing_instant_change_ms": 0.0
+        }
+      ]
+    },
+    {
+      "date": "1450 BCE",
+      "first_crossing_ut": "1450 BCE-09-10 15:52:12.67 UT (Jul)",
+      "last_crossing_ut": "1450 BCE-09-10 20:12:39.20 UT (Jul)",
+      "bodies_in_time_order": [
+        "Venus",
+        "Sun",
+        "Moon"
+      ],
+      "signs_in_time_order": [
+        "Leo",
+        "Virgo",
+        "Gemini"
+      ],
+      "role_pattern": false,
+      "published_span": "4h 20m 26.53s",
+      "published_span_s": 15626.532,
+      "span_from_listed_ut_strings_s": 15626.53,
+      "delta_t_at_first_crossing_s": 34270.606046,
+      "delta_t_at_last_crossing_s": 34270.595525,
+      "delta_t_drift_over_window_s": -0.010520585,
+      "delta_t_drift_over_window_ms": -10.520585,
+      "abs_delta_t_drift_ms": 10.520585,
+      "elapsed_span_tt_s": 15626.519486,
+      "ut_span_minus_tt_span_ms": 10.520585,
+      "illustrative_delta_t_uncertainty_bound_s": 300.0,
+      "constant_shift_tests": [
+        {
+          "delta_t_shift_s": -300.0,
+          "ut_timestamps_shift_s": [
+            300.000203,
+            300.000203,
+            300.000203
+          ],
+          "elapsed_span_ut_s": 15626.530007,
+          "elapsed_span_change_s": 0.0,
+          "max_tt_crossing_instant_change_ms": 0.0
+        },
+        {
+          "delta_t_shift_s": 300.0,
+          "ut_timestamps_shift_s": [
+            -300.000203,
+            -300.000203,
+            -300.000203
+          ],
+          "elapsed_span_ut_s": 15626.530007,
+          "elapsed_span_change_s": 0.0,
+          "max_tt_crossing_instant_change_ms": 0.0
+        }
+      ]
+    },
+    {
+      "date": "AD 1208",
+      "first_crossing_ut": "AD 1208-10-14 02:18:27.16 UT (Jul)",
+      "last_crossing_ut": "AD 1208-10-14 06:39:11.38 UT (Jul)",
+      "bodies_in_time_order": [
+        "Uranus",
+        "Venus",
+        "Moon"
+      ],
+      "signs_in_time_order": [
+        "Virgo",
+        "Libra",
+        "Sagittarius"
+      ],
+      "role_pattern": false,
+      "published_span": "4h 20m 44.22s",
+      "published_span_s": 15644.226,
+      "span_from_listed_ut_strings_s": 15644.22,
+      "delta_t_at_first_crossing_s": 784.03154,
+      "delta_t_at_last_crossing_s": 784.030536,
+      "delta_t_drift_over_window_s": -0.001004099,
+      "delta_t_drift_over_window_ms": -1.004099,
+      "abs_delta_t_drift_ms": 1.004099,
+      "elapsed_span_tt_s": 15644.218989,
+      "ut_span_minus_tt_span_ms": 1.004099,
+      "illustrative_delta_t_uncertainty_bound_s": 30.0,
+      "constant_shift_tests": [
+        {
+          "delta_t_shift_s": -30.0,
+          "ut_timestamps_shift_s": [
+            29.999998,
+            29.999998,
+            29.999998
+          ],
+          "elapsed_span_ut_s": 15644.219993,
+          "elapsed_span_change_s": 0.0,
+          "max_tt_crossing_instant_change_ms": 0.0
+        },
+        {
+          "delta_t_shift_s": 30.0,
+          "ut_timestamps_shift_s": [
+            -29.999998,
+            -29.999998,
+            -29.999998
+          ],
+          "elapsed_span_ut_s": 15644.219993,
+          "elapsed_span_change_s": 0.0,
+          "max_tt_crossing_instant_change_ms": 0.0
+        }
+      ]
+    },
+    {
+      "date": "AD 2001",
+      "first_crossing_ut": "AD 2001-05-25 07:32:06.79 UT (Greg)",
+      "last_crossing_ut": "AD 2001-05-25 11:52:38.07 UT (Greg)",
+      "bodies_in_time_order": [
+        "Saturn",
+        "Moon",
+        "Sun"
+      ],
+      "signs_in_time_order": [
+        "Gemini",
+        "Cancer",
+        "Gemini"
+      ],
+      "role_pattern": true,
+      "published_span": "4h 20m 31.28s",
+      "published_span_s": 15631.284,
+      "span_from_listed_ut_strings_s": 15631.28,
+      "delta_t_at_first_crossing_s": 64.178256,
+      "delta_t_at_last_crossing_s": 64.178361,
+      "delta_t_drift_over_window_s": 0.000105015,
+      "delta_t_drift_over_window_ms": 0.105015,
+      "abs_delta_t_drift_ms": 0.105015,
+      "elapsed_span_tt_s": 15631.280076,
+      "ut_span_minus_tt_span_ms": -0.105015,
+      "illustrative_delta_t_uncertainty_bound_s": 0.1,
+      "constant_shift_tests": [
+        {
+          "delta_t_shift_s": -0.1,
+          "ut_timestamps_shift_s": [
+            0.099979,
+            0.10002,
+            0.10002
+          ],
+          "elapsed_span_ut_s": 15631.280011,
+          "elapsed_span_change_s": 4.0233e-05,
+          "max_tt_crossing_instant_change_ms": 0.0
+        },
+        {
+          "delta_t_shift_s": 0.1,
+          "ut_timestamps_shift_s": [
+            -0.10002,
+            -0.099979,
+            -0.099979
+          ],
+          "elapsed_span_ut_s": 15631.280011,
+          "elapsed_span_change_s": 4.0233e-05,
+          "max_tt_crossing_instant_change_ms": 0.0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "max_abs_delta_t_drift_over_any_window_ms": 20.121141,
+    "max_abs_elapsed_span_change_under_constant_delta_t_shift_s": 4.0233e-05,
+    "max_tt_crossing_instant_change_under_constant_delta_t_shift_ms": 0.0,
+    "narrow_window_margin": "The narrow window 4h 20m 00s to 4h 20m 59.99s is 60 s wide; the five spans lie between 4h 20m 05.89s and 4h 20m 44.22s, at least 5.89 s from either edge.",
+    "conclusion": "Across every 4h 20m window, Delta T drifts by at most 20.121 ms (4445 BCE), so the UT elapsed span and the TT elapsed span differ by at most that amount, far below the 0.01 s precision of the published times and far below the smallest margin (5.89 s) between any of the five spans and the edge of the 60 s narrow window. Under a constant shift of Delta T by the illustrative uncertainty bounds, the elapsed span changes by at most 0.000040 s, and the TT crossing instants change by 0.000 ms. Only the absolute UT wall-clock time of an ancient crossing carries the historical Delta T uncertainty, and the narrow test uses elapsed spans, not absolute wall-clock times."
+  },
+  "de440s_cross_check_25_may_2001": {
+    "source_file": "verification/towel_day_and_elon.json",
+    "swiss_ephemeris_backend": "pyswisseph 2.10.03, FLG_SWIEPH (JPL DE441-based .se1), apparent geocentric tropical ecliptic of date",
+    "skyfield_backend": "Skyfield 1.55, NASA JPL DE440s, apparent geocentric ecliptic of date",
+    "crossing_diff_skyfield_minus_swe_s": {
+      "Saturn": 0.037457,
+      "Moon": -0.028606,
+      "Sun": -0.009736
+    },
+    "swiss_ephemeris_elapsed": "4h 20m 31.28s",
+    "skyfield_de440s_elapsed": "4h 20m 31.24s",
+    "elapsed_span_diff_skyfield_minus_swe_s": -0.047,
+    "note": "Both computations stay inside 4h 20m XXs. The Skyfield cross-check covers 25 May 2001 only."
+  }
+}

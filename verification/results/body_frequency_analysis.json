@@ -1,0 +1,996 @@
+{
+  "analysis": "Body frequencies, statistical baselines, and elapsed-span distribution for the 8,000-year headline test at 4 degrees 20 minutes",
+  "source_file": "verification/results/headline_8000yr_420_4h20m.json",
+  "source_fields": [
+    "all_any3_hits_span_le_261_5000BCE_AD3000",
+    "headline_5000BCE_AD3000.any_3_of_9_any_signs_any_order"
+  ],
+  "search_space": {
+    "range": "5000 BCE to AD 3000 (5000 BCE = 1 Jan -4999 Julian, 00:00 UT; through 31 Dec AD 3000)",
+    "coordinate": "4°20′ of any zodiac sign",
+    "bodies": [
+      "Sun",
+      "Moon",
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "body_count": 9,
+    "unordered_triplets": 84,
+    "zodiac_signs": 12,
+    "baseline_window": "span <= 261.0 min (4h 21m)",
+    "baseline_events_n": 799,
+    "narrow_clock_window": "260.0 <= span_min < 261.0 (4h 20m 00.00s through 4h 20m 59.99s)",
+    "narrow_events_n": 5,
+    "definitions": {
+      "4deg20": "a body crosses 4°20′ of any zodiac sign (apparent geocentric tropical ecliptic longitude of date)",
+      "span_4h20m_XXs": "260.0 <= span_min < 261.0, that is an elapsed span written 4h 20m XX s",
+      "span_le_261": "span <= 261.0 min (4h 21m), the window used by the repository baseline",
+      "role_pattern": "two bodies at 4°20′ of sign k, the Moon at 4°20′ of the next sign (k+1) mod 12",
+      "counted_by": "the Sun crossing if the Sun is in the triple, otherwise the earliest crossing"
+    }
+  },
+  "narrow_events": [
+    {
+      "first_crossing_ut": "4445 BCE-07-20 13:42:04.34 UT (Jul)",
+      "bodies_in_time_order": [
+        "Venus",
+        "Mercury",
+        "Moon"
+      ],
+      "signs_in_time_order": [
+        "Leo",
+        "Cancer",
+        "Libra"
+      ],
+      "span_hms": "4h 20m 05.89s",
+      "span_min": 260.0982,
+      "role_pattern": false
+    },
+    {
+      "first_crossing_ut": "2935 BCE-05-29 12:25:50.55 UT (Jul)",
+      "bodies_in_time_order": [
+        "Moon",
+        "Mercury",
+        "Venus"
+      ],
+      "signs_in_time_order": [
+        "Taurus",
+        "Gemini",
+        "Aries"
+      ],
+      "span_hms": "4h 20m 09.26s",
+      "span_min": 260.1544,
+      "role_pattern": false
+    },
+    {
+      "first_crossing_ut": "1450 BCE-09-10 15:52:12.67 UT (Jul)",
+      "bodies_in_time_order": [
+        "Venus",
+        "Sun",
+        "Moon"
+      ],
+      "signs_in_time_order": [
+        "Leo",
+        "Virgo",
+        "Gemini"
+      ],
+      "span_hms": "4h 20m 26.53s",
+      "span_min": 260.4422,
+      "role_pattern": false
+    },
+    {
+      "first_crossing_ut": "AD 1208-10-14 02:18:27.16 UT (Jul)",
+      "bodies_in_time_order": [
+        "Uranus",
+        "Venus",
+        "Moon"
+      ],
+      "signs_in_time_order": [
+        "Virgo",
+        "Libra",
+        "Sagittarius"
+      ],
+      "span_hms": "4h 20m 44.22s",
+      "span_min": 260.7371,
+      "role_pattern": false
+    },
+    {
+      "first_crossing_ut": "AD 2001-05-25 07:32:06.79 UT (Greg)",
+      "bodies_in_time_order": [
+        "Saturn",
+        "Moon",
+        "Sun"
+      ],
+      "signs_in_time_order": [
+        "Gemini",
+        "Cancer",
+        "Gemini"
+      ],
+      "span_hms": "4h 20m 31.28s",
+      "span_min": 260.5214,
+      "role_pattern": true
+    }
+  ],
+  "single_body_frequencies": [
+    {
+      "body": "Sun",
+      "baseline_count": 336,
+      "baseline_fraction": 0.420526,
+      "baseline_percent": 42.0526,
+      "narrow_count_of_5": 2
+    },
+    {
+      "body": "Moon",
+      "baseline_count": 770,
+      "baseline_fraction": 0.963705,
+      "baseline_percent": 96.3705,
+      "narrow_count_of_5": 5
+    },
+    {
+      "body": "Mercury",
+      "baseline_count": 425,
+      "baseline_fraction": 0.531915,
+      "baseline_percent": 53.1915,
+      "narrow_count_of_5": 2
+    },
+    {
+      "body": "Venus",
+      "baseline_count": 423,
+      "baseline_fraction": 0.529412,
+      "baseline_percent": 52.9412,
+      "narrow_count_of_5": 4
+    },
+    {
+      "body": "Mars",
+      "baseline_count": 291,
+      "baseline_fraction": 0.364205,
+      "baseline_percent": 36.4205,
+      "narrow_count_of_5": 0
+    },
+    {
+      "body": "Jupiter",
+      "baseline_count": 72,
+      "baseline_fraction": 0.090113,
+      "baseline_percent": 9.0113,
+      "narrow_count_of_5": 0
+    },
+    {
+      "body": "Saturn",
+      "baseline_count": 35,
+      "baseline_fraction": 0.043805,
+      "baseline_percent": 4.3805,
+      "narrow_count_of_5": 1
+    },
+    {
+      "body": "Uranus",
+      "baseline_count": 27,
+      "baseline_fraction": 0.033792,
+      "baseline_percent": 3.3792,
+      "narrow_count_of_5": 1
+    },
+    {
+      "body": "Neptune",
+      "baseline_count": 18,
+      "baseline_fraction": 0.022528,
+      "baseline_percent": 2.2528,
+      "narrow_count_of_5": 0
+    }
+  ],
+  "pair_frequencies_requested": [
+    {
+      "pair": "Moon + Venus",
+      "baseline_count": 401,
+      "baseline_fraction": 0.501877,
+      "baseline_percent": 50.1877,
+      "narrow_count_of_5": 4
+    },
+    {
+      "pair": "Moon + Mercury",
+      "baseline_count": 406,
+      "baseline_fraction": 0.508135,
+      "baseline_percent": 50.8135,
+      "narrow_count_of_5": 2
+    },
+    {
+      "pair": "Moon + Sun",
+      "baseline_count": 322,
+      "baseline_fraction": 0.403004,
+      "baseline_percent": 40.3004,
+      "narrow_count_of_5": 2
+    },
+    {
+      "pair": "Moon + Mars",
+      "baseline_count": 271,
+      "baseline_fraction": 0.339174,
+      "baseline_percent": 33.9174,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Moon + Saturn",
+      "baseline_count": 33,
+      "baseline_fraction": 0.041302,
+      "baseline_percent": 4.1302,
+      "narrow_count_of_5": 1
+    },
+    {
+      "pair": "Sun + Saturn",
+      "baseline_count": 13,
+      "baseline_fraction": 0.01627,
+      "baseline_percent": 1.627,
+      "narrow_count_of_5": 1
+    }
+  ],
+  "pair_frequencies_all_ranked": [
+    {
+      "pair": "Moon + Mercury",
+      "baseline_count": 406,
+      "baseline_fraction": 0.508135,
+      "baseline_percent": 50.8135,
+      "narrow_count_of_5": 2
+    },
+    {
+      "pair": "Moon + Venus",
+      "baseline_count": 401,
+      "baseline_fraction": 0.501877,
+      "baseline_percent": 50.1877,
+      "narrow_count_of_5": 4
+    },
+    {
+      "pair": "Moon + Sun",
+      "baseline_count": 322,
+      "baseline_fraction": 0.403004,
+      "baseline_percent": 40.3004,
+      "narrow_count_of_5": 2
+    },
+    {
+      "pair": "Moon + Mars",
+      "baseline_count": 271,
+      "baseline_fraction": 0.339174,
+      "baseline_percent": 33.9174,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Mercury + Venus",
+      "baseline_count": 174,
+      "baseline_fraction": 0.217772,
+      "baseline_percent": 21.7772,
+      "narrow_count_of_5": 2
+    },
+    {
+      "pair": "Sun + Mercury",
+      "baseline_count": 122,
+      "baseline_fraction": 0.152691,
+      "baseline_percent": 15.2691,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Sun + Venus",
+      "baseline_count": 113,
+      "baseline_fraction": 0.141427,
+      "baseline_percent": 14.1427,
+      "narrow_count_of_5": 1
+    },
+    {
+      "pair": "Venus + Mars",
+      "baseline_count": 110,
+      "baseline_fraction": 0.137672,
+      "baseline_percent": 13.7672,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Mercury + Mars",
+      "baseline_count": 104,
+      "baseline_fraction": 0.130163,
+      "baseline_percent": 13.0163,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Sun + Mars",
+      "baseline_count": 74,
+      "baseline_fraction": 0.092616,
+      "baseline_percent": 9.2616,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Moon + Jupiter",
+      "baseline_count": 63,
+      "baseline_fraction": 0.078849,
+      "baseline_percent": 7.8849,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Moon + Saturn",
+      "baseline_count": 33,
+      "baseline_fraction": 0.041302,
+      "baseline_percent": 4.1302,
+      "narrow_count_of_5": 1
+    },
+    {
+      "pair": "Venus + Jupiter",
+      "baseline_count": 28,
+      "baseline_fraction": 0.035044,
+      "baseline_percent": 3.5044,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Moon + Uranus",
+      "baseline_count": 26,
+      "baseline_fraction": 0.032541,
+      "baseline_percent": 3.2541,
+      "narrow_count_of_5": 1
+    },
+    {
+      "pair": "Mercury + Jupiter",
+      "baseline_count": 24,
+      "baseline_fraction": 0.030038,
+      "baseline_percent": 3.0038,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Moon + Neptune",
+      "baseline_count": 18,
+      "baseline_fraction": 0.022528,
+      "baseline_percent": 2.2528,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Sun + Jupiter",
+      "baseline_count": 17,
+      "baseline_fraction": 0.021277,
+      "baseline_percent": 2.1277,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Sun + Saturn",
+      "baseline_count": 13,
+      "baseline_fraction": 0.01627,
+      "baseline_percent": 1.627,
+      "narrow_count_of_5": 1
+    },
+    {
+      "pair": "Mercury + Saturn",
+      "baseline_count": 11,
+      "baseline_fraction": 0.013767,
+      "baseline_percent": 1.3767,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Mars + Jupiter",
+      "baseline_count": 9,
+      "baseline_fraction": 0.011264,
+      "baseline_percent": 1.1264,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Venus + Saturn",
+      "baseline_count": 8,
+      "baseline_fraction": 0.010013,
+      "baseline_percent": 1.0013,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Venus + Uranus",
+      "baseline_count": 8,
+      "baseline_fraction": 0.010013,
+      "baseline_percent": 1.0013,
+      "narrow_count_of_5": 1
+    },
+    {
+      "pair": "Mercury + Uranus",
+      "baseline_count": 7,
+      "baseline_fraction": 0.008761,
+      "baseline_percent": 0.8761,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Mars + Uranus",
+      "baseline_count": 6,
+      "baseline_fraction": 0.007509,
+      "baseline_percent": 0.7509,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Sun + Neptune",
+      "baseline_count": 6,
+      "baseline_fraction": 0.007509,
+      "baseline_percent": 0.7509,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Mars + Saturn",
+      "baseline_count": 5,
+      "baseline_fraction": 0.006258,
+      "baseline_percent": 0.6258,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Sun + Uranus",
+      "baseline_count": 5,
+      "baseline_fraction": 0.006258,
+      "baseline_percent": 0.6258,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Venus + Neptune",
+      "baseline_count": 4,
+      "baseline_fraction": 0.005006,
+      "baseline_percent": 0.5006,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Mars + Neptune",
+      "baseline_count": 3,
+      "baseline_fraction": 0.003755,
+      "baseline_percent": 0.3755,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Jupiter + Neptune",
+      "baseline_count": 2,
+      "baseline_fraction": 0.002503,
+      "baseline_percent": 0.2503,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Mercury + Neptune",
+      "baseline_count": 2,
+      "baseline_fraction": 0.002503,
+      "baseline_percent": 0.2503,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Jupiter + Uranus",
+      "baseline_count": 1,
+      "baseline_fraction": 0.001252,
+      "baseline_percent": 0.1252,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Uranus + Neptune",
+      "baseline_count": 1,
+      "baseline_fraction": 0.001252,
+      "baseline_percent": 0.1252,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Jupiter + Saturn",
+      "baseline_count": 0,
+      "baseline_fraction": 0.0,
+      "baseline_percent": 0.0,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Saturn + Neptune",
+      "baseline_count": 0,
+      "baseline_fraction": 0.0,
+      "baseline_percent": 0.0,
+      "narrow_count_of_5": 0
+    },
+    {
+      "pair": "Saturn + Uranus",
+      "baseline_count": 0,
+      "baseline_fraction": 0.0,
+      "baseline_percent": 0.0,
+      "narrow_count_of_5": 0
+    }
+  ],
+  "triplet_frequencies": {
+    "distinct_triplets_observed_in_baseline": 37,
+    "possible_triplets": 84,
+    "top_15": [
+      {
+        "triplet": "Moon + Mercury + Venus",
+        "baseline_count": 162,
+        "baseline_fraction": 0.202753,
+        "baseline_percent": 20.2753,
+        "narrow_count_of_5": 2
+      },
+      {
+        "triplet": "Sun + Moon + Mercury",
+        "baseline_count": 115,
+        "baseline_fraction": 0.14393,
+        "baseline_percent": 14.393,
+        "narrow_count_of_5": 0
+      },
+      {
+        "triplet": "Sun + Moon + Venus",
+        "baseline_count": 105,
+        "baseline_fraction": 0.131414,
+        "baseline_percent": 13.1414,
+        "narrow_count_of_5": 1
+      },
+      {
+        "triplet": "Moon + Venus + Mars",
+        "baseline_count": 94,
+        "baseline_fraction": 0.117647,
+        "baseline_percent": 11.7647,
+        "narrow_count_of_5": 0
+      },
+      {
+        "triplet": "Moon + Mercury + Mars",
+        "baseline_count": 91,
+        "baseline_fraction": 0.113892,
+        "baseline_percent": 11.3892,
+        "narrow_count_of_5": 0
+      },
+      {
+        "triplet": "Sun + Moon + Mars",
+        "baseline_count": 67,
+        "baseline_fraction": 0.083855,
+        "baseline_percent": 8.3855,
+        "narrow_count_of_5": 0
+      },
+      {
+        "triplet": "Moon + Venus + Jupiter",
+        "baseline_count": 22,
+        "baseline_fraction": 0.027534,
+        "baseline_percent": 2.7534,
+        "narrow_count_of_5": 0
+      },
+      {
+        "triplet": "Moon + Mercury + Jupiter",
+        "baseline_count": 19,
+        "baseline_fraction": 0.02378,
+        "baseline_percent": 2.378,
+        "narrow_count_of_5": 0
+      },
+      {
+        "triplet": "Sun + Moon + Jupiter",
+        "baseline_count": 13,
+        "baseline_fraction": 0.01627,
+        "baseline_percent": 1.627,
+        "narrow_count_of_5": 0
+      },
+      {
+        "triplet": "Sun + Moon + Saturn",
+        "baseline_count": 12,
+        "baseline_fraction": 0.015019,
+        "baseline_percent": 1.5019,
+        "narrow_count_of_5": 1
+      },
+      {
+        "triplet": "Moon + Mercury + Saturn",
+        "baseline_count": 10,
+        "baseline_fraction": 0.012516,
+        "baseline_percent": 1.2516,
+        "narrow_count_of_5": 0
+      },
+      {
+        "triplet": "Mercury + Venus + Mars",
+        "baseline_count": 9,
+        "baseline_fraction": 0.011264,
+        "baseline_percent": 1.1264,
+        "narrow_count_of_5": 0
+      },
+      {
+        "triplet": "Moon + Mercury + Uranus",
+        "baseline_count": 7,
+        "baseline_fraction": 0.008761,
+        "baseline_percent": 0.8761,
+        "narrow_count_of_5": 0
+      },
+      {
+        "triplet": "Moon + Venus + Saturn",
+        "baseline_count": 7,
+        "baseline_fraction": 0.008761,
+        "baseline_percent": 0.8761,
+        "narrow_count_of_5": 0
+      },
+      {
+        "triplet": "Moon + Venus + Uranus",
+        "baseline_count": 7,
+        "baseline_fraction": 0.008761,
+        "baseline_percent": 0.8761,
+        "narrow_count_of_5": 1
+      }
+    ],
+    "saturn_moon_sun": {
+      "baseline_count": 12,
+      "baseline_percent": 1.5019,
+      "rank_in_baseline": 10,
+      "narrow_count_of_5": 1
+    }
+  },
+  "statistical_tests": {
+    "interpretation": "The binomial and hypergeometric figures are descriptive approximations, not formal significance tests: they assume independent, identically distributed draws from a constant baseline fraction, which the five narrow events are not known to be. The narrow events were identified after the fact, and the features examined were chosen after looking at them, so these figures are not corrected for that selection.",
+    "conditional_frequency_caveat": "Every body, pair, and triplet rate in this file is an empirical ephemeris frequency conditional on the 799-event baseline (three bodies crossing 4 degrees 20 minutes within 261 minutes). Such conditional frequencies, for example Saturn’s 35/799 (4.4%), must not be multiplied naively by the frequencies of other conditions (the clock window, the adjacent-sign geometry, or the calendar date) to manufacture a composite probability of the First Towel Day configuration. All counts are reported strictly as empirical ephemeris frequencies.",
+    "tests": [
+      {
+        "feature": "Moon present",
+        "baseline_events_with_feature_K": 770,
+        "baseline_total_N": 799,
+        "baseline_fraction_p": 0.963705,
+        "baseline_percent": 96.3705,
+        "narrow_events_with_feature": 5,
+        "narrow_total": 5,
+        "tail": "P(X = 5)",
+        "binomial_model": "5 independent draws with the baseline fraction p (approximation)",
+        "binomial_probability": 0.831227,
+        "hypergeometric_model": "5 draws without replacement from the 799 baseline events (the 5 narrow events are a subset of the 799)",
+        "hypergeometric_probability": 0.830834,
+        "note": "The Moon appears in all five narrow events, but also in 96.4% of the baseline events, so this is expected from the Moon’s orbital speed."
+      },
+      {
+        "feature": "Moon + Venus both present",
+        "baseline_events_with_feature_K": 401,
+        "baseline_total_N": 799,
+        "baseline_fraction_p": 0.501877,
+        "baseline_percent": 50.1877,
+        "narrow_events_with_feature": 4,
+        "narrow_total": 5,
+        "tail": "P(X >= 4)",
+        "binomial_model": "5 independent draws with the baseline fraction p (approximation)",
+        "binomial_probability": 0.189855,
+        "hypergeometric_model": "5 draws without replacement from the 799 baseline events (the 5 narrow events are a subset of the 799)",
+        "hypergeometric_probability": 0.189071,
+        "note": "Moon + Venus appears in the four narrow events before AD 2001; its baseline rate is about one half, so four of five is not unusual."
+      },
+      {
+        "feature": "Venus present",
+        "baseline_events_with_feature_K": 423,
+        "baseline_total_N": 799,
+        "baseline_fraction_p": 0.529412,
+        "baseline_percent": 52.9412,
+        "narrow_events_with_feature": 4,
+        "narrow_total": 5,
+        "tail": "P(X >= 4)",
+        "binomial_model": "5 independent draws with the baseline fraction p (approximation)",
+        "binomial_probability": 0.226424,
+        "hypergeometric_model": "5 draws without replacement from the 799 baseline events (the 5 narrow events are a subset of the 799)",
+        "hypergeometric_probability": 0.22565,
+        "note": "Same four events as Moon + Venus, because every narrow event contains the Moon."
+      },
+      {
+        "feature": "Saturn present",
+        "baseline_events_with_feature_K": 35,
+        "baseline_total_N": 799,
+        "baseline_fraction_p": 0.043805,
+        "baseline_percent": 4.3805,
+        "narrow_events_with_feature": 1,
+        "narrow_total": 5,
+        "tail": "P(X >= 1)",
+        "binomial_model": "5 independent draws with the baseline fraction p (approximation)",
+        "binomial_probability": 0.200658,
+        "hypergeometric_model": "5 draws without replacement from the 799 baseline events (the 5 narrow events are a subset of the 799)",
+        "hypergeometric_probability": 0.201117,
+        "note": "Saturn is uncommon in the baseline (4.4%); seeing it at least once in five events is not itself rare, but it marks the one slow-planet event."
+      },
+      {
+        "feature": "Saturn + Moon + Sun",
+        "baseline_events_with_feature_K": 12,
+        "baseline_total_N": 799,
+        "baseline_fraction_p": 0.015019,
+        "baseline_percent": 1.5019,
+        "narrow_events_with_feature": 1,
+        "narrow_total": 5,
+        "tail": "P(X >= 1)",
+        "binomial_model": "5 independent draws with the baseline fraction p (approximation)",
+        "binomial_probability": 0.0728719,
+        "hypergeometric_model": "5 draws without replacement from the 799 baseline events (the 5 narrow events are a subset of the 799)",
+        "hypergeometric_probability": 0.0730494,
+        "note": "The First Towel Day triplet."
+      },
+      {
+        "feature": "Adjacent-sign role pattern",
+        "baseline_events_with_feature_K": 26,
+        "baseline_total_N": 799,
+        "baseline_fraction_p": 0.032541,
+        "baseline_percent": 3.2541,
+        "narrow_events_with_feature": 1,
+        "narrow_total": 5,
+        "tail": "P(X >= 1)",
+        "binomial_model": "5 independent draws with the baseline fraction p (approximation)",
+        "binomial_probability": 0.152453,
+        "hypergeometric_model": "5 draws without replacement from the 799 baseline events (the 5 narrow events are a subset of the 799)",
+        "hypergeometric_probability": 0.152812,
+        "note": "role_pattern is true for 26 of the 799 baseline events; only one of the five narrow events has it, 25 May 2001."
+      },
+      {
+        "feature": "Adjacent-sign role pattern and Saturn + Moon + Sun",
+        "baseline_events_with_feature_K": 1,
+        "baseline_total_N": 799,
+        "baseline_fraction_p": 0.001252,
+        "baseline_percent": 0.1252,
+        "narrow_events_with_feature": 1,
+        "narrow_total": 5,
+        "tail": "P(X >= 1)",
+        "binomial_model": "5 independent draws with the baseline fraction p (approximation)",
+        "binomial_probability": 0.00624218,
+        "hypergeometric_model": "5 draws without replacement from the 799 baseline events (the 5 narrow events are a subset of the 799)",
+        "hypergeometric_probability": 0.00625782,
+        "note": "The original First Towel Day condition."
+      }
+    ]
+  },
+  "elapsed_span_distribution_1_minute_buckets": {
+    "bucket_definition": "bucket i holds events with i <= span_min < i + 1 minutes, for i = 0..259; bucket 260 holds 260 <= span_min < 261 (the 4h 20m XXs window), and the baseline limit span <= 261.0 min excludes longer spans",
+    "counts_by_bucket_0_to_260": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      2,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      3,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      2,
+      2,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      3,
+      1,
+      0,
+      1,
+      2,
+      3,
+      2,
+      2,
+      0,
+      2,
+      3,
+      2,
+      2,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      4,
+      0,
+      3,
+      1,
+      3,
+      2,
+      2,
+      2,
+      1,
+      4,
+      0,
+      2,
+      1,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0,
+      2,
+      3,
+      5,
+      2,
+      5,
+      2,
+      2,
+      2,
+      1,
+      4,
+      5,
+      4,
+      5,
+      1,
+      4,
+      8,
+      5,
+      5,
+      3,
+      3,
+      4,
+      0,
+      4,
+      2,
+      7,
+      4,
+      1,
+      3,
+      6,
+      3,
+      3,
+      4,
+      4,
+      0,
+      7,
+      4,
+      3,
+      2,
+      4,
+      1,
+      7,
+      4,
+      1,
+      4,
+      8,
+      2,
+      5,
+      1,
+      3,
+      3,
+      4,
+      1,
+      0,
+      7,
+      1,
+      4,
+      2,
+      5,
+      2,
+      5,
+      3,
+      5,
+      5,
+      5,
+      6,
+      7,
+      3,
+      5,
+      7,
+      3,
+      1,
+      4,
+      2,
+      5,
+      5,
+      3,
+      8,
+      4,
+      4,
+      7,
+      3,
+      6,
+      2,
+      4,
+      1,
+      3,
+      2,
+      5,
+      2,
+      7,
+      7,
+      4,
+      6,
+      4,
+      4,
+      6,
+      4,
+      1,
+      9,
+      7,
+      6,
+      3,
+      3,
+      5,
+      5,
+      4,
+      7,
+      6,
+      4,
+      2,
+      7,
+      4,
+      7,
+      6,
+      8,
+      1,
+      6,
+      6,
+      9,
+      4,
+      4,
+      8,
+      13,
+      4,
+      6,
+      4,
+      10,
+      5,
+      2,
+      3,
+      7,
+      8,
+      7,
+      8,
+      6,
+      7,
+      10,
+      6,
+      5,
+      9,
+      8,
+      7,
+      3,
+      5,
+      7,
+      7,
+      8,
+      12,
+      4,
+      5
+    ],
+    "bucket_count_summary": {
+      "buckets": 261,
+      "mean": 3.0613,
+      "median": 2,
+      "min": 0,
+      "max": 13,
+      "population_std_dev": 2.624,
+      "sample_std_dev": 2.629,
+      "empty_buckets": 48
+    },
+    "bucket_260_261": {
+      "count": 5,
+      "buckets_with_more": 48,
+      "buckets_with_equal": 22,
+      "buckets_with_less_or_equal": 213,
+      "rank_descending_competition": 49,
+      "percentile_share_of_buckets_with_count_le_this": 81.61,
+      "mean_count_buckets_200_to_260": 5.9016,
+      "reading": "The counts rise with span length, as expected when three crossing times are spread over a longer interval more often than a shorter one. In the upper part of the range, 5 is an ordinary count; bucket [260, 261) is not a spike."
+    }
+  }
+}
