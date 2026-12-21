@@ -1777,6 +1777,7 @@ const towelDayHtml = renderShell({
             <p class="turabian-note">Entries follow Turabian notes-bibliography style, arranged alphabetically by author. Ephemeris citations name the software release and the JPL ephemeris recorded in each data file header.</p>
             <h3 class="drawer-subhead">Related Reading</h3>
             <p style="font-size: 1.04rem;"><a href="https://x.com/42Constellation/status/2134746165878886467" target="_blank" rel="noopener noreferrer">The Sky That Remembered the Myth · @42Constellation, 20 Dec 2026</a></p>
+            <p style="font-size: 1.04rem;"><a href="https://www.amazon.com/dp/B0HX29ZF5Z" target="_blank" rel="noopener noreferrer">The Sky That Remembered the Myth: Saturn, the Twins, and the Archetypal Lovers · The Scribe, with Moxie · paperback on Amazon</a></p>
 
             <h3 class="drawer-subhead">Executable Scripts, Raw JSON Outputs, and Provenance Files (13 Files)</h3>
             <div class="file-grid">
@@ -2033,6 +2034,7 @@ const verificationIndexHtml = renderShell({
           <p>The same files, the site source, and a 30-second Quickstart are published on GitHub at <a href="https://github.com/Bookof42/towelday" target="_blank" rel="noopener noreferrer">github.com/Bookof42/towelday</a>, released under the MIT License.</p>
           <p>Return to the <a href="/towel-day/#verification-drawer">Open Verification, Code &amp; Sources drawer</a> on the First Towel Day page for the method notes and Turabian bibliography.</p>
           <p>Related reading: <a href="https://x.com/42Constellation/status/2134746165878886467" target="_blank" rel="noopener noreferrer">The Sky That Remembered the Myth · @42Constellation, 20 Dec 2026</a>.</p>
+          <p>The book: <a href="https://www.amazon.com/dp/B0HX29ZF5Z" target="_blank" rel="noopener noreferrer"><em>The Sky That Remembered the Myth: Saturn, the Twins, and the Archetypal Lovers</em> · The Scribe, with Moxie · paperback on Amazon</a>.</p>
         </div>
       </div>
     </section>
