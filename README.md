@@ -72,6 +72,8 @@ Whereas `scan_exhaustive_420.py` and `scan_all_1800_coords.py` run the original 
 
 Over the full 8,000 years, three bodies cross 4°20′ in 4 h 20 m XX s five times when signs and order are ignored. Only one of those five, 25 May 2001, has the adjacent-sign geometry, and it is the Sun, Moon, and Saturn alignment of the First Towel Day. Even allowing any three of the nine bodies, that geometry at 4°20′ in 4 h 20 m XX s occurs once in 8,000 years.
 
+**Search completeness and body-frequency baseline (799 comparable events):** The unconstrained row searches all 84 unordered triplets (`C(9, 3)`) of the nine bodies across all 12 zodiac signs in any order, with the narrow clock window defined as `260.0 ≤ span < 261.0` min (`4 h 20 m 00.00 s` through `4 h 20 m 59.99 s`). Across all 799 comparable `4°20′` hits within 4 h 21 min in `headline_8000yr_420_4h20m.json`, the Moon appears in **770 / 799 (96.4%)**, Moon + Mercury in **406 / 799 (50.8%)**, Moon + Venus in **401 / 799 (50.2%)**, Moon + Sun in **322 / 799 (40.3%)**, and Saturn in **35 / 799 (4.4%)**. Both the Moon’s presence in all five `4 h 20 m XX s` hits and the Moon + Venus pairing in the four earlier hits (~19% binomial probability for 4 or more of 5 at `p = 0.502`) are therefore consistent with normal fast-body orbital frequencies, whereas Saturn’s presence in the lone adjacent-sign conjunction on 25 May 2001 is the rare slow-planet outlier.
+
 ```bash
 cd verification
 python3 look_elsewhere_sensitivity.py headline-8000
