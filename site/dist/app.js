@@ -65,4 +65,42 @@
   window.addEventListener("hashchange", openDrawerFromHash);
   openDrawerFromHash();
 
+  // 3. Twenty-card gallery viewer on /why-42/
+  var viewer = document.getElementById("w42-viewer");
+  var links = Array.prototype.slice.call(document.querySelectorAll("[data-w42-index]"));
+  if (viewer && links.length && typeof viewer.showModal === "function") {
+    var vImg = document.getElementById("w42-viewer-img");
+    var vCount = document.getElementById("w42-viewer-count");
+    var vFull = document.getElementById("w42-viewer-full");
+    var idx = 0;
+    var opener = null;
+    var render = function (i) {
+      idx = (i + links.length) % links.length;
+      var a = links[idx];
+      var img = a.querySelector("img");
+      vImg.src = a.getAttribute("href");
+      vImg.alt = img ? img.getAttribute("alt") : "";
+      vFull.href = a.getAttribute("href");
+      vCount.textContent = "Card " + (idx + 1) + " of " + links.length;
+    };
+    links.forEach(function (a, i) {
+      a.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault();
+        opener = a;
+        render(i);
+        viewer.showModal();
+      });
+    });
+    viewer.querySelector("[data-w42-close]").addEventListener("click", function () { viewer.close(); });
+    viewer.querySelector("[data-w42-prev]").addEventListener("click", function () { render(idx - 1); });
+    viewer.querySelector("[data-w42-next]").addEventListener("click", function () { render(idx + 1); });
+    viewer.addEventListener("click", function (e) { if (e.target === viewer) viewer.close(); });
+    viewer.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); render(idx + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); render(idx - 1); }
+    });
+    viewer.addEventListener("close", function () { if (opener) opener.focus(); });
+  }
+
 })();

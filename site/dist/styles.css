@@ -1273,3 +1273,32 @@ h1, h2, h3, .alcove h2, .page-why-42 h2, .page-why-42 h3, .drawer-heading { colo
   .drawer summary .drawer-toggle { margin-left: auto; }
 }
 
+
+/* Why 42: twenty-card gallery */
+.w42-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.w42-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem 1.25rem; }
+.w42-item { min-width: 0; }
+.w42-fig { margin: 0; height: 100%; display: flex; flex-direction: column; background: #ffffff; border: 1px solid var(--u-line); }
+.w42-link { display: block; cursor: zoom-in; }
+.w42-link img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.w42-cap { display: flex; flex-direction: column; gap: 0.3rem; padding: 0.85rem 0.9rem 1rem; border-top: 1px solid var(--u-line); }
+.w42-n { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.76rem; letter-spacing: 0.06em; color: var(--u-emerald); }
+.w42-t { font-weight: 600; color: var(--u-ink); line-height: 1.35; font-size: 0.95rem; }
+.w42-d { font-size: 0.86rem; line-height: 1.5; color: #3f4d54; }
+.w42-links { margin: 2.25rem 0 0; text-align: center; font-weight: 500; }
+.w42-links a { color: var(--u-emerald); }
+.w42-viewer { width: min(96vw, 760px); max-width: none; max-height: 96vh; padding: 0; border: 1px solid var(--u-line); border-radius: 8px; background: #f6f8f7; color: var(--u-ink); }
+.w42-viewer::backdrop { background: rgba(17, 24, 28, 0.82); }
+.w42-viewer-bar, .w42-viewer-nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.7rem 1rem; }
+.w42-viewer-bar { border-bottom: 1px solid var(--u-line); }
+.w42-viewer-nav { border-top: 1px solid var(--u-line); }
+.w42-viewer-count { margin: 0; font-size: 0.92rem; }
+.w42-viewer-btn { min-height: 40px; padding: 0.4rem 0.9rem; border: 1px solid #b9c5c0; border-radius: 8px; background: #ffffff; color: var(--u-ink); font: inherit; font-size: 0.9rem; cursor: pointer; }
+.w42-viewer-btn:hover { border-color: var(--u-emerald); }
+.w42-viewer-stage { display: flex; justify-content: center; padding: 0.75rem; }
+.w42-viewer-stage img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(96vh - 150px); }
+.w42-viewer-nav a { color: var(--u-emerald); font-size: 0.88rem; }
+@media (max-width: 1000px) { .w42-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .w42-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .w42-grid { grid-template-columns: minmax(0, 1fr); } }
+
