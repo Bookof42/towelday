@@ -19,7 +19,7 @@ for (const sub of ["images", "og", "verification"]) {
   const dstDir = path.join(DIST, sub);
   if (fs.existsSync(srcDir)) {
     for (const f of fs.readdirSync(srcDir)) {
-      fs.copyFileSync(path.join(srcDir, f), path.join(dstDir, f));
+      fs.cpSync(path.join(srcDir, f), path.join(dstDir, f), { recursive: true });
     }
   }
 }
@@ -1299,6 +1299,35 @@ h1, h2, h3, .alcove h2, .page-why-42 h2, .page-why-42 h3, .drawer-heading { colo
   .drawer summary .drawer-toggle { margin-left: auto; }
 }
 
+
+/* Why 42: twenty-card gallery */
+.w42-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.w42-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem 1.25rem; }
+.w42-item { min-width: 0; }
+.w42-fig { margin: 0; height: 100%; display: flex; flex-direction: column; background: #ffffff; border: 1px solid var(--u-line); }
+.w42-link { display: block; cursor: zoom-in; }
+.w42-link img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.w42-cap { display: flex; flex-direction: column; gap: 0.3rem; padding: 0.85rem 0.9rem 1rem; border-top: 1px solid var(--u-line); }
+.w42-n { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.76rem; letter-spacing: 0.06em; color: var(--u-emerald); }
+.w42-t { font-weight: 600; color: var(--u-ink); line-height: 1.35; font-size: 0.95rem; }
+.w42-d { font-size: 0.86rem; line-height: 1.5; color: #3f4d54; }
+.w42-links { margin: 2.25rem 0 0; text-align: center; font-weight: 500; }
+.w42-links a { color: var(--u-emerald); }
+.w42-viewer { width: min(96vw, 760px); max-width: none; max-height: 96vh; padding: 0; border: 1px solid var(--u-line); border-radius: 8px; background: #f6f8f7; color: var(--u-ink); }
+.w42-viewer::backdrop { background: rgba(17, 24, 28, 0.82); }
+.w42-viewer-bar, .w42-viewer-nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.7rem 1rem; }
+.w42-viewer-bar { border-bottom: 1px solid var(--u-line); }
+.w42-viewer-nav { border-top: 1px solid var(--u-line); }
+.w42-viewer-count { margin: 0; font-size: 0.92rem; }
+.w42-viewer-btn { min-height: 40px; padding: 0.4rem 0.9rem; border: 1px solid #b9c5c0; border-radius: 8px; background: #ffffff; color: var(--u-ink); font: inherit; font-size: 0.9rem; cursor: pointer; }
+.w42-viewer-btn:hover { border-color: var(--u-emerald); }
+.w42-viewer-stage { display: flex; justify-content: center; padding: 0.75rem; }
+.w42-viewer-stage img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(96vh - 150px); }
+.w42-viewer-nav a { color: var(--u-emerald); font-size: 0.88rem; }
+@media (max-width: 1000px) { .w42-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .w42-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .w42-grid { grid-template-columns: minmax(0, 1fr); } }
+
 `;
 
 const APP_JS = `(function () {
@@ -1367,6 +1396,44 @@ const APP_JS = `(function () {
   });
   window.addEventListener("hashchange", openDrawerFromHash);
   openDrawerFromHash();
+
+  // 3. Twenty-card gallery viewer on /why-42/
+  var viewer = document.getElementById("w42-viewer");
+  var links = Array.prototype.slice.call(document.querySelectorAll("[data-w42-index]"));
+  if (viewer && links.length && typeof viewer.showModal === "function") {
+    var vImg = document.getElementById("w42-viewer-img");
+    var vCount = document.getElementById("w42-viewer-count");
+    var vFull = document.getElementById("w42-viewer-full");
+    var idx = 0;
+    var opener = null;
+    var render = function (i) {
+      idx = (i + links.length) % links.length;
+      var a = links[idx];
+      var img = a.querySelector("img");
+      vImg.src = a.getAttribute("href");
+      vImg.alt = img ? img.getAttribute("alt") : "";
+      vFull.href = a.getAttribute("href");
+      vCount.textContent = "Card " + (idx + 1) + " of " + links.length;
+    };
+    links.forEach(function (a, i) {
+      a.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault();
+        opener = a;
+        render(i);
+        viewer.showModal();
+      });
+    });
+    viewer.querySelector("[data-w42-close]").addEventListener("click", function () { viewer.close(); });
+    viewer.querySelector("[data-w42-prev]").addEventListener("click", function () { render(idx - 1); });
+    viewer.querySelector("[data-w42-next]").addEventListener("click", function () { render(idx + 1); });
+    viewer.addEventListener("click", function (e) { if (e.target === viewer) viewer.close(); });
+    viewer.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); render(idx + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); render(idx - 1); }
+    });
+    viewer.addEventListener("close", function () { if (opener) opener.focus(); });
+  }
 
 })();
 `;
@@ -1454,7 +1521,19 @@ ${bodyHtml}
     </div>
   </footer>
 
-  <div id="slide-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Slide preview">
+${currentNav === "why-42" ? `  <dialog id="w42-viewer" class="w42-viewer" aria-label="Card viewer">
+    <div class="w42-viewer-bar">
+      <p id="w42-viewer-count" class="w42-viewer-count" aria-live="polite"></p>
+      <button type="button" class="w42-viewer-btn" data-w42-close>Close</button>
+    </div>
+    <div class="w42-viewer-stage"><img id="w42-viewer-img" src="" alt="" width="1080" height="1350" /></div>
+    <div class="w42-viewer-nav">
+      <button type="button" class="w42-viewer-btn" data-w42-prev><span aria-hidden="true">←</span> Previous</button>
+      <a id="w42-viewer-full" href="">Open full resolution</a>
+      <button type="button" class="w42-viewer-btn" data-w42-next>Next <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+` : ""}  <div id="slide-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Slide preview">
     <button id="slide-lightbox-close" class="lightbox-close" type="button">Close</button>
     <img id="slide-lightbox-img" src="" alt="" />
   </div>
@@ -1814,6 +1893,46 @@ const towelDayHtml = renderShell({
 });
 
 // ---------------------------------------------------------------------------
+// Twenty illustrated cards, “Douglas Adams Explains Why 42”, first shared on X by @42Constellation.
+// Order 01 to 20 and alt text follow the cards and their X alt texts.
+const WHY42_CARDS_IMG = "/images/why-42-cards";
+const WHY42_DECK_A_URL = "https://www.thebookof42.com/cards/it-all-started-with-42";
+const WHY42_CARDS = [
+  ["Painted 1970s sci-fi paperback panorama of the New Mexico desert at night under a large waning gibbous Moon. Title: Douglas Adams explains 42. In 1993, a fan asked him why. Count the letters of his answer four ways, and 42 keeps turning up.", "Douglas Adams explains 42", "In 1993, a fan asked him why. Count the letters of his answer four ways, and 42 keeps turning up."],
+  ["Starry desert sky over mesas and a 1970s computer terminal. November 3, 1993: the question came from a fan whose message travelled through a computer named syzygy, set large. In astronomy, a syzygy is an alignment of three celestial bodies, such as the Sun, Earth and Moon. QUESTION is 42 in Reverse Reduction. WHY IS THE ANSWER FORTY TWO is 111 in Reverse Reduction, with 42 spelled out as FORTY TWO.", "A computer named syzygy", "The question came from a fan whose message travelled through a computer named syzygy."],
+  ["A monumental retro-futurist computer with panels, dials and tape reels stands on the desert floor. In the story, Deep Thought thinks for seven and a half million years, then gives the Answer. DEEP THOUGHT is 42 in Reverse Reduction. Deep Thought, from The Hitchhiker’s Guide to the Galaxy, gives the Answer: 42.", "The great computer", "Deep Thought thinks for seven and a half million years, then gives the Answer."],
+  ["The great computer and its banks of tape reels under the night sky. His answer in full: “The answer to this is very simple. It was a joke. It had to be a number, an ordinary, smallish number, and I chose that one. Binary representations, base thirteen, Tibetan monks are all complete nonsense. I sat at my desk, stared into the garden and thought ‘42 will do’ I typed it out. End of story.” Douglas Adams, November 3, 1993.", "His answer, in full", "“The answer to this is very simple. It was a joke…” Douglas Adams, November 3, 1993."],
+  ["Rows of 1970s computer cabinets with round dials. His first words: “The answer to this is very simple.” THE ANSWER TO THIS is 69 in Full Reduction.", "His first words", "“The answer to this is very simple.” The answer to this is 69 in Full Reduction."],
+  ["Painted computer banks and a rocky mesa. Six words in a row, across two of his sentences: “a joke. It had to be”. A JOKE is 42 in English Ordinal. a joke · It · had · to · be.", "Six words in a row", "Across two of his sentences: “a joke. It had to be”. A joke is 42 in English Ordinal."],
+  ["A giant painted spacecraft hull with orange and teal stripes. The second pair: “It had to be a number”. IT HAD is 42 in English Ordinal.", "The second pair", "“It had to be a number”. It had is 42 in English Ordinal."],
+  ["A chunky retro-futuristic spacecraft resting on the desert. The third pair, with no rearranging, no skipping and no swaps. TO BE is 42 in English Ordinal.", "The third pair", "No rearranging, no skipping and no swaps. To be is 42 in English Ordinal."],
+  ["A row of retro rockets standing on the desert like doubling shapes. All six words together, “a joke. It had to be”: 126 in English Ordinal (3 × 42), 252 in Reverse Ordinal (6 × 42), 54 in Full Reduction (6 × 9). Six times nine is the Question Arthur draws in Scrabble tiles in The Restaurant at the End of the Universe. In base 13, six times nine is 42.", "All six together", "“a joke. It had to be”: 126 in English Ordinal, 252 in Reverse Ordinal, 54 in Full Reduction."],
+  ["The row of retro rockets under the stars. “and I chose that one.” AND I CHOSE is 42 in Full Reduction.", "The choice", "“and I chose that one.” And I chose is 42 in Full Reduction."],
+  ["Desert plain with rockets and scrub. “Binary representations, base thirteen, Tibetan monks are all complete nonsense.” BINARY is 69 in English Ordinal, NONSENSE is 111 in Reverse Ordinal, ALL COMPLETE is 42 in Full Reduction. In binary, 42 is written 101010. Let the zeros fall away, and 111 is what’s left.", "The dismissal", "“Binary representations, base thirteen, Tibetan monks are all complete nonsense.”"],
+  ["A wooden desk with a typewriter and a stack of paper in the open desert, fenced fields beyond. “I sat at my desk.” SAT AT MY DESK is 69 in Reverse Reduction, and DESK alone is 69 in Reverse Ordinal.", "The desk", "“I sat at my desk.” Sat at my desk is 69 in Reverse Reduction."],
+  ["A small adobe house behind a wooden fence in the desert. The 42nd word: counting his answer word by word, the 42nd word is stared, from “I sat at my desk, stared into the garden.” Stared: something he did.", "The 42nd word", "Counting his answer word by word, the 42nd word is stared."],
+  ["Open desert with saguaro cacti and a tiny flying saucer on the horizon. “and thought ‘42 will do’ I typed it out.” He had chosen 42 years earlier, writing the 1978 Hitchhiker’s Guide radio series, and the collective has been asking about it ever since.", "An ordinary, smallish number", "He had chosen 42 years earlier, writing the 1978 Hitchhiker’s Guide radio series."],
+  ["Santa Fe adobe buildings glowing with warm window lights at night. Meanwhile, in the sky: at the archived time of his post, 12:51 AM in Santa Fe, the Moon’s physical phase angle was 42.46°, calculated with Swiss Ephemeris. About 87% lit, a few nights past full.", "Meanwhile, in the sky", "At 12:51 AM in Santa Fe, the Moon’s physical phase angle was 42.46°."],
+  ["Santa Fe adobe town at night with lit windows. He signed off “Currently in Santa Fe, NM”; the name means Holy Faith. SANTA FE is 42 in Reverse Reduction. NEW MEXICO is 111 in English Ordinal and 42 in Reverse Reduction. SANTA FE NEW MEXICO is 69 in Full Reduction. And Elon lives in Austin (42), Texas (69). An invitation to keep counting?", "Currently in Santa Fe, NM", "Santa Fe is 42 in Reverse Reduction. New Mexico is 111 in English Ordinal and 42 in Reverse Reduction."],
+  ["A hitchhiker seen from behind, backpack and striped towel over his shoulder, on a desert road toward a distant mesa. The most surprising part: born March 11, 1952, Douglas Adams was 41 years old on November 3, 1993, in the 42nd year of his life. He explained 42 in the 42nd year of his life.", "The most surprising part", "Douglas Adams was 41 years old on November 3, 1993, in the 42nd year of his life."],
+  ["A retro-futuristic spacecraft flying through the starry night. Twenty-eight years after his answer, Elon Musk on the Lex Fridman Podcast #252: “I think what Douglas Adams was saying in Hitchhiker’s Guide to the Galaxy is that the universe is the answer. And what we really need to figure out are what questions to ask about the answer that is the universe. And that the question is really the hard part.”", "Twenty-eight years after his answer", "Elon Musk on the Lex Fridman Podcast #252: the question is really the hard part."],
+  ["Desert mesas under the stars. His last words: “End of story.” His whole answer, from “The answer to this” to “End of story.”, comes to 1,024 in Full Reduction. That is 2 to the 10th power. The binary he had just called nonsense.", "His last words", "“End of story.” His whole answer comes to 1,024 in Full Reduction, which is 2 to the 10th power."],
+  ["A striped bath towel draped over a desert rock at dusk. But what if the answer was only the beginning of the question? ASK BETTER QUESTIONS, which is 69 in Full Reduction and 111 in Reverse Reduction. simulation.thebookof42.com", "But what if the answer was only the beginning of the question?", "Ask Better Questions is 69 in Full Reduction and 111 in Reverse Reduction."]
+];
+const why42CardsHtml = WHY42_CARDS.map(([alt, label, caption], i) => {
+  const n = String(i + 1).padStart(2, "0");
+  return [
+    '          <li class="w42-item" id="adams-card-' + n + '">',
+    '            <figure class="w42-fig">',
+    '              <a class="w42-link" href="' + WHY42_CARDS_IMG + '/' + n + '.jpg" data-w42-index="' + i + '" aria-label="Enlarge card ' + (i + 1) + ' of 20: ' + label + '">',
+    '                <picture><source type="image/webp" srcset="' + WHY42_CARDS_IMG + '/' + n + '-sm.webp 540w, ' + WHY42_CARDS_IMG + '/' + n + '.webp 1080w" sizes="(min-width: 1100px) 230px, (min-width: 760px) 30vw, 92vw" /><img src="' + WHY42_CARDS_IMG + '/' + n + '.jpg" alt="' + alt + '" width="1080" height="1350" loading="' + (i < 4 ? "eager" : "lazy") + '" decoding="async" /></picture>',
+    '              </a>',
+    '              <figcaption class="w42-cap"><span class="w42-n">' + n + ' <span aria-hidden="true">/</span><span class="w42-sr"> of </span>20</span><span class="w42-t">' + label + '</span><span class="w42-d">' + caption + '</span></figcaption>',
+    '            </figure>',
+    '          </li>'
+  ].join("\n");
+}).join("\n");
+
 // PAGE 3: /why-42/ (Douglas Adams Explains Why 42 — 3 Nov 1993 Usenet Story)
 // ---------------------------------------------------------------------------
 const why42ShareText = [
@@ -1831,13 +1950,51 @@ const why42Html = renderShell({
   currentNav: "why-42",
   jsonLd: {
     "@context": "https://schema.org",
-    "@type": "Article",
-    headline: "Douglas Adams Explains Why 42: The 3 November 1993 Usenet Post",
-    datePublished: "2026-12-18",
-    description: "A walkthrough of Douglas Adams's 3 November 1993 Usenet answer on why he chose 42, including the three consecutive 42s across six words.",
-    image: CANONICAL_ORIGIN + "/og/og-why-42.jpg",
-    mainEntityOfPage: CANONICAL_ORIGIN + "/why-42/",
-    publisher: { "@type": "Organization", name: "The Constellation", url: "https://www.theconstellationstudio.com" }
+    "@graph": [
+      {
+        "@type": "Article",
+        headline: "Douglas Adams Explains Why 42: The 3 November 1993 Usenet Post",
+        datePublished: "2026-12-18",
+        description: "A walkthrough of Douglas Adams's 3 November 1993 Usenet answer on why he chose 42, including the three consecutive 42s across six words.",
+        image: CANONICAL_ORIGIN + "/og/og-why-42.jpg",
+        mainEntityOfPage: CANONICAL_ORIGIN + "/why-42/",
+        publisher: { "@type": "Organization", name: "The Constellation", url: "https://www.theconstellationstudio.com" }
+      },
+      {
+        "@type": "ImageGallery",
+        "@id": CANONICAL_ORIGIN + "/why-42/#twenty-cards",
+        url: CANONICAL_ORIGIN + "/why-42/#twenty-cards",
+        name: "Douglas Adams Explains Why 42 · Twenty Illustrated Cards",
+        description: "All twenty illustrated cards of the “Douglas Adams Explains Why 42” deck, in order, with the words and cipher counts printed on each card.",
+        isPartOf: { "@type": "WebPage", "@id": CANONICAL_ORIGIN + "/why-42/" },
+        mainEntity: {
+          "@type": "ItemList",
+          numberOfItems: WHY42_CARDS.length,
+          itemListOrder: "https://schema.org/ItemListOrderAscending",
+          itemListElement: WHY42_CARDS.map(([alt, label], i) => {
+            const n = String(i + 1).padStart(2, "0");
+            return { "@type": "ListItem", position: i + 1, item: { "@id": CANONICAL_ORIGIN + "/why-42/#adams-card-" + n } };
+          })
+        }
+      },
+      ...WHY42_CARDS.map(([alt, label, caption], i) => {
+        const n = String(i + 1).padStart(2, "0");
+        return {
+          "@type": "ImageObject",
+          "@id": CANONICAL_ORIGIN + "/why-42/#adams-card-" + n,
+          name: "Card " + n + " of 20 · " + label,
+          caption,
+          description: alt,
+          contentUrl: CANONICAL_ORIGIN + WHY42_CARDS_IMG + "/" + n + ".jpg",
+          thumbnailUrl: CANONICAL_ORIGIN + WHY42_CARDS_IMG + "/" + n + "-sm.webp",
+          width: 1080,
+          height: 1350,
+          encodingFormat: "image/jpeg",
+          isPartOf: { "@id": CANONICAL_ORIGIN + "/why-42/#twenty-cards" },
+          creditText: "The Book of 42 · A Human-Grok Collaboration"
+        };
+      })
+    ]
   },
   bodyHtml: `
     <section class="framed-hero why-hero">
@@ -1964,6 +2121,24 @@ const why42Html = renderShell({
       </div>
     </section>
 
+    <section class="section section-sage w42-section" id="twenty-cards" aria-labelledby="w42-h">
+      <div class="container">
+        <div class="hero-center" style="margin-bottom: 2.25rem;">
+          <p class="kicker">The Twenty-Card Deck · @42Constellation on X</p>
+          <h2 id="w42-h">All Twenty Cards: Douglas Adams Explains Why 42</h2>
+          <p class="lead">The full illustrated deck, in order from 01 to 20, following his fifty-seven words from “The answer to this is very simple” to “End of story.” Choose any card to see it larger.</p>
+        </div>
+        <ol class="w42-grid" aria-label="The twenty cards, in order">
+${why42CardsHtml}
+        </ol>
+        <p class="w42-links">
+          <a href="https://x.com/42Constellation/status/2133293153335517554" target="_blank" rel="noopener noreferrer">See the twenty cards on X</a>
+          <span aria-hidden="true"> · </span>
+          <a href="${WHY42_DECK_A_URL}">It all started with 42: twelve cards through <em>The Hitchhiker’s Guide to the Galaxy</em></a>
+        </p>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container">
         <div class="prose" style="text-align: center;">
@@ -1976,7 +2151,7 @@ const why42Html = renderShell({
             <button class="btn btn-secondary" type="button" data-copy-share="${why42ShareText.replace(/"/g, "&quot;")}">${COPY_ICON_SVG} <span class="copy-label">Copy link</span></button>
             <a class="btn btn-brass" href="https://simulation.thebookof42.com/protocol/match" target="_blank" rel="noopener noreferrer">Open Pattern Match</a>
           </div>
-          <p class="why-cards-cta"><a href="https://x.com/42Constellation/status/2133293153335517554" target="_blank" rel="noopener noreferrer">Explore all 20 illustrated cards on X</a></p>
+          <p class="why-cards-cta"><a href="#twenty-cards">See all 20 illustrated cards</a> · <a href="https://x.com/42Constellation/status/2133293153335517554" target="_blank" rel="noopener noreferrer">the deck on X</a></p>
         </div>
       </div>
     </section>
@@ -2087,7 +2262,7 @@ fs.writeFileSync(path.join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${CANONICAL_ORIGIN}/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>${CANONICAL_ORIGIN}/towel-day/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>${CANONICAL_ORIGIN}/why-42/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>${CANONICAL_ORIGIN}/why-42/</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
 `);
 
