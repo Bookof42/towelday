@@ -49,6 +49,55 @@ If you keep the ephemeris files somewhere else, pass `--ephe-dir /path/to/ephe` 
 
 The scripts use the Swiss Ephemeris Python bindings with the JPL DE441-based `.se1` files, whose SHA-256 checksums are listed in `verification/ephe-sha256.txt`. Each script writes or prints the same numbers stored in its matching JSON file. See the Quickstart above for setup.
 
+## Two Different Tests: The 8,000-Year Headline Test and the 3,000-Year All-Coordinates Baseline
+
+This repository reports two separate tests over two different spans of time. They answer different questions, and the numbers from one should not be read as numbers from the other.
+
+1. **The 8,000-year headline test (5000 BCE to AD 3000)** asks about one coordinate and one elapsed span: three bodies crossing **4°20′** with an elapsed span of **4 h 20 m XX s**. This is the span of the repository’s primary First Towel Day sweep.
+2. **The 3,000-year all-coordinates look-elsewhere baseline (AD 1 to AD 3000)** asks how often the adjacent-sign pattern occurs at **any** of the 1,800 degree-minute coordinates, with any elapsed span up to 4 h 21 min. This is the span of the repository’s original all-coordinates sweep, whose Sun + Moon + Saturn baseline is 102 hits.
+
+Both tests use `verification/look_elsewhere_sensitivity.py` and the same Swiss Ephemeris conventions as the rest of this repository (FLG_SWIEPH, JPL DE441-based `.se1` files, apparent geocentric tropical ecliptic longitude of date). “Any 3 of the 9 bodies” means any three distinct bodies from the Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune. The “adjacent-sign role pattern” is the First Towel Day geometry: two bodies at the coordinate in one sign, and the Moon at the same coordinate in the next sign.
+
+### 1. 8,000-Year Headline Test (5000 BCE to AD 3000): 4°20′ in 4 h 20 m
+
+“4 h 20 m XX s” means 260.0 ≤ span < 261.0 min. The last column relaxes the clock to the repository’s baseline window, span ≤ 261.0 min (4 h 21 m).
+
+| Test at 4°20′ | Span 4 h 20 m XX s | Span ≤ 4 h 21 min |
+|---|---|---|
+| Sun + Moon + Saturn, adjacent-sign role pattern | **1**: 25 May 2001 (4 h 20 m 31.28 s) | **1** |
+| Any 3 of the 9 bodies, adjacent-sign role pattern | **1**: 25 May 2001 | 26 |
+| Any 3 of the 9 bodies, any signs, any order | **5**: 20 July 4445 BCE (Venus, Mercury, Moon), 29 May 2935 BCE (Moon, Mercury, Venus), 10 September 1450 BCE (Venus, Sun, Moon), 14 October AD 1208 (Uranus, Venus, Moon), and 25 May 2001 (Saturn, Moon, Sun) | 799 |
+
+Over the full 8,000 years, three bodies cross 4°20′ in 4 h 20 m XX s five times when signs and order are ignored. Only one of those five, 25 May 2001, has the adjacent-sign geometry, and it is the Sun, Moon and Saturn alignment of the First Towel Day. Even allowing any three of the nine bodies, that geometry at 4°20′ in 4 h 20 m XX s occurs once in 8,000 years.
+
+```bash
+cd verification
+python3 look_elsewhere_sensitivity.py headline-8000
+```
+
+This writes `verification/results/headline_8000yr_420_4h20m.json`, which lists every hit, and also repeats the same test restricted to AD 1–3000 for comparison with section 2.
+
+### 2. 3,000-Year All-Coordinates Look-Elsewhere Baseline (AD 1 to AD 3000, All 1,800 Degree-Minute Marks)
+
+This secondary test widens the search to every degree-minute coordinate and, unless a row says otherwise, to any elapsed span up to 261 min. An “episode” groups hits of the same three bodies whose times fall within 2 days of each other.
+
+| Tier | Test | At 4°20′ | All 1,800 coordinates |
+|---|---|---|---|
+| 1 | Sun + Moon + Saturn, adjacent-sign role pattern | **1** (25 May 2001) | **102** hits (**48** episodes), matching the original baseline in this repository |
+| 2 | Sun + Moon + any 1 planet, adjacent-sign role pattern | **9** (Mercury 5, Venus 2, Saturn 1, Neptune 1; Mars, Jupiter and Uranus 0) | **9,046** hits (**751** episodes) |
+| 3 | Any 3 of the 9 bodies, adjacent-sign role pattern, at the four 42 marks | **11**; 0°42′ **10**, 14°20′ **7**, 24°20′ **2**; **30** across the four marks (about 1 per century) | 14,237 hits (1,492 episodes) |
+| 4 | Any 3 of the 9 bodies, any signs, any order | **307** (about 1 every 9.8 years) | **559,679** hits (**102,178** episodes) |
+| 5 | Any 3 of the 9 bodies, any signs, any order, at 4°20′, with an elapsed span of 4 h 20 m XX s (260.0 ≤ span < 261.0 min) | **2**: 14 October AD 1208 (Uranus Virgo, Venus Libra, Moon Sagittarius; 4 h 20 m 44.22 s) and 25 May 2001 (Saturn Gemini, Moon Cancer, Sun Gemini; 4 h 20 m 31.28 s). With the adjacent-sign role pattern: **1** (25 May 2001) | — |
+
+Read fairly, the table shows both sides. Dropping the sign-role constraint and the 4 h 20 m clock match makes alignments common, as a look-elsewhere critique predicts: any three bodies at 4°20′ within 261 min occur about once a decade. Keeping the adjacent-sign geometry keeps the pattern rare even when any three of the nine bodies and all four 42 marks are allowed, about once a century. Requiring that the elapsed span itself reads 4 h 20 m leaves two hits at 4°20′ in AD 1–3000, and only one of them, 25 May 2001, has the adjacent-sign geometry. As noted in `verification/README.md`, these are empirical frequencies, not significance tests.
+
+```bash
+cd verification
+python3 look_elsewhere_sensitivity.py run-all --jobs 8
+```
+
+This sweeps AD 1–3000 in 12 chunks, one process per chunk, and writes `verification/results/look_elsewhere_sensitivity_summary.json` (the counts above) and `verification/results/look_elsewhere_sensitivity_events.json` (the event lists behind tiers 1, 2, 3 and 5, plus every any-sign hit at 4°20′). A single chunk can be run with `sweep --chunk I --chunks 12`, and `summarize` rebuilds the results from chunk files already on disk. Run `python3 look_elsewhere_sensitivity.py --help` for all options. A full sweep takes roughly 20 minutes per chunk on one core.
+
 ## License
 
 The code in this repository is released under the MIT License. See [LICENSE](LICENSE).

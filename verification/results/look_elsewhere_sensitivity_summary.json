@@ -1,0 +1,178 @@
+{
+ "analysis": "Expanded look-elsewhere sensitivity analysis, AD 1 to AD 3000",
+ "ephemeris": "Swiss Ephemeris (pyswisseph), FLG_SWIEPH, JPL DE441-based .se1 files",
+ "bodies": "Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune",
+ "definitions": {
+  "coordinate": "whole arcminute D°MM′ within a sign (longitude mod 30°); 1,800 coordinates",
+  "role_pattern": "two bodies at D°MM′ of sign k, the Moon at D°MM′ of the next sign (k+1) mod 12",
+  "span": "latest minus earliest of the three crossing times; match if span <= 261.0 min",
+  "range": "AD 1 to AD 3000; counted by the Sun crossing, or the earliest crossing if the Sun is absent",
+  "episode": "hits of the same three bodies whose anchors lie within 2 days"
+ },
+ "input_files": 12,
+ "tiers": [
+  {
+   "tier": 1,
+   "test": "Sun + Moon + Saturn, adjacent-sign role pattern, span <= 261 min",
+   "at_4deg20": {
+    "hits": 1,
+    "episodes": 1
+   },
+   "all_1800_coords": {
+    "hits": 102,
+    "episodes": 48
+   },
+   "at_4deg20_events": [
+    {
+     "bodies": [
+      "Saturn",
+      "Moon",
+      "Sun"
+     ],
+     "signs": [
+      "Gemini",
+      "Cancer",
+      "Gemini"
+     ],
+     "coord": "4°20′",
+     "span_hms": "4h 20m 31.28s",
+     "span_min": 260.5214,
+     "role_pattern": true,
+     "times_ut": [
+      "AD 2001-05-25 07:32:06.79 UT (Greg)",
+      "AD 2001-05-25 10:02:10.54 UT (Greg)",
+      "AD 2001-05-25 11:52:38.07 UT (Greg)"
+     ]
+    }
+   ]
+  },
+  {
+   "tier": 2,
+   "test": "Sun + Moon + any 1 planet, adjacent-sign role pattern, span <= 261 min",
+   "at_4deg20": {
+    "hits": 9,
+    "episodes": 9
+   },
+   "all_1800_coords": {
+    "hits": 9046,
+    "episodes": 751
+   },
+   "by_planet": {
+    "Mercury": {
+     "at_4deg20": 5,
+     "all_1800_coords": 5806,
+     "episodes_all_1800_coords": 384
+    },
+    "Venus": {
+     "at_4deg20": 2,
+     "all_1800_coords": 2225,
+     "episodes_all_1800_coords": 143
+    },
+    "Mars": {
+     "at_4deg20": 0,
+     "all_1800_coords": 630,
+     "episodes_all_1800_coords": 55
+    },
+    "Jupiter": {
+     "at_4deg20": 0,
+     "all_1800_coords": 214,
+     "episodes_all_1800_coords": 55
+    },
+    "Saturn": {
+     "at_4deg20": 1,
+     "all_1800_coords": 102,
+     "episodes_all_1800_coords": 48
+    },
+    "Uranus": {
+     "at_4deg20": 0,
+     "all_1800_coords": 45,
+     "episodes_all_1800_coords": 42
+    },
+    "Neptune": {
+     "at_4deg20": 1,
+     "all_1800_coords": 24,
+     "episodes_all_1800_coords": 24
+    }
+   }
+  },
+  {
+   "tier": 3,
+   "test": "Any 3 of the 9 bodies, adjacent-sign role pattern, span <= 261 min, at the four 42 marks",
+   "by_mark": {
+    "0°42′": 10,
+    "4°20′": 11,
+    "14°20′": 7,
+    "24°20′": 2
+   },
+   "total_four_marks": 30,
+   "all_1800_coords": {
+    "hits": 14237,
+    "episodes": 1492
+   }
+  },
+  {
+   "tier": 4,
+   "test": "Any 3 of the 9 bodies, any signs, any order, span <= 261 min",
+   "at_4deg20": {
+    "hits": 307,
+    "episodes": 307
+   },
+   "all_1800_coords": {
+    "hits": 559679,
+    "episodes": 102178
+   }
+  },
+  {
+   "tier": 5,
+   "test": "Any 3 of the 9 bodies, any signs, any order, at 4°20′, with 260.0 <= span_min < 261.0 (4h 20m XXs)",
+   "at_4deg20": {
+    "hits": 2,
+    "with_role_pattern": 1
+   },
+   "at_4deg20_events": [
+    {
+     "bodies": [
+      "Uranus",
+      "Venus",
+      "Moon"
+     ],
+     "signs": [
+      "Virgo",
+      "Libra",
+      "Sagittarius"
+     ],
+     "coord": "4°20′",
+     "span_hms": "4h 20m 44.22s",
+     "span_min": 260.7371,
+     "role_pattern": false,
+     "times_ut": [
+      "AD 1208-10-14 02:18:27.16 UT (Jul)",
+      "AD 1208-10-14 05:32:13.20 UT (Jul)",
+      "AD 1208-10-14 06:39:11.38 UT (Jul)"
+     ]
+    },
+    {
+     "bodies": [
+      "Saturn",
+      "Moon",
+      "Sun"
+     ],
+     "signs": [
+      "Gemini",
+      "Cancer",
+      "Gemini"
+     ],
+     "coord": "4°20′",
+     "span_hms": "4h 20m 31.28s",
+     "span_min": 260.5214,
+     "role_pattern": true,
+     "times_ut": [
+      "AD 2001-05-25 07:32:06.79 UT (Greg)",
+      "AD 2001-05-25 10:02:10.54 UT (Greg)",
+      "AD 2001-05-25 11:52:38.07 UT (Greg)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9419 @@
+{
+ "note": "Filtered event lists behind the summary. Nine bodies, span <= 261 min, AD 1 to AD 3000.",
+ "sun_moon_saturn_role_all_coords": [
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Aries",
+    "Taurus",
+    "Aries"
+   ],
+   "coord": "5°30′",
+   "span_hms": "2h 22m 09.95s",
+   "span_min": 142.1659,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 84-03-27 13:51:41.62 UT (Jul)",
+    "AD 84-03-27 15:11:03.00 UT (Jul)",
+    "AD 84-03-27 16:13:51.58 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Taurus",
+    "Aries",
+    "Aries"
+   ],
+   "coord": "5°31′",
+   "span_hms": "1h 44m 22.78s",
+   "span_min": 104.3797,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 84-03-27 15:13:00.91 UT (Jul)",
+    "AD 84-03-27 16:38:33.55 UT (Jul)",
+    "AD 84-03-27 16:57:23.69 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Aquarius"
+   ],
+   "coord": "21°06′",
+   "span_hms": "4h 15m 09.51s",
+   "span_min": 255.1585,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 137-01-11 14:18:14.99 UT (Jul)",
+    "AD 137-01-11 16:34:55.79 UT (Jul)",
+    "AD 137-01-11 18:33:24.49 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Aquarius",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "11°30′",
+   "span_hms": "2h 23m 07.69s",
+   "span_min": 143.1281,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 195-01-02 02:56:38.36 UT (Jul)",
+    "AD 195-01-02 03:49:37.64 UT (Jul)",
+    "AD 195-01-02 05:19:46.05 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Aquarius",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "11°31′",
+   "span_hms": "4h 18m 20.68s",
+   "span_min": 258.3447,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 195-01-02 02:58:35.99 UT (Jul)",
+    "AD 195-01-02 05:43:22.48 UT (Jul)",
+    "AD 195-01-02 07:16:56.67 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Gemini",
+    "Gemini",
+    "Cancer"
+   ],
+   "coord": "8°07′",
+   "span_hms": "3h 04m 55.52s",
+   "span_min": 184.9254,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 412-05-29 06:46:01.13 UT (Jul)",
+    "AD 412-05-29 07:25:04.17 UT (Jul)",
+    "AD 412-05-29 09:50:56.65 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Gemini",
+    "Cancer",
+    "Gemini"
+   ],
+   "coord": "8°08′",
+   "span_hms": "3h 16m 57.39s",
+   "span_min": 196.9565,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 412-05-29 07:11:12.29 UT (Jul)",
+    "AD 412-05-29 09:52:58.17 UT (Jul)",
+    "AD 412-05-29 10:28:09.68 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Sagittarius",
+    "Capricorn"
+   ],
+   "coord": "5°50′",
+   "span_hms": "3h 25m 35.82s",
+   "span_min": 205.5971,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 485-11-25 22:27:11.21 UT (Jul)",
+    "AD 485-11-25 23:52:18.30 UT (Jul)",
+    "AD 485-11-26 01:52:47.03 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Aquarius"
+   ],
+   "coord": "21°04′",
+   "span_hms": "3h 00m 11.85s",
+   "span_min": 180.1975,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 490-01-09 07:16:15.87 UT (Jul)",
+    "AD 490-01-09 08:00:47.61 UT (Jul)",
+    "AD 490-01-09 10:16:27.72 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Capricorn",
+    "Aquarius",
+    "Capricorn"
+   ],
+   "coord": "21°05′",
+   "span_hms": "3h 42m 11.31s",
+   "span_min": 222.1885,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 490-01-09 07:39:54.54 UT (Jul)",
+    "AD 490-01-09 10:18:20.51 UT (Jul)",
+    "AD 490-01-09 11:22:05.85 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Cancer",
+    "Cancer",
+    "Leo"
+   ],
+   "coord": "1°58′",
+   "span_hms": "3h 06m 18.34s",
+   "span_min": 186.3056,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 502-06-22 23:16:02.02 UT (Jul)",
+    "AD 502-06-23 01:56:42.79 UT (Jul)",
+    "AD 502-06-23 02:22:20.36 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Cancer",
+    "Cancer",
+    "Leo"
+   ],
+   "coord": "1°59′",
+   "span_hms": "0h 02m 59.08s",
+   "span_min": 2.9847,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 502-06-23 02:21:17.62 UT (Jul)",
+    "AD 502-06-23 02:21:52.81 UT (Jul)",
+    "AD 502-06-23 02:24:16.70 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Leo",
+    "Cancer",
+    "Cancer"
+   ],
+   "coord": "2°00′",
+   "span_hms": "3h 00m 20.64s",
+   "span_min": 180.344,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 502-06-23 02:26:13.05 UT (Jul)",
+    "AD 502-06-23 02:47:02.82 UT (Jul)",
+    "AD 502-06-23 05:26:33.69 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Aquarius"
+   ],
+   "coord": "11°10′",
+   "span_hms": "3h 36m 17.96s",
+   "span_min": 216.2993,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 547-12-30 12:44:13.65 UT (Jul)",
+    "AD 547-12-30 15:41:55.76 UT (Jul)",
+    "AD 547-12-30 16:20:31.61 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Aquarius"
+   ],
+   "coord": "11°11′",
+   "span_hms": "0h 16m 51.64s",
+   "span_min": 16.8607,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 547-12-30 16:05:30.24 UT (Jul)",
+    "AD 547-12-30 16:21:40.84 UT (Jul)",
+    "AD 547-12-30 16:22:21.88 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Aquarius",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "11°12′",
+   "span_hms": "3h 24m 41.30s",
+   "span_min": 204.6884,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 547-12-30 16:24:12.15 UT (Jul)",
+    "AD 547-12-30 16:29:04.73 UT (Jul)",
+    "AD 547-12-30 19:48:53.45 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Gemini",
+    "Cancer",
+    "Gemini"
+   ],
+   "coord": "4°52′",
+   "span_hms": "2h 53m 44.47s",
+   "span_min": 173.7412,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 559-05-25 07:07:37.52 UT (Jul)",
+    "AD 559-05-25 07:20:51.62 UT (Jul)",
+    "AD 559-05-25 10:01:21.99 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "4°53′",
+   "span_hms": "3h 03m 58.54s",
+   "span_min": 183.9757,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 559-05-25 07:22:33.54 UT (Jul)",
+    "AD 559-05-25 10:10:20.67 UT (Jul)",
+    "AD 559-05-25 10:26:32.08 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Virgo",
+    "Virgo",
+    "Libra"
+   ],
+   "coord": "10°52′",
+   "span_hms": "3h 33m 26.78s",
+   "span_min": 213.4464,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 566-09-01 23:42:19.42 UT (Jul)",
+    "AD 566-09-02 00:36:47.82 UT (Jul)",
+    "AD 566-09-02 03:15:46.20 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Virgo",
+    "Libra",
+    "Virgo"
+   ],
+   "coord": "10°53′",
+   "span_hms": "3h 44m 46.17s",
+   "span_min": 224.7694,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 566-09-02 00:06:45.92 UT (Jul)",
+    "AD 566-09-02 03:17:36.82 UT (Jul)",
+    "AD 566-09-02 03:51:32.09 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Gemini",
+    "Gemini",
+    "Cancer"
+   ],
+   "coord": "28°58′",
+   "span_hms": "2h 31m 41.27s",
+   "span_min": 151.6879,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 649-06-18 09:00:14.69 UT (Jul)",
+    "AD 649-06-18 11:25:06.99 UT (Jul)",
+    "AD 649-06-18 11:31:55.97 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "28°59′",
+   "span_hms": "0h 30m 49.16s",
+   "span_min": 30.8193,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 649-06-18 11:33:46.25 UT (Jul)",
+    "AD 649-06-18 11:50:17.78 UT (Jul)",
+    "AD 649-06-18 12:04:35.41 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "29°00′",
+   "span_hms": "3h 33m 19.15s",
+   "span_min": 213.3192,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 649-06-18 11:35:36.54 UT (Jul)",
+    "AD 649-06-18 12:15:28.58 UT (Jul)",
+    "AD 649-06-18 15:08:55.69 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Capricorn",
+    "Sagittarius",
+    "Sagittarius"
+   ],
+   "coord": "12°40′",
+   "span_hms": "3h 59m 45.13s",
+   "span_min": 239.7522,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 927-11-29 20:27:53.75 UT (Jul)",
+    "AD 927-11-29 21:25:29.81 UT (Jul)",
+    "AD 927-11-30 00:27:38.88 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Virgo",
+    "Libra",
+    "Virgo"
+   ],
+   "coord": "17°43′",
+   "span_hms": "1h 45m 17.54s",
+   "span_min": 105.2923,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1008-09-04 22:51:39.13 UT (Jul)",
+    "AD 1008-09-04 23:48:56.37 UT (Jul)",
+    "AD 1008-09-05 00:36:56.67 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Libra",
+    "Virgo",
+    "Virgo"
+   ],
+   "coord": "17°44′",
+   "span_hms": "2h 15m 11.84s",
+   "span_min": 135.1973,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1008-09-04 23:50:52.02 UT (Jul)",
+    "AD 1008-09-05 01:01:23.63 UT (Jul)",
+    "AD 1008-09-05 02:06:03.86 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Leo",
+    "Virgo",
+    "Leo"
+   ],
+   "coord": "2°41′",
+   "span_hms": "3h 02m 04.45s",
+   "span_min": 182.0742,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1034-07-20 17:33:50.53 UT (Jul)",
+    "AD 1034-07-20 18:36:12.73 UT (Jul)",
+    "AD 1034-07-20 20:35:54.98 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Virgo",
+    "Leo",
+    "Leo"
+   ],
+   "coord": "2°42′",
+   "span_hms": "2h 22m 52.13s",
+   "span_min": 142.8688,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1034-07-20 18:38:03.81 UT (Jul)",
+    "AD 1034-07-20 20:41:23.69 UT (Jul)",
+    "AD 1034-07-20 21:00:55.94 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Pisces",
+    "Aquarius",
+    "Aquarius"
+   ],
+   "coord": "8°39′",
+   "span_hms": "4h 07m 53.12s",
+   "span_min": 247.8853,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1227-01-21 10:46:37.87 UT (Jul)",
+    "AD 1227-01-21 11:49:08.45 UT (Jul)",
+    "AD 1227-01-21 14:54:30.99 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "11°18′",
+   "span_hms": "3h 31m 44.35s",
+   "span_min": 211.7391,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1354-05-25 05:03:24.90 UT (Jul)",
+    "AD 1354-05-25 06:11:11.09 UT (Jul)",
+    "AD 1354-05-25 08:35:09.25 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "11°19′",
+   "span_hms": "4h 09m 27.75s",
+   "span_min": 249.4625,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1354-05-25 05:05:00.39 UT (Jul)",
+    "AD 1354-05-25 09:00:16.58 UT (Jul)",
+    "AD 1354-05-25 09:14:28.14 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Virgo",
+    "Virgo",
+    "Libra"
+   ],
+   "coord": "17°55′",
+   "span_hms": "2h 57m 22.81s",
+   "span_min": 177.3802,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1361-09-02 16:35:16.41 UT (Jul)",
+    "AD 1361-09-02 17:21:06.18 UT (Jul)",
+    "AD 1361-09-02 19:32:39.22 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Virgo",
+    "Libra",
+    "Virgo"
+   ],
+   "coord": "17°56′",
+   "span_hms": "3h 34m 38.60s",
+   "span_min": 214.6433,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1361-09-02 16:59:48.47 UT (Jul)",
+    "AD 1361-09-02 19:34:40.43 UT (Jul)",
+    "AD 1361-09-02 20:34:27.07 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Leo",
+    "Cancer",
+    "Cancer"
+   ],
+   "coord": "5°40′",
+   "span_hms": "3h 10m 48.51s",
+   "span_min": 190.8084,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1444-06-18 12:53:03.11 UT (Jul)",
+    "AD 1444-06-18 13:27:23.94 UT (Jul)",
+    "AD 1444-06-18 16:03:51.62 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Leo",
+    "Cancer",
+    "Cancer"
+   ],
+   "coord": "5°41′",
+   "span_hms": "3h 37m 03.50s",
+   "span_min": 217.0583,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1444-06-18 12:54:41.96 UT (Jul)",
+    "AD 1444-06-18 16:29:01.96 UT (Jul)",
+    "AD 1444-06-18 16:31:45.46 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Pisces",
+    "Aries",
+    "Pisces"
+   ],
+   "coord": "6°25′",
+   "span_hms": "3h 28m 54.56s",
+   "span_min": 208.9093,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1553-02-15 03:41:16.41 UT (Jul)",
+    "AD 1553-02-15 04:50:37.77 UT (Jul)",
+    "AD 1553-02-15 07:10:10.97 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Aries",
+    "Pisces",
+    "Pisces"
+   ],
+   "coord": "6°26′",
+   "span_hms": "2h 41m 40.46s",
+   "span_min": 161.6743,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1553-02-15 04:52:26.88 UT (Jul)",
+    "AD 1553-02-15 06:57:07.60 UT (Jul)",
+    "AD 1553-02-15 07:34:07.34 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Aquarius"
+   ],
+   "coord": "9°48′",
+   "span_hms": "2h 36m 33.98s",
+   "span_min": 156.5663,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1606-12-31 11:50:02.22 UT (Greg)",
+    "AD 1606-12-31 12:32:41.29 UT (Greg)",
+    "AD 1606-12-31 14:26:36.20 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Capricorn",
+    "Aquarius",
+    "Capricorn"
+   ],
+   "coord": "9°49′",
+   "span_hms": "2h 18m 20.44s",
+   "span_min": 138.3406,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1606-12-31 12:56:13.14 UT (Greg)",
+    "AD 1606-12-31 14:28:12.05 UT (Greg)",
+    "AD 1606-12-31 15:14:33.57 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Taurus",
+    "Taurus",
+    "Gemini"
+   ],
+   "coord": "23°09′",
+   "span_hms": "2h 06m 16.99s",
+   "span_min": 126.2831,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1706-05-14 12:25:02.47 UT (Greg)",
+    "AD 1706-05-14 12:45:14.72 UT (Greg)",
+    "AD 1706-05-14 14:31:19.46 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Taurus",
+    "Gemini",
+    "Taurus"
+   ],
+   "coord": "23°10′",
+   "span_hms": "2h 20m 09.82s",
+   "span_min": 140.1636,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1706-05-14 13:10:10.05 UT (Greg)",
+    "AD 1706-05-14 14:33:00.97 UT (Greg)",
+    "AD 1706-05-14 15:30:19.87 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Scorpio",
+    "Libra",
+    "Libra"
+   ],
+   "coord": "4°54′",
+   "span_hms": "3h 43m 30.32s",
+   "span_min": 223.5053,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1745-09-27 19:54:30.79 UT (Greg)",
+    "AD 1745-09-27 21:16:46.29 UT (Greg)",
+    "AD 1745-09-27 23:38:01.11 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Leo",
+    "Leo",
+    "Virgo"
+   ],
+   "coord": "19°39′",
+   "span_hms": "1h 48m 24.95s",
+   "span_min": 108.4158,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1771-08-12 16:17:44.16 UT (Greg)",
+    "AD 1771-08-12 16:41:21.01 UT (Greg)",
+    "AD 1771-08-12 18:06:09.10 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Leo",
+    "Virgo",
+    "Leo"
+   ],
+   "coord": "19°40′",
+   "span_hms": "2h 19m 06.00s",
+   "span_min": 139.1001,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1771-08-12 17:06:18.85 UT (Greg)",
+    "AD 1771-08-12 18:07:44.97 UT (Greg)",
+    "AD 1771-08-12 19:25:24.86 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Cancer",
+    "Cancer",
+    "Leo"
+   ],
+   "coord": "11°58′",
+   "span_hms": "3h 26m 48.13s",
+   "span_min": 206.8022,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1886-07-03 22:29:57.41 UT (Greg)",
+    "AD 1886-07-04 01:49:43.01 UT (Greg)",
+    "AD 1886-07-04 01:56:45.54 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Cancer",
+    "Leo",
+    "Cancer"
+   ],
+   "coord": "11°59′",
+   "span_hms": "0h 39m 41.39s",
+   "span_min": 39.6899,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1886-07-04 01:35:11.53 UT (Greg)",
+    "AD 1886-07-04 01:58:22.55 UT (Greg)",
+    "AD 1886-07-04 02:14:52.92 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Leo",
+    "Cancer",
+    "Cancer"
+   ],
+   "coord": "12°00′",
+   "span_hms": "2h 40m 30.40s",
+   "span_min": 160.5067,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1886-07-04 01:59:59.57 UT (Greg)",
+    "AD 1886-07-04 02:40:02.83 UT (Greg)",
+    "AD 1886-07-04 04:40:29.97 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Gemini",
+    "Taurus",
+    "Taurus"
+   ],
+   "coord": "9°44′",
+   "span_hms": "3h 19m 38.14s",
+   "span_min": 199.6356,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1911-05-01 02:17:03.82 UT (Greg)",
+    "AD 1911-05-01 03:53:04.36 UT (Greg)",
+    "AD 1911-05-01 05:36:41.95 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Aquarius"
+   ],
+   "coord": "9°26′",
+   "span_hms": "3h 18m 47.23s",
+   "span_min": 198.7871,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1959-12-31 19:18:59.51 UT (Greg)",
+    "AD 1959-12-31 20:40:12.56 UT (Greg)",
+    "AD 1959-12-31 22:37:46.74 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Capricorn",
+    "Aquarius",
+    "Capricorn"
+   ],
+   "coord": "9°27′",
+   "span_hms": "1h 38m 52.47s",
+   "span_min": 98.8745,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1959-12-31 21:03:44.69 UT (Greg)",
+    "AD 1959-12-31 22:39:25.53 UT (Greg)",
+    "AD 1959-12-31 22:42:37.16 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Virgo",
+    "Leo",
+    "Leo"
+   ],
+   "coord": "6°32′",
+   "span_hms": "3h 50m 21.65s",
+   "span_min": 230.3609,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1976-07-29 09:31:05.34 UT (Greg)",
+    "AD 1976-07-29 10:26:32.83 UT (Greg)",
+    "AD 1976-07-29 13:21:26.99 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Virgo",
+    "Leo",
+    "Leo"
+   ],
+   "coord": "6°33′",
+   "span_hms": "4h 13m 45.23s",
+   "span_min": 253.7538,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1976-07-29 09:32:47.34 UT (Greg)",
+    "AD 1976-07-29 13:33:02.61 UT (Greg)",
+    "AD 1976-07-29 13:46:32.57 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Gemini",
+    "Cancer",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 20m 31.28s",
+   "span_min": 260.5214,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2001-05-25 07:32:06.79 UT (Greg)",
+    "AD 2001-05-25 10:02:10.54 UT (Greg)",
+    "AD 2001-05-25 11:52:38.07 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "4°21′",
+   "span_hms": "2h 13m 44.77s",
+   "span_min": 133.7461,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2001-05-25 10:03:51.89 UT (Greg)",
+    "AD 2001-05-25 10:37:18.21 UT (Greg)",
+    "AD 2001-05-25 12:17:36.66 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "4°22′",
+   "span_hms": "3h 36m 56.45s",
+   "span_min": 216.9409,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2001-05-25 10:05:33.25 UT (Greg)",
+    "AD 2001-05-25 12:42:35.26 UT (Greg)",
+    "AD 2001-05-25 13:42:29.70 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Libra",
+    "Virgo",
+    "Virgo"
+   ],
+   "coord": "0°56′",
+   "span_hms": "3h 31m 56.42s",
+   "span_min": 211.9404,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2066-08-23 14:06:36.00 UT (Greg)",
+    "AD 2066-08-23 15:47:47.21 UT (Greg)",
+    "AD 2066-08-23 17:38:32.43 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Libra",
+    "Libra",
+    "Scorpio"
+   ],
+   "coord": "4°42′",
+   "span_hms": "1h 55m 49.16s",
+   "span_min": 115.8194,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2098-09-27 04:02:40.27 UT (Greg)",
+    "AD 2098-09-27 05:35:52.66 UT (Greg)",
+    "AD 2098-09-27 05:58:29.44 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Scorpio",
+    "Libra",
+    "Libra"
+   ],
+   "coord": "4°43′",
+   "span_hms": "1h 16m 14.50s",
+   "span_min": 76.2417,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2098-09-27 06:00:12.42 UT (Greg)",
+    "AD 2098-09-27 06:00:20.95 UT (Greg)",
+    "AD 2098-09-27 07:16:26.92 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Leo",
+    "Leo",
+    "Virgo"
+   ],
+   "coord": "19°39′",
+   "span_hms": "3h 53m 05.63s",
+   "span_min": 233.0938,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2124-08-11 23:15:17.63 UT (Greg)",
+    "AD 2124-08-12 00:30:27.19 UT (Greg)",
+    "AD 2124-08-12 03:08:23.25 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Leo",
+    "Leo",
+    "Virgo"
+   ],
+   "coord": "19°40′",
+   "span_hms": "2h 14m 34.57s",
+   "span_min": 134.5761,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2124-08-12 00:55:27.87 UT (Greg)",
+    "AD 2124-08-12 02:22:39.91 UT (Greg)",
+    "AD 2124-08-12 03:10:02.44 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Leo",
+    "Virgo",
+    "Leo"
+   ],
+   "coord": "19°41′",
+   "span_hms": "4h 09m 33.37s",
+   "span_min": 249.5562,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2124-08-12 01:20:28.54 UT (Greg)",
+    "AD 2124-08-12 03:11:41.62 UT (Greg)",
+    "AD 2124-08-12 05:30:01.92 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Cancer",
+    "Cancer",
+    "Leo"
+   ],
+   "coord": "11°53′",
+   "span_hms": "2h 22m 50.92s",
+   "span_min": 142.8486,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2239-07-04 06:30:17.70 UT (Greg)",
+    "AD 2239-07-04 07:07:13.40 UT (Greg)",
+    "AD 2239-07-04 08:53:08.62 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Cancer",
+    "Leo",
+    "Cancer"
+   ],
+   "coord": "11°54′",
+   "span_hms": "3h 16m 32.36s",
+   "span_min": 196.5394,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2239-07-04 06:55:26.99 UT (Greg)",
+    "AD 2239-07-04 08:54:44.83 UT (Greg)",
+    "AD 2239-07-04 10:11:59.35 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Sagittarius",
+    "Capricorn"
+   ],
+   "coord": "4°14′",
+   "span_hms": "2h 45m 34.62s",
+   "span_min": 165.5771,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2250-11-26 18:09:51.95 UT (Greg)",
+    "AD 2250-11-26 20:01:15.70 UT (Greg)",
+    "AD 2250-11-26 20:55:26.57 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Capricorn",
+    "Sagittarius"
+   ],
+   "coord": "4°15′",
+   "span_hms": "1h 06m 47.16s",
+   "span_min": 66.7861,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2250-11-26 20:25:00.63 UT (Greg)",
+    "AD 2250-11-26 20:57:06.88 UT (Greg)",
+    "AD 2250-11-26 21:31:47.79 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Capricorn",
+    "Sagittarius"
+   ],
+   "coord": "4°16′",
+   "span_hms": "4h 04m 58.21s",
+   "span_min": 244.9702,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2250-11-26 20:48:45.55 UT (Greg)",
+    "AD 2250-11-26 20:58:47.20 UT (Greg)",
+    "AD 2250-11-27 00:53:43.76 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Taurus",
+    "Gemini",
+    "Taurus"
+   ],
+   "coord": "9°31′",
+   "span_hms": "3h 16m 36.02s",
+   "span_min": 196.6003,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2264-04-29 07:10:57.92 UT (Greg)",
+    "AD 2264-04-29 09:10:36.50 UT (Greg)",
+    "AD 2264-04-29 10:27:33.94 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Gemini",
+    "Taurus",
+    "Taurus"
+   ],
+   "coord": "9°32′",
+   "span_hms": "1h 39m 58.71s",
+   "span_min": 99.9785,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2264-04-29 09:12:13.46 UT (Greg)",
+    "AD 2264-04-29 10:18:33.52 UT (Greg)",
+    "AD 2264-04-29 10:52:12.17 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Gemini",
+    "Taurus",
+    "Taurus"
+   ],
+   "coord": "9°33′",
+   "span_hms": "4h 12m 18.59s",
+   "span_min": 252.3099,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2264-04-29 09:13:50.42 UT (Greg)",
+    "AD 2264-04-29 11:16:50.42 UT (Greg)",
+    "AD 2264-04-29 13:26:09.01 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Scorpio",
+    "Scorpio"
+   ],
+   "coord": "24°31′",
+   "span_hms": "4h 02m 36.18s",
+   "span_min": 242.6029,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2308-11-17 02:03:11.91 UT (Greg)",
+    "AD 2308-11-17 03:31:20.02 UT (Greg)",
+    "AD 2308-11-17 06:05:48.09 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aquarius",
+    "Pisces"
+   ],
+   "coord": "25°51′",
+   "span_hms": "1h 52m 50.92s",
+   "span_min": 112.8487,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2317-02-15 03:52:40.99 UT (Greg)",
+    "AD 2317-02-15 03:53:47.96 UT (Greg)",
+    "AD 2317-02-15 05:45:31.91 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Aquarius",
+    "Pisces",
+    "Aquarius"
+   ],
+   "coord": "25°52′",
+   "span_hms": "2h 57m 27.95s",
+   "span_min": 177.4658,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2317-02-15 04:16:23.19 UT (Greg)",
+    "AD 2317-02-15 05:47:10.20 UT (Greg)",
+    "AD 2317-02-15 07:13:51.14 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Capricorn",
+    "Aquarius",
+    "Capricorn"
+   ],
+   "coord": "27°52′",
+   "span_hms": "3h 38m 52.76s",
+   "span_min": 218.8793,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2344-01-19 00:16:33.78 UT (Greg)",
+    "AD 2344-01-19 02:59:34.13 UT (Greg)",
+    "AD 2344-01-19 03:55:26.54 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Aquarius",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "27°53′",
+   "span_hms": "1h 17m 38.97s",
+   "span_min": 77.6494,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2344-01-19 03:01:20.97 UT (Greg)",
+    "AD 2344-01-19 03:41:02.83 UT (Greg)",
+    "AD 2344-01-19 04:18:59.94 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Aquarius",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "27°54′",
+   "span_hms": "4h 17m 07.20s",
+   "span_min": 257.1201,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2344-01-19 03:03:07.81 UT (Greg)",
+    "AD 2344-01-19 04:42:33.33 UT (Greg)",
+    "AD 2344-01-19 07:20:15.01 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Aries",
+    "Aries",
+    "Taurus"
+   ],
+   "coord": "25°40′",
+   "span_hms": "2h 55m 28.90s",
+   "span_min": 175.4817,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2469-04-14 20:05:53.52 UT (Greg)",
+    "AD 2469-04-14 21:34:52.44 UT (Greg)",
+    "AD 2469-04-14 23:01:22.42 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Aries",
+    "Taurus",
+    "Aries"
+   ],
+   "coord": "25°41′",
+   "span_hms": "1h 16m 58.70s",
+   "span_min": 76.9783,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2469-04-14 21:59:16.19 UT (Greg)",
+    "AD 2469-04-14 23:03:03.19 UT (Greg)",
+    "AD 2469-04-14 23:16:14.89 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Aries",
+    "Taurus",
+    "Aries"
+   ],
+   "coord": "25°42′",
+   "span_hms": "4h 02m 56.11s",
+   "span_min": 242.9352,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2469-04-14 22:23:39.96 UT (Greg)",
+    "AD 2469-04-14 23:04:43.95 UT (Greg)",
+    "AD 2469-04-15 02:26:36.07 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Gemini",
+    "Gemini",
+    "Cancer"
+   ],
+   "coord": "0°05′",
+   "span_hms": "3h 44m 52.59s",
+   "span_min": 224.8764,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2501-05-20 19:58:14.03 UT (Greg)",
+    "AD 2501-05-20 23:14:28.60 UT (Greg)",
+    "AD 2501-05-20 23:43:06.61 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Gemini",
+    "Gemini",
+    "Cancer"
+   ],
+   "coord": "0°06′",
+   "span_hms": "0h 40m 24.48s",
+   "span_min": 40.408,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2501-05-20 23:04:36.00 UT (Greg)",
+    "AD 2501-05-20 23:39:18.88 UT (Greg)",
+    "AD 2501-05-20 23:45:00.48 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "0°07′",
+   "span_hms": "2h 24m 03.67s",
+   "span_min": 144.0611,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2501-05-20 23:46:54.36 UT (Greg)",
+    "AD 2501-05-21 00:04:09.17 UT (Greg)",
+    "AD 2501-05-21 02:10:58.02 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Aries",
+    "Aries",
+    "Taurus"
+   ],
+   "coord": "14°26′",
+   "span_hms": "4h 03m 21.77s",
+   "span_min": 243.3628,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2527-04-04 13:28:42.00 UT (Greg)",
+    "AD 2527-04-04 15:06:26.69 UT (Greg)",
+    "AD 2527-04-04 17:32:03.77 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Sagittarius",
+    "Capricorn"
+   ],
+   "coord": "10°49′",
+   "span_hms": "3h 59m 15.76s",
+   "span_min": 239.2626,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2692-12-02 10:07:01.20 UT (Greg)",
+    "AD 2692-12-02 13:05:53.36 UT (Greg)",
+    "AD 2692-12-02 14:06:16.96 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Sagittarius",
+    "Capricorn"
+   ],
+   "coord": "10°50′",
+   "span_hms": "0h 40m 10.02s",
+   "span_min": 40.1669,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2692-12-02 13:27:51.32 UT (Greg)",
+    "AD 2692-12-02 13:29:39.29 UT (Greg)",
+    "AD 2692-12-02 14:08:01.33 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Capricorn",
+    "Sagittarius"
+   ],
+   "coord": "10°51′",
+   "span_hms": "2h 55m 16.37s",
+   "span_min": 175.2728,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2692-12-02 13:53:25.21 UT (Greg)",
+    "AD 2692-12-02 14:09:45.71 UT (Greg)",
+    "AD 2692-12-02 16:48:41.58 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Taurus",
+    "Gemini",
+    "Taurus"
+   ],
+   "coord": "16°00′",
+   "span_hms": "4h 19m 10.91s",
+   "span_min": 259.1818,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2706-05-06 20:28:31.17 UT (Greg)",
+    "AD 2706-05-06 23:42:12.14 UT (Greg)",
+    "AD 2706-05-07 00:47:42.08 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Taurus",
+    "Gemini",
+    "Taurus"
+   ],
+   "coord": "16°01′",
+   "span_hms": "1h 35m 11.64s",
+   "span_min": 95.194,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2706-05-06 23:37:07.54 UT (Greg)",
+    "AD 2706-05-06 23:43:50.65 UT (Greg)",
+    "AD 2706-05-07 01:12:19.18 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Gemini",
+    "Taurus",
+    "Taurus"
+   ],
+   "coord": "16°02′",
+   "span_hms": "3h 00m 14.70s",
+   "span_min": 180.2449,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2706-05-06 23:45:29.17 UT (Greg)",
+    "AD 2706-05-07 01:36:56.29 UT (Greg)",
+    "AD 2706-05-07 02:45:43.86 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Sagittarius",
+    "Capricorn"
+   ],
+   "coord": "29°12′",
+   "span_hms": "3h 02m 49.68s",
+   "span_min": 182.828,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2723-12-22 03:04:11.34 UT (Greg)",
+    "AD 2723-12-22 05:13:03.25 UT (Greg)",
+    "AD 2723-12-22 06:07:01.02 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Capricorn",
+    "Sagittarius"
+   ],
+   "coord": "29°13′",
+   "span_hms": "0h 49m 37.46s",
+   "span_min": 49.6244,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2723-12-22 05:36:41.11 UT (Greg)",
+    "AD 2723-12-22 06:08:49.09 UT (Greg)",
+    "AD 2723-12-22 06:26:18.57 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Capricorn",
+    "Sagittarius"
+   ],
+   "coord": "29°14′",
+   "span_hms": "3h 48m 06.84s",
+   "span_min": 228.1141,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2723-12-22 06:00:18.96 UT (Greg)",
+    "AD 2723-12-22 06:10:37.15 UT (Greg)",
+    "AD 2723-12-22 09:48:25.81 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Aquarius",
+    "Pisces",
+    "Aquarius"
+   ],
+   "coord": "14°48′",
+   "span_hms": "3h 47m 31.80s",
+   "span_min": 227.53,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2728-02-04 20:11:19.77 UT (Greg)",
+    "AD 2728-02-04 21:55:32.34 UT (Greg)",
+    "AD 2728-02-04 23:58:51.57 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Pisces",
+    "Aquarius",
+    "Aquarius"
+   ],
+   "coord": "14°49′",
+   "span_hms": "2h 24m 55.79s",
+   "span_min": 144.9299,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2728-02-04 21:57:31.59 UT (Greg)",
+    "AD 2728-02-04 23:33:19.43 UT (Greg)",
+    "AD 2728-02-05 00:22:27.39 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "21°29′",
+   "span_hms": "2h 29m 51.52s",
+   "span_min": 149.8586,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2738-06-12 09:06:25.78 UT (Greg)",
+    "AD 2738-06-12 09:23:17.81 UT (Greg)",
+    "AD 2738-06-12 11:36:17.29 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Saturn"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "21°30′",
+   "span_hms": "3h 20m 35.20s",
+   "span_min": 200.5867,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2738-06-12 09:08:25.07 UT (Greg)",
+    "AD 2738-06-12 12:01:17.56 UT (Greg)",
+    "AD 2738-06-12 12:29:00.27 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Sagittarius",
+    "Capricorn"
+   ],
+   "coord": "0°54′",
+   "span_hms": "3h 03m 29.21s",
+   "span_min": 183.4869,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2750-11-23 18:07:50.22 UT (Greg)",
+    "AD 2750-11-23 18:53:05.29 UT (Greg)",
+    "AD 2750-11-23 21:11:19.43 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Capricorn",
+    "Sagittarius"
+   ],
+   "coord": "0°55′",
+   "span_hms": "3h 40m 52.40s",
+   "span_min": 220.8734,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2750-11-23 18:31:43.02 UT (Greg)",
+    "AD 2750-11-23 21:13:16.29 UT (Greg)",
+    "AD 2750-11-23 22:12:35.42 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Virgo",
+    "Virgo",
+    "Libra"
+   ],
+   "coord": "17°18′",
+   "span_hms": "3h 42m 04.17s",
+   "span_min": 222.0695,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2803-09-09 18:53:11.75 UT (Greg)",
+    "AD 2803-09-09 20:22:00.31 UT (Greg)",
+    "AD 2803-09-09 22:35:15.92 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Virgo",
+    "Virgo",
+    "Libra"
+   ],
+   "coord": "17°19′",
+   "span_hms": "1h 50m 26.24s",
+   "span_min": 110.4373,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2803-09-09 20:46:51.16 UT (Greg)",
+    "AD 2803-09-09 22:02:15.17 UT (Greg)",
+    "AD 2803-09-09 22:37:17.40 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Virgo",
+    "Libra",
+    "Virgo"
+   ],
+   "coord": "17°20′",
+   "span_hms": "3h 59m 36.54s",
+   "span_min": 239.6091,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2803-09-09 21:11:42.01 UT (Greg)",
+    "AD 2803-09-09 22:39:18.89 UT (Greg)",
+    "AD 2803-09-10 01:11:18.55 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Pisces",
+    "Aries"
+   ],
+   "coord": "23°18′",
+   "span_hms": "1h 33m 04.70s",
+   "span_min": 93.0784,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2996-03-12 23:54:22.00 UT (Greg)",
+    "AD 2996-03-13 01:03:01.61 UT (Greg)",
+    "AD 2996-03-13 01:27:26.70 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Pisces",
+    "Aries",
+    "Pisces"
+   ],
+   "coord": "23°19′",
+   "span_hms": "1h 44m 39.02s",
+   "span_min": 104.6504,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2996-03-13 01:26:53.44 UT (Greg)",
+    "AD 2996-03-13 01:29:11.25 UT (Greg)",
+    "AD 2996-03-13 03:11:32.46 UT (Greg)"
+   ]
+  }
+ ],
+ "sun_moon_any_planet_role_at_4deg20": [
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Sun"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Scorpio",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 56m 59.48s",
+   "span_min": 176.9913,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 257-10-27 11:02:24.48 UT (Jul)",
+    "AD 257-10-27 13:25:21.63 UT (Jul)",
+    "AD 257-10-27 13:59:23.96 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Pisces",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 30m 58.20s",
+   "span_min": 210.97,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 649-02-19 22:11:54.79 UT (Jul)",
+    "AD 649-02-20 00:13:38.35 UT (Jul)",
+    "AD 649-02-20 01:42:52.99 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Libra",
+    "Scorpio",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 08m 15.02s",
+   "span_min": 128.2503,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 982-09-22 13:44:40.10 UT (Jul)",
+    "AD 982-09-22 15:20:22.07 UT (Jul)",
+    "AD 982-09-22 15:52:55.12 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Neptune"
+   ],
+   "signs": [
+    "Virgo",
+    "Leo",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 41m 25.34s",
+   "span_min": 161.4223,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1262-07-20 15:34:46.63 UT (Jul)",
+    "AD 1262-07-20 16:36:19.48 UT (Jul)",
+    "AD 1262-07-20 18:16:11.97 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Pisces",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 34m 30.46s",
+   "span_min": 214.5076,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1803-02-23 20:31:14.11 UT (Greg)",
+    "AD 1803-02-23 20:39:47.09 UT (Greg)",
+    "AD 1803-02-24 00:05:44.56 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 25m 58.74s",
+   "span_min": 145.9791,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1878-12-26 04:13:25.53 UT (Greg)",
+    "AD 1878-12-26 04:42:25.18 UT (Greg)",
+    "AD 1878-12-26 06:39:24.28 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Gemini",
+    "Cancer",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 20m 31.28s",
+   "span_min": 260.5214,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2001-05-25 07:32:06.79 UT (Greg)",
+    "AD 2001-05-25 10:02:10.54 UT (Greg)",
+    "AD 2001-05-25 11:52:38.07 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Aquarius",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 05m 04.10s",
+   "span_min": 125.0683,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2250-12-26 11:15:07.59 UT (Greg)",
+    "AD 2250-12-26 11:49:22.79 UT (Greg)",
+    "AD 2250-12-26 13:20:11.69 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Sun"
+   ],
+   "signs": [
+    "Libra",
+    "Virgo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 37m 35.76s",
+   "span_min": 97.596,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2473-08-26 13:46:53.04 UT (Greg)",
+    "AD 2473-08-26 15:04:00.68 UT (Greg)",
+    "AD 2473-08-26 15:24:28.80 UT (Greg)"
+   ]
+  }
+ ],
+ "any3_role_at_four_42_marks": [
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Mars"
+   ],
+   "signs": [
+    "Scorpio",
+    "Libra",
+    "Libra"
+   ],
+   "coord": "14°20′",
+   "span_hms": "2h 31m 38.14s",
+   "span_min": 151.6356,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 50-10-07 12:05:44.39 UT (Jul)",
+    "AD 50-10-07 13:17:41.60 UT (Jul)",
+    "AD 50-10-07 14:37:22.53 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Sun"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Scorpio",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 56m 59.48s",
+   "span_min": 176.9913,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 257-10-27 11:02:24.48 UT (Jul)",
+    "AD 257-10-27 13:25:21.63 UT (Jul)",
+    "AD 257-10-27 13:59:23.96 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aquarius",
+    "Pisces"
+   ],
+   "coord": "0°42′",
+   "span_hms": "3h 18m 09.46s",
+   "span_min": 198.1576,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 440-01-22 10:53:28.11 UT (Jul)",
+    "AD 440-01-22 12:41:34.72 UT (Jul)",
+    "AD 440-01-22 14:11:37.56 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Pisces",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 30m 58.20s",
+   "span_min": 210.97,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 649-02-19 22:11:54.79 UT (Jul)",
+    "AD 649-02-20 00:13:38.35 UT (Jul)",
+    "AD 649-02-20 01:42:52.99 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mercury"
+   ],
+   "signs": [
+    "Aquarius",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "0°42′",
+   "span_hms": "3h 19m 21.68s",
+   "span_min": 199.3614,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 650-12-30 01:24:09.52 UT (Jul)",
+    "AD 650-12-30 03:06:47.78 UT (Jul)",
+    "AD 650-12-30 04:43:31.21 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Scorpio",
+    "Libra",
+    "Libra"
+   ],
+   "coord": "14°20′",
+   "span_hms": "3h 10m 59.58s",
+   "span_min": 190.9929,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 734-10-04 10:52:09.58 UT (Jul)",
+    "AD 734-10-04 11:52:50.16 UT (Jul)",
+    "AD 734-10-04 14:03:09.15 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Scorpio",
+    "Scorpio",
+    "Sagittarius"
+   ],
+   "coord": "0°42′",
+   "span_hms": "3h 15m 12.04s",
+   "span_min": 195.2006,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 776-10-19 22:28:31.72 UT (Jul)",
+    "AD 776-10-19 23:50:35.20 UT (Jul)",
+    "AD 776-10-20 01:43:43.76 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Scorpio",
+    "Sagittarius",
+    "Scorpio"
+   ],
+   "coord": "14°20′",
+   "span_hms": "2h 40m 38.29s",
+   "span_min": 160.6382,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 850-11-09 18:12:35.50 UT (Jul)",
+    "AD 850-11-09 18:28:52.05 UT (Jul)",
+    "AD 850-11-09 20:53:13.79 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Cancer",
+    "Leo",
+    "Cancer"
+   ],
+   "coord": "14°20′",
+   "span_hms": "1h 33m 23.19s",
+   "span_min": 93.3864,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 900-07-02 06:42:02.35 UT (Jul)",
+    "AD 900-07-02 07:11:07.11 UT (Jul)",
+    "AD 900-07-02 08:15:25.54 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Leo",
+    "Cancer",
+    "Cancer"
+   ],
+   "coord": "14°20′",
+   "span_hms": "2h 26m 16.08s",
+   "span_min": 146.2681,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 975-07-13 02:45:54.02 UT (Jul)",
+    "AD 975-07-13 04:45:43.05 UT (Jul)",
+    "AD 975-07-13 05:12:10.10 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Cancer",
+    "Cancer",
+    "Leo"
+   ],
+   "coord": "0°42′",
+   "span_hms": "2h 06m 34.75s",
+   "span_min": 126.5791,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 979-05-05 06:04:16.28 UT (Jul)",
+    "AD 979-05-05 06:59:26.94 UT (Jul)",
+    "AD 979-05-05 08:10:51.03 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Libra",
+    "Scorpio",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 08m 15.02s",
+   "span_min": 128.2503,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 982-09-22 13:44:40.10 UT (Jul)",
+    "AD 982-09-22 15:20:22.07 UT (Jul)",
+    "AD 982-09-22 15:52:55.12 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mars"
+   ],
+   "signs": [
+    "Taurus",
+    "Aries",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 54m 25.85s",
+   "span_min": 54.4308,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1193-03-07 23:59:45.19 UT (Jul)",
+    "AD 1193-03-08 00:12:05.45 UT (Jul)",
+    "AD 1193-03-08 00:54:11.03 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Neptune"
+   ],
+   "signs": [
+    "Virgo",
+    "Leo",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 41m 25.34s",
+   "span_min": 161.4223,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1262-07-20 15:34:46.63 UT (Jul)",
+    "AD 1262-07-20 16:36:19.48 UT (Jul)",
+    "AD 1262-07-20 18:16:11.97 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Venus"
+   ],
+   "signs": [
+    "Leo",
+    "Cancer",
+    "Cancer"
+   ],
+   "coord": "0°42′",
+   "span_hms": "2h 18m 35.20s",
+   "span_min": 138.5866,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1458-06-13 17:51:39.27 UT (Jul)",
+    "AD 1458-06-13 20:06:01.21 UT (Jul)",
+    "AD 1458-06-13 20:10:14.47 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Scorpio",
+    "Scorpio",
+    "Sagittarius"
+   ],
+   "coord": "0°42′",
+   "span_hms": "3h 41m 18.97s",
+   "span_min": 221.3162,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1520-10-14 06:39:31.00 UT (Jul)",
+    "AD 1520-10-14 07:11:11.73 UT (Jul)",
+    "AD 1520-10-14 10:20:49.97 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Scorpio",
+    "Sagittarius",
+    "Scorpio"
+   ],
+   "coord": "0°42′",
+   "span_hms": "3h 56m 01.23s",
+   "span_min": 236.0205,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1520-10-14 07:11:11.73 UT (Jul)",
+    "AD 1520-10-14 10:20:49.97 UT (Jul)",
+    "AD 1520-10-14 11:07:12.97 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Pisces",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 34m 30.46s",
+   "span_min": 214.5076,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1803-02-23 20:31:14.11 UT (Greg)",
+    "AD 1803-02-23 20:39:47.09 UT (Greg)",
+    "AD 1803-02-24 00:05:44.56 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 25m 58.74s",
+   "span_min": 145.9791,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1878-12-26 04:13:25.53 UT (Greg)",
+    "AD 1878-12-26 04:42:25.18 UT (Greg)",
+    "AD 1878-12-26 06:39:24.28 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Aries",
+    "Taurus",
+    "Aries"
+   ],
+   "coord": "14°20′",
+   "span_hms": "2h 42m 04.26s",
+   "span_min": 162.071,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1898-03-25 15:15:40.97 UT (Greg)",
+    "AD 1898-03-25 16:37:42.55 UT (Greg)",
+    "AD 1898-03-25 17:57:45.23 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Venus"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "24°20′",
+   "span_hms": "1h 42m 57.37s",
+   "span_min": 102.9562,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1980-06-15 05:55:16.21 UT (Greg)",
+    "AD 1980-06-15 07:19:30.05 UT (Greg)",
+    "AD 1980-06-15 07:38:13.59 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Gemini",
+    "Cancer",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 20m 31.28s",
+   "span_min": 260.5214,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2001-05-25 07:32:06.79 UT (Greg)",
+    "AD 2001-05-25 10:02:10.54 UT (Greg)",
+    "AD 2001-05-25 11:52:38.07 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Aries",
+    "Taurus",
+    "Aries"
+   ],
+   "coord": "0°42′",
+   "span_hms": "1h 07m 44.10s",
+   "span_min": 67.735,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2157-03-13 21:35:27.40 UT (Greg)",
+    "AD 2157-03-13 21:47:10.94 UT (Greg)",
+    "AD 2157-03-13 22:43:11.50 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Libra",
+    "Virgo",
+    "Virgo"
+   ],
+   "coord": "14°20′",
+   "span_hms": "2h 08m 20.15s",
+   "span_min": 128.3358,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2157-09-06 13:53:49.67 UT (Greg)",
+    "AD 2157-09-06 14:33:06.41 UT (Greg)",
+    "AD 2157-09-06 16:02:09.82 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Cancer",
+    "Cancer",
+    "Leo"
+   ],
+   "coord": "0°42′",
+   "span_hms": "2h 21m 17.82s",
+   "span_min": 141.2969,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2206-07-08 06:13:39.42 UT (Greg)",
+    "AD 2206-07-08 06:52:19.05 UT (Greg)",
+    "AD 2206-07-08 08:34:57.24 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Aquarius",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 05m 04.10s",
+   "span_min": 125.0683,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2250-12-26 11:15:07.59 UT (Greg)",
+    "AD 2250-12-26 11:49:22.79 UT (Greg)",
+    "AD 2250-12-26 13:20:11.69 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mercury"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Scorpio",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 53m 23.05s",
+   "span_min": 173.3842,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2284-11-09 15:28:41.78 UT (Greg)",
+    "AD 2284-11-09 15:47:18.36 UT (Greg)",
+    "AD 2284-11-09 18:22:04.83 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Virgo",
+    "Libra",
+    "Virgo"
+   ],
+   "coord": "24°20′",
+   "span_hms": "3h 48m 05.59s",
+   "span_min": 228.0932,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2414-09-17 01:37:59.97 UT (Greg)",
+    "AD 2414-09-17 05:12:25.94 UT (Greg)",
+    "AD 2414-09-17 05:26:05.56 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Sun"
+   ],
+   "signs": [
+    "Libra",
+    "Virgo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 37m 35.76s",
+   "span_min": 97.596,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2473-08-26 13:46:53.04 UT (Greg)",
+    "AD 2473-08-26 15:04:00.68 UT (Greg)",
+    "AD 2473-08-26 15:24:28.80 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Sun"
+   ],
+   "signs": [
+    "Libra",
+    "Virgo",
+    "Virgo"
+   ],
+   "coord": "0°42′",
+   "span_hms": "2h 32m 33.75s",
+   "span_min": 152.5625,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2658-08-23 11:04:06.75 UT (Greg)",
+    "AD 2658-08-23 13:35:50.29 UT (Greg)",
+    "AD 2658-08-23 13:36:40.49 UT (Greg)"
+   ]
+  }
+ ],
+ "any3_any_signs_at_4deg20": [
+  {
+   "bodies": [
+    "Mars",
+    "Venus",
+    "Saturn"
+   ],
+   "signs": [
+    "Gemini",
+    "Cancer",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 41m 27.33s",
+   "span_min": 221.4555,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 4-08-15 20:27:41.50 UT (Jul)",
+    "AD 4-08-15 20:45:54.82 UT (Jul)",
+    "AD 4-08-16 00:09:08.83 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Pisces",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 28m 53.25s",
+   "span_min": 28.8875,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 8-02-25 10:50:29.39 UT (Jul)",
+    "AD 8-02-25 11:04:07.99 UT (Jul)",
+    "AD 8-02-25 11:19:22.63 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Taurus",
+    "Taurus",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 32m 55.99s",
+   "span_min": 92.9332,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 10-04-27 16:16:09.15 UT (Jul)",
+    "AD 10-04-27 16:30:14.01 UT (Jul)",
+    "AD 10-04-27 17:49:05.14 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Scorpio",
+    "Capricorn",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 16m 05.21s",
+   "span_min": 256.0868,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 12-10-10 00:06:58.27 UT (Jul)",
+    "AD 12-10-10 00:37:03.73 UT (Jul)",
+    "AD 12-10-10 04:23:03.48 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Sun"
+   ],
+   "signs": [
+    "Pisces",
+    "Capricorn",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 54m 30.74s",
+   "span_min": 114.5124,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 24-11-27 08:52:18.03 UT (Jul)",
+    "AD 24-11-27 10:25:59.76 UT (Jul)",
+    "AD 24-11-27 10:46:48.77 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Uranus"
+   ],
+   "signs": [
+    "Libra",
+    "Gemini",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 37m 04.06s",
+   "span_min": 217.0676,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 29-08-21 16:48:42.74 UT (Jul)",
+    "AD 29-08-21 17:47:07.01 UT (Jul)",
+    "AD 29-08-21 20:25:46.80 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mercury"
+   ],
+   "signs": [
+    "Gemini",
+    "Taurus",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 42m 40.92s",
+   "span_min": 222.682,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 47-03-21 08:15:35.28 UT (Jul)",
+    "AD 47-03-21 11:19:54.58 UT (Jul)",
+    "AD 47-03-21 11:58:16.20 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Virgo",
+    "Capricorn",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 00m 07.46s",
+   "span_min": 120.1244,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 84-08-29 13:07:27.94 UT (Jul)",
+    "AD 84-08-29 14:22:04.58 UT (Jul)",
+    "AD 84-08-29 15:07:35.41 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Aquarius",
+    "Pisces",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 49m 01.84s",
+   "span_min": 229.0306,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 87-02-21 18:48:46.65 UT (Jul)",
+    "AD 87-02-21 22:10:29.01 UT (Jul)",
+    "AD 87-02-21 22:37:48.48 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Aries",
+    "Taurus",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 47m 18.09s",
+   "span_min": 227.3015,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 116-03-10 16:40:36.85 UT (Jul)",
+    "AD 116-03-10 17:55:16.26 UT (Jul)",
+    "AD 116-03-10 20:27:54.94 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 52m 09.93s",
+   "span_min": 232.1655,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 120-11-12 04:07:21.58 UT (Jul)",
+    "AD 120-11-12 06:21:47.56 UT (Jul)",
+    "AD 120-11-12 07:59:31.51 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Gemini",
+    "Taurus",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 50m 39.44s",
+   "span_min": 170.6573,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 134-05-28 02:05:07.89 UT (Jul)",
+    "AD 134-05-28 04:16:57.61 UT (Jul)",
+    "AD 134-05-28 04:55:47.33 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Saturn"
+   ],
+   "signs": [
+    "Cancer",
+    "Aquarius",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 53m 44.39s",
+   "span_min": 233.7399,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 142-06-28 12:24:25.96 UT (Jul)",
+    "AD 142-06-28 15:55:37.92 UT (Jul)",
+    "AD 142-06-28 16:18:10.36 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Cancer",
+    "Leo",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 25m 59.55s",
+   "span_min": 145.9924,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 144-06-27 23:59:51.79 UT (Jul)",
+    "AD 144-06-28 01:08:24.32 UT (Jul)",
+    "AD 144-06-28 02:25:51.33 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Mars",
+    "Mercury"
+   ],
+   "signs": [
+    "Virgo",
+    "Libra",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 24m 51.81s",
+   "span_min": 204.8636,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 161-09-16 05:40:04.20 UT (Jul)",
+    "AD 161-09-16 07:31:13.79 UT (Jul)",
+    "AD 161-09-16 09:04:56.01 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Aquarius",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 41m 27.58s",
+   "span_min": 101.4596,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 173-02-20 17:52:03.85 UT (Jul)",
+    "AD 173-02-20 18:41:23.63 UT (Jul)",
+    "AD 173-02-20 19:33:31.43 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Aries",
+    "Aquarius",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 02m 19.55s",
+   "span_min": 122.3258,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 182-03-09 09:29:19.26 UT (Jul)",
+    "AD 182-03-09 09:54:22.30 UT (Jul)",
+    "AD 182-03-09 11:31:38.80 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Mars"
+   ],
+   "signs": [
+    "Scorpio",
+    "Scorpio",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 14m 56.41s",
+   "span_min": 254.9401,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 182-10-16 07:09:33.89 UT (Jul)",
+    "AD 182-10-16 07:23:04.06 UT (Jul)",
+    "AD 182-10-16 11:24:30.30 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mercury"
+   ],
+   "signs": [
+    "Cancer",
+    "Scorpio",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 27m 47.59s",
+   "span_min": 207.7931,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 193-10-31 20:52:17.91 UT (Jul)",
+    "AD 193-10-31 21:10:19.54 UT (Jul)",
+    "AD 193-11-01 00:20:05.49 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Virgo",
+    "Taurus",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 58m 51.56s",
+   "span_min": 238.8593,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 194-05-15 16:40:59.21 UT (Jul)",
+    "AD 194-05-15 17:26:54.75 UT (Jul)",
+    "AD 194-05-15 20:39:50.77 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Leo",
+    "Leo",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 15m 21.85s",
+   "span_min": 255.3642,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 205-07-29 00:06:37.78 UT (Jul)",
+    "AD 205-07-29 00:32:06.28 UT (Jul)",
+    "AD 205-07-29 04:21:59.63 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Uranus",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Scorpio",
+    "Cancer",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 56m 04.86s",
+   "span_min": 56.0809,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 217-07-05 16:37:02.42 UT (Jul)",
+    "AD 217-07-05 16:58:05.41 UT (Jul)",
+    "AD 217-07-05 17:33:07.28 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Jupiter",
+    "Moon"
+   ],
+   "signs": [
+    "Gemini",
+    "Taurus",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 14m 36.18s",
+   "span_min": 254.603,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 221-05-01 16:49:00.50 UT (Jul)",
+    "AD 221-05-01 19:18:49.89 UT (Jul)",
+    "AD 221-05-01 21:03:36.68 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 55m 40.66s",
+   "span_min": 115.6777,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 233-06-29 15:11:54.76 UT (Jul)",
+    "AD 233-06-29 16:54:04.86 UT (Jul)",
+    "AD 233-06-29 17:07:35.42 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Sun"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Scorpio",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 56m 59.48s",
+   "span_min": 176.9913,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 257-10-27 11:02:24.48 UT (Jul)",
+    "AD 257-10-27 13:25:21.63 UT (Jul)",
+    "AD 257-10-27 13:59:23.96 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Libra",
+    "Taurus",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 53m 12.45s",
+   "span_min": 233.2075,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 262-09-18 12:03:47.33 UT (Jul)",
+    "AD 262-09-18 12:49:51.52 UT (Jul)",
+    "AD 262-09-18 15:56:59.78 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Scorpio",
+    "Leo",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 25m 21.02s",
+   "span_min": 145.3503,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 263-08-08 05:44:53.61 UT (Jul)",
+    "AD 263-08-08 07:39:53.46 UT (Jul)",
+    "AD 263-08-08 08:10:14.62 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Venus"
+   ],
+   "signs": [
+    "Leo",
+    "Libra",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 05m 35.28s",
+   "span_min": 245.588,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 268-10-17 11:57:28.15 UT (Jul)",
+    "AD 268-10-17 14:24:07.00 UT (Jul)",
+    "AD 268-10-17 16:03:03.43 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Jupiter",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Taurus",
+    "Pisces",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 38m 13.92s",
+   "span_min": 218.232,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 269-02-14 02:33:34.60 UT (Jul)",
+    "AD 269-02-14 05:42:07.77 UT (Jul)",
+    "AD 269-02-14 06:11:48.52 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Libra",
+    "Libra",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 05m 46.65s",
+   "span_min": 245.7775,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 274-11-12 00:14:27.46 UT (Jul)",
+    "AD 274-11-12 01:42:38.18 UT (Jul)",
+    "AD 274-11-12 04:20:14.11 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Leo",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 08m 11.07s",
+   "span_min": 188.1845,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 281-11-18 15:43:37.49 UT (Jul)",
+    "AD 281-11-18 16:49:12.32 UT (Jul)",
+    "AD 281-11-18 18:51:48.56 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Venus"
+   ],
+   "signs": [
+    "Libra",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 08m 07.30s",
+   "span_min": 128.1217,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 299-05-26 23:22:29.27 UT (Jul)",
+    "AD 299-05-26 23:34:43.41 UT (Jul)",
+    "AD 299-05-27 01:30:36.58 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mars"
+   ],
+   "signs": [
+    "Scorpio",
+    "Sagittarius",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 16m 54.96s",
+   "span_min": 256.9161,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 300-11-25 10:54:01.27 UT (Jul)",
+    "AD 300-11-25 12:27:45.93 UT (Jul)",
+    "AD 300-11-25 15:10:56.23 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Pisces",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 39m 36.15s",
+   "span_min": 159.6026,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 320-02-23 00:37:53.44 UT (Jul)",
+    "AD 320-02-23 02:53:23.10 UT (Jul)",
+    "AD 320-02-23 03:17:29.59 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Neptune",
+    "Mars"
+   ],
+   "signs": [
+    "Virgo",
+    "Scorpio",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 10m 37.29s",
+   "span_min": 250.6215,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 322-08-29 02:21:26.99 UT (Jul)",
+    "AD 322-08-29 03:37:44.91 UT (Jul)",
+    "AD 322-08-29 06:32:04.28 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Venus"
+   ],
+   "signs": [
+    "Pisces",
+    "Taurus",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 51m 24.56s",
+   "span_min": 171.4093,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 325-04-24 20:18:16.62 UT (Jul)",
+    "AD 325-04-24 21:22:19.33 UT (Jul)",
+    "AD 325-04-24 23:09:41.17 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Virgo",
+    "Libra",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 57m 28.27s",
+   "span_min": 237.4712,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 326-09-14 00:39:44.35 UT (Jul)",
+    "AD 326-09-14 04:37:09.66 UT (Jul)",
+    "AD 326-09-14 04:37:12.62 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Libra",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 27m 59.71s",
+   "span_min": 147.9952,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 336-05-08 10:49:27.27 UT (Jul)",
+    "AD 336-05-08 11:37:47.87 UT (Jul)",
+    "AD 336-05-08 13:17:26.98 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Uranus",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Aries",
+    "Aries",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 53m 56.93s",
+   "span_min": 113.9488,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 337-04-01 07:29:26.49 UT (Jul)",
+    "AD 337-04-01 08:32:43.76 UT (Jul)",
+    "AD 337-04-01 09:23:23.42 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Jupiter",
+    "Moon"
+   ],
+   "signs": [
+    "Leo",
+    "Gemini",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 39m 00.88s",
+   "span_min": 159.0146,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 340-07-27 16:40:05.04 UT (Jul)",
+    "AD 340-07-27 17:35:55.02 UT (Jul)",
+    "AD 340-07-27 19:19:05.92 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aries",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 52m 11.08s",
+   "span_min": 172.1847,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 365-03-17 15:19:37.24 UT (Jul)",
+    "AD 365-03-17 15:31:42.96 UT (Jul)",
+    "AD 365-03-17 18:11:48.32 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Saturn"
+   ],
+   "signs": [
+    "Scorpio",
+    "Gemini",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 39m 27.89s",
+   "span_min": 219.4649,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 365-04-22 08:09:05.63 UT (Jul)",
+    "AD 365-04-22 10:44:48.78 UT (Jul)",
+    "AD 365-04-22 11:48:33.53 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Leo",
+    "Virgo",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 12m 53.79s",
+   "span_min": 192.8965,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 373-06-12 20:28:51.43 UT (Jul)",
+    "AD 373-06-12 21:18:30.04 UT (Jul)",
+    "AD 373-06-12 23:41:45.22 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Capricorn",
+    "Sagittarius",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 52m 31.89s",
+   "span_min": 232.5315,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 380-02-15 15:00:20.20 UT (Jul)",
+    "AD 380-02-15 16:59:34.79 UT (Jul)",
+    "AD 380-02-15 18:52:52.09 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Taurus",
+    "Taurus",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 50m 14.70s",
+   "span_min": 230.245,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 382-04-24 16:18:28.52 UT (Jul)",
+    "AD 382-04-24 16:51:16.36 UT (Jul)",
+    "AD 382-04-24 20:08:43.21 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Virgo",
+    "Scorpio",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 31m 15.46s",
+   "span_min": 151.2576,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 385-08-27 08:44:47.43 UT (Jul)",
+    "AD 385-08-27 10:46:19.69 UT (Jul)",
+    "AD 385-08-27 11:16:02.89 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Leo",
+    "Gemini",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 06m 36.98s",
+   "span_min": 186.6163,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 386-07-02 06:00:20.24 UT (Jul)",
+    "AD 386-07-02 08:53:36.22 UT (Jul)",
+    "AD 386-07-02 09:06:57.22 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Mars"
+   ],
+   "signs": [
+    "Leo",
+    "Taurus",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 40m 33.75s",
+   "span_min": 160.5625,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 388-04-29 06:23:13.36 UT (Jul)",
+    "AD 388-04-29 06:59:35.48 UT (Jul)",
+    "AD 388-04-29 09:03:47.11 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Aquarius",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 03m 30.64s",
+   "span_min": 123.5107,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 392-11-07 04:20:04.26 UT (Jul)",
+    "AD 392-11-07 05:01:24.67 UT (Jul)",
+    "AD 392-11-07 06:23:34.90 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Sagittarius",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 17m 25.77s",
+   "span_min": 257.4295,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 410-12-24 15:38:02.56 UT (Jul)",
+    "AD 410-12-24 15:52:51.14 UT (Jul)",
+    "AD 410-12-24 19:55:28.33 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Sagittarius",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 48m 33.52s",
+   "span_min": 168.5587,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 412-11-24 17:12:51.32 UT (Jul)",
+    "AD 412-11-24 17:32:24.26 UT (Jul)",
+    "AD 412-11-24 20:01:24.85 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Capricorn",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 03m 40.58s",
+   "span_min": 243.6763,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 413-12-10 10:30:47.30 UT (Jul)",
+    "AD 413-12-10 12:40:57.80 UT (Jul)",
+    "AD 413-12-10 14:34:27.87 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Mercury"
+   ],
+   "signs": [
+    "Libra",
+    "Aries",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 13m 17.52s",
+   "span_min": 13.292,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 414-05-16 06:24:49.19 UT (Jul)",
+    "AD 414-05-16 06:27:24.83 UT (Jul)",
+    "AD 414-05-16 06:38:06.72 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Cancer",
+    "Cancer",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 20m 29.67s",
+   "span_min": 200.4945,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 414-11-16 04:59:04.10 UT (Jul)",
+    "AD 414-11-16 05:19:20.61 UT (Jul)",
+    "AD 414-11-16 08:19:33.77 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Aries",
+    "Taurus",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 56m 48.83s",
+   "span_min": 116.8138,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 418-04-03 20:58:01.31 UT (Jul)",
+    "AD 418-04-03 22:02:58.38 UT (Jul)",
+    "AD 418-04-03 22:54:50.14 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Virgo",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 14m 25.06s",
+   "span_min": 194.4176,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 423-12-09 16:10:19.13 UT (Jul)",
+    "AD 423-12-09 16:38:01.71 UT (Jul)",
+    "AD 423-12-09 19:24:44.19 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Aries",
+    "Pisces",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 43m 23.23s",
+   "span_min": 103.3872,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 437-03-20 08:51:08.63 UT (Jul)",
+    "AD 437-03-20 09:54:16.07 UT (Jul)",
+    "AD 437-03-20 10:34:31.86 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Venus"
+   ],
+   "signs": [
+    "Cancer",
+    "Aries",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 44m 51.31s",
+   "span_min": 164.8551,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 444-06-03 23:33:15.17 UT (Jul)",
+    "AD 444-06-04 02:07:46.12 UT (Jul)",
+    "AD 444-06-04 02:18:06.47 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Aries",
+    "Aries",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 41m 33.60s",
+   "span_min": 101.56,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 454-04-12 08:02:07.93 UT (Jul)",
+    "AD 454-04-12 08:54:13.83 UT (Jul)",
+    "AD 454-04-12 09:43:41.53 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Sun"
+   ],
+   "signs": [
+    "Aquarius",
+    "Cancer",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 36m 00.01s",
+   "span_min": 96.0001,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 457-06-25 14:53:21.54 UT (Jul)",
+    "AD 457-06-25 16:06:13.17 UT (Jul)",
+    "AD 457-06-25 16:29:21.55 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Cancer",
+    "Gemini",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 19m 15.01s",
+   "span_min": 79.2501,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 464-05-24 20:17:42.50 UT (Jul)",
+    "AD 464-05-24 21:17:39.04 UT (Jul)",
+    "AD 464-05-24 21:36:57.51 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Aquarius",
+    "Capricorn",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 59m 50.73s",
+   "span_min": 179.8455,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 489-03-04 14:00:43.71 UT (Jul)",
+    "AD 489-03-04 14:46:15.22 UT (Jul)",
+    "AD 489-03-04 17:00:34.44 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Aries",
+    "Aquarius",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 44m 56.95s",
+   "span_min": 224.9491,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 499-04-18 17:18:05.95 UT (Jul)",
+    "AD 499-04-18 20:12:34.25 UT (Jul)",
+    "AD 499-04-18 21:03:02.89 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Jupiter"
+   ],
+   "signs": [
+    "Virgo",
+    "Sagittarius",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 52m 37.68s",
+   "span_min": 112.628,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 524-12-03 12:47:23.62 UT (Jul)",
+    "AD 524-12-03 13:13:08.83 UT (Jul)",
+    "AD 524-12-03 14:40:01.30 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Virgo",
+    "Capricorn",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 02m 05.08s",
+   "span_min": 242.0846,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 551-08-26 16:19:52.00 UT (Jul)",
+    "AD 551-08-26 17:57:13.42 UT (Jul)",
+    "AD 551-08-26 20:21:57.08 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aquarius",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 00m 45.09s",
+   "span_min": 120.7515,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 552-01-22 11:23:51.48 UT (Jul)",
+    "AD 552-01-22 12:58:45.87 UT (Jul)",
+    "AD 552-01-22 13:24:36.58 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Virgo",
+    "Libra",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 26m 19.38s",
+   "span_min": 146.323,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 554-10-03 14:22:15.51 UT (Jul)",
+    "AD 554-10-03 14:42:24.98 UT (Jul)",
+    "AD 554-10-03 16:48:34.89 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Gemini",
+    "Pisces",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 54m 49.58s",
+   "span_min": 174.8263,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 555-12-06 06:56:16.08 UT (Jul)",
+    "AD 555-12-06 08:21:41.08 UT (Jul)",
+    "AD 555-12-06 09:51:05.66 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Venus"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aquarius",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 27m 39.16s",
+   "span_min": 147.6527,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 562-12-14 19:50:24.18 UT (Jul)",
+    "AD 562-12-14 22:06:13.12 UT (Jul)",
+    "AD 562-12-14 22:18:03.34 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Virgo",
+    "Aquarius",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 06m 17.35s",
+   "span_min": 186.2891,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 564-09-03 18:41:05.33 UT (Jul)",
+    "AD 564-09-03 21:43:07.69 UT (Jul)",
+    "AD 564-09-03 21:47:22.68 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Libra",
+    "Libra",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 29m 07.77s",
+   "span_min": 149.1295,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 574-09-25 15:23:03.89 UT (Jul)",
+    "AD 574-09-25 15:54:08.98 UT (Jul)",
+    "AD 574-09-25 17:52:11.66 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Scorpio",
+    "Aries",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 56m 27.38s",
+   "span_min": 176.4564,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 594-10-31 21:06:36.35 UT (Jul)",
+    "AD 594-10-31 21:10:58.91 UT (Jul)",
+    "AD 594-11-01 00:03:03.73 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Cancer",
+    "Sagittarius",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 37m 01.47s",
+   "span_min": 217.0245,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 595-06-25 01:20:38.18 UT (Jul)",
+    "AD 595-06-25 01:25:18.79 UT (Jul)",
+    "AD 595-06-25 04:57:39.65 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Pisces",
+    "Scorpio",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 17m 14.83s",
+   "span_min": 257.2472,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 608-10-24 18:35:01.08 UT (Jul)",
+    "AD 608-10-24 19:36:04.12 UT (Jul)",
+    "AD 608-10-24 22:52:15.92 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Taurus",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 21m 30.36s",
+   "span_min": 201.5061,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 609-06-04 15:20:36.91 UT (Jul)",
+    "AD 609-06-04 18:32:08.12 UT (Jul)",
+    "AD 609-06-04 18:42:07.27 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Pisces",
+    "Leo",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 26m 13.92s",
+   "span_min": 86.232,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 625-02-24 22:32:06.88 UT (Jul)",
+    "AD 625-02-24 23:40:03.17 UT (Jul)",
+    "AD 625-02-24 23:58:20.79 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Venus"
+   ],
+   "signs": [
+    "Aries",
+    "Virgo",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 34m 18.78s",
+   "span_min": 214.313,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 644-09-22 03:57:09.28 UT (Jul)",
+    "AD 644-09-22 04:34:10.57 UT (Jul)",
+    "AD 644-09-22 07:31:28.06 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Pisces",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 30m 58.20s",
+   "span_min": 210.97,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 649-02-19 22:11:54.79 UT (Jul)",
+    "AD 649-02-20 00:13:38.35 UT (Jul)",
+    "AD 649-02-20 01:42:52.99 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Aries",
+    "Virgo",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 13m 17.91s",
+   "span_min": 253.2985,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 659-08-11 15:22:36.47 UT (Jul)",
+    "AD 659-08-11 16:45:37.47 UT (Jul)",
+    "AD 659-08-11 19:35:54.38 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Leo",
+    "Cancer",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 32m 07.29s",
+   "span_min": 152.1215,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 663-07-25 20:19:34.88 UT (Jul)",
+    "AD 663-07-25 20:30:17.13 UT (Jul)",
+    "AD 663-07-25 22:51:42.18 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Sun"
+   ],
+   "signs": [
+    "Pisces",
+    "Sagittarius",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 05m 37.06s",
+   "span_min": 245.6177,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 665-10-24 11:30:25.57 UT (Jul)",
+    "AD 665-10-24 14:53:44.87 UT (Jul)",
+    "AD 665-10-24 15:36:02.63 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Sun"
+   ],
+   "signs": [
+    "Gemini",
+    "Sagittarius",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 13m 36.78s",
+   "span_min": 133.613,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 679-11-23 12:22:59.32 UT (Jul)",
+    "AD 679-11-23 12:46:29.97 UT (Jul)",
+    "AD 679-11-23 14:36:36.10 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Libra",
+    "Aries",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 41m 26.24s",
+   "span_min": 101.4373,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 682-10-20 03:23:57.08 UT (Jul)",
+    "AD 682-10-20 03:39:50.31 UT (Jul)",
+    "AD 682-10-20 05:05:23.32 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Neptune",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Aquarius",
+    "Taurus",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 01m 54.94s",
+   "span_min": 241.9157,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 690-02-19 16:43:12.32 UT (Jul)",
+    "AD 690-02-19 18:30:55.12 UT (Jul)",
+    "AD 690-02-19 20:45:07.26 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Pisces",
+    "Pisces",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 29m 16.19s",
+   "span_min": 209.2698,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 701-01-17 00:00:18.12 UT (Jul)",
+    "AD 701-01-17 02:35:19.55 UT (Jul)",
+    "AD 701-01-17 03:29:34.31 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Neptune",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Pisces",
+    "Cancer",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 08m 48.46s",
+   "span_min": 128.8077,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 704-02-20 04:14:57.89 UT (Jul)",
+    "AD 704-02-20 06:17:30.84 UT (Jul)",
+    "AD 704-02-20 06:23:46.36 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Uranus"
+   ],
+   "signs": [
+    "Libra",
+    "Aquarius",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 07m 07.37s",
+   "span_min": 127.1228,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 712-10-12 21:23:28.44 UT (Jul)",
+    "AD 712-10-12 21:26:51.66 UT (Jul)",
+    "AD 712-10-12 23:30:35.80 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Aries",
+    "Sagittarius",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 57m 07.77s",
+   "span_min": 177.1295,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 713-03-21 17:24:37.15 UT (Jul)",
+    "AD 713-03-21 20:20:32.32 UT (Jul)",
+    "AD 713-03-21 20:21:44.92 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Aries",
+    "Pisces",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 08m 37.86s",
+   "span_min": 248.631,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 762-03-24 15:26:20.82 UT (Jul)",
+    "AD 762-03-24 17:19:02.31 UT (Jul)",
+    "AD 762-03-24 19:34:58.68 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Uranus",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Taurus",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 40m 59.22s",
+   "span_min": 220.987,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 764-02-19 19:35:08.95 UT (Jul)",
+    "AD 764-02-19 22:19:35.21 UT (Jul)",
+    "AD 764-02-19 23:16:08.17 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Scorpio",
+    "Taurus",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 43m 24.77s",
+   "span_min": 223.4129,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 769-04-30 07:27:46.50 UT (Jul)",
+    "AD 769-04-30 07:48:02.88 UT (Jul)",
+    "AD 769-04-30 11:11:11.28 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Taurus",
+    "Aquarius",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 42m 39.87s",
+   "span_min": 162.6645,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 774-02-02 19:20:20.70 UT (Jul)",
+    "AD 774-02-02 21:08:51.60 UT (Jul)",
+    "AD 774-02-02 22:03:00.57 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Sun"
+   ],
+   "signs": [
+    "Leo",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 31m 21.70s",
+   "span_min": 151.3617,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 796-12-21 07:59:24.87 UT (Jul)",
+    "AD 796-12-21 10:03:52.33 UT (Jul)",
+    "AD 796-12-21 10:30:46.58 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Virgo",
+    "Virgo",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 49m 02.26s",
+   "span_min": 229.0377,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 802-08-24 11:04:20.85 UT (Jul)",
+    "AD 802-08-24 13:44:33.27 UT (Jul)",
+    "AD 802-08-24 14:53:23.12 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mars"
+   ],
+   "signs": [
+    "Taurus",
+    "Virgo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 12m 03.08s",
+   "span_min": 252.0514,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 802-09-18 02:23:34.99 UT (Jul)",
+    "AD 802-09-18 02:59:43.12 UT (Jul)",
+    "AD 802-09-18 06:35:38.07 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Aries",
+    "Aquarius",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 49m 27.41s",
+   "span_min": 229.4568,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 814-01-29 13:45:03.53 UT (Jul)",
+    "AD 814-01-29 14:27:50.04 UT (Jul)",
+    "AD 814-01-29 17:34:30.94 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Libra",
+    "Libra",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 45m 52.90s",
+   "span_min": 105.8817,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 818-09-05 18:45:37.18 UT (Jul)",
+    "AD 818-09-05 19:07:34.74 UT (Jul)",
+    "AD 818-09-05 20:31:30.09 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Aries",
+    "Capricorn",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 18m 37.63s",
+   "span_min": 138.6271,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 849-03-20 19:21:21.82 UT (Jul)",
+    "AD 849-03-20 21:08:50.97 UT (Jul)",
+    "AD 849-03-20 21:39:59.45 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Jupiter"
+   ],
+   "signs": [
+    "Leo",
+    "Capricorn",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 32m 24.10s",
+   "span_min": 92.4016,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 851-07-15 02:28:24.21 UT (Jul)",
+    "AD 851-07-15 02:55:49.51 UT (Jul)",
+    "AD 851-07-15 04:00:48.30 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Sagittarius",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 03m 44.42s",
+   "span_min": 123.7404,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 855-12-04 07:53:26.42 UT (Jul)",
+    "AD 855-12-04 08:01:44.21 UT (Jul)",
+    "AD 855-12-04 09:57:10.85 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Aquarius",
+    "Cancer",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 23m 30.23s",
+   "span_min": 143.5038,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 860-01-10 19:34:22.66 UT (Jul)",
+    "AD 860-01-10 20:06:57.35 UT (Jul)",
+    "AD 860-01-10 21:57:52.88 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Virgo",
+    "Leo",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 59m 35.67s",
+   "span_min": 179.5945,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 860-06-26 20:27:51.00 UT (Jul)",
+    "AD 860-06-26 22:54:33.13 UT (Jul)",
+    "AD 860-06-26 23:27:26.67 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aquarius",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 32m 25.35s",
+   "span_min": 92.4225,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 865-02-09 19:49:53.18 UT (Jul)",
+    "AD 865-02-09 20:37:04.43 UT (Jul)",
+    "AD 865-02-09 21:22:18.53 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Leo",
+    "Aquarius",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 50m 13.89s",
+   "span_min": 50.2314,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 881-01-19 08:01:13.95 UT (Jul)",
+    "AD 881-01-19 08:32:11.88 UT (Jul)",
+    "AD 881-01-19 08:51:27.84 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mars"
+   ],
+   "signs": [
+    "Aries",
+    "Aries",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 18m 39.59s",
+   "span_min": 258.6599,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 904-03-20 00:25:38.35 UT (Jul)",
+    "AD 904-03-20 03:03:10.13 UT (Jul)",
+    "AD 904-03-20 04:44:17.94 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Aries",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 52m 23.58s",
+   "span_min": 232.3931,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 911-02-18 11:35:33.82 UT (Jul)",
+    "AD 911-02-18 14:53:09.11 UT (Jul)",
+    "AD 911-02-18 15:27:57.41 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mercury"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aries",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 58m 40.40s",
+   "span_min": 238.6734,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 918-03-11 17:27:04.80 UT (Jul)",
+    "AD 918-03-11 20:44:51.14 UT (Jul)",
+    "AD 918-03-11 21:25:45.20 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Scorpio",
+    "Taurus",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 08m 09.98s",
+   "span_min": 188.1664,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 937-10-22 12:57:57.10 UT (Jul)",
+    "AD 937-10-22 13:03:55.81 UT (Jul)",
+    "AD 937-10-22 16:06:07.08 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Uranus"
+   ],
+   "signs": [
+    "Leo",
+    "Pisces",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 07m 30.95s",
+   "span_min": 247.5158,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 951-07-23 11:59:26.57 UT (Jul)",
+    "AD 951-07-23 12:57:46.90 UT (Jul)",
+    "AD 951-07-23 16:06:57.52 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Leo",
+    "Virgo",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 46m 12.07s",
+   "span_min": 166.2011,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 973-08-23 17:28:56.49 UT (Jul)",
+    "AD 973-08-23 17:41:25.06 UT (Jul)",
+    "AD 973-08-23 20:15:08.56 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Libra",
+    "Aquarius",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 10m 16.86s",
+   "span_min": 250.2809,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 973-12-02 00:35:19.47 UT (Jul)",
+    "AD 973-12-02 04:20:02.93 UT (Jul)",
+    "AD 973-12-02 04:45:36.33 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Libra",
+    "Scorpio",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 08m 15.02s",
+   "span_min": 128.2503,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 982-09-22 13:44:40.10 UT (Jul)",
+    "AD 982-09-22 15:20:22.07 UT (Jul)",
+    "AD 982-09-22 15:52:55.12 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Virgo",
+    "Leo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 16m 48.69s",
+   "span_min": 256.8114,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 985-07-22 17:22:57.08 UT (Jul)",
+    "AD 985-07-22 17:26:54.40 UT (Jul)",
+    "AD 985-07-22 21:39:45.77 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mars"
+   ],
+   "signs": [
+    "Libra",
+    "Cancer",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 04m 47.55s",
+   "span_min": 184.7926,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1002-07-17 18:24:59.63 UT (Jul)",
+    "AD 1002-07-17 21:05:01.17 UT (Jul)",
+    "AD 1002-07-17 21:29:47.18 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Scorpio",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 04m 44.07s",
+   "span_min": 184.7345,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1008-11-20 02:23:21.33 UT (Jul)",
+    "AD 1008-11-20 05:26:48.84 UT (Jul)",
+    "AD 1008-11-20 05:28:05.40 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Libra",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 22m 16.10s",
+   "span_min": 82.2684,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1011-12-20 14:39:54.75 UT (Jul)",
+    "AD 1011-12-20 15:05:17.33 UT (Jul)",
+    "AD 1011-12-20 16:02:10.85 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Cancer",
+    "Cancer",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 01m 52.58s",
+   "span_min": 121.8763,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1020-07-10 05:23:17.45 UT (Jul)",
+    "AD 1020-07-10 05:48:41.29 UT (Jul)",
+    "AD 1020-07-10 07:25:10.03 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Jupiter",
+    "Venus"
+   ],
+   "signs": [
+    "Leo",
+    "Virgo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 04m 55.34s",
+   "span_min": 244.9223,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1031-08-18 14:39:07.44 UT (Jul)",
+    "AD 1031-08-18 14:50:22.71 UT (Jul)",
+    "AD 1031-08-18 18:44:02.77 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Neptune",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Taurus",
+    "Virgo",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 48m 53.97s",
+   "span_min": 48.8994,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1057-08-22 04:03:54.27 UT (Jul)",
+    "AD 1057-08-22 04:47:32.99 UT (Jul)",
+    "AD 1057-08-22 04:52:48.24 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Aries",
+    "Cancer",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 35m 14.76s",
+   "span_min": 155.246,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1111-03-19 06:37:26.80 UT (Jul)",
+    "AD 1111-03-19 08:05:17.99 UT (Jul)",
+    "AD 1111-03-19 09:12:41.56 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Aries",
+    "Leo",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 02m 17.79s",
+   "span_min": 182.2964,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1111-04-13 01:19:44.28 UT (Jul)",
+    "AD 1111-04-13 04:20:33.78 UT (Jul)",
+    "AD 1111-04-13 04:22:02.06 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Libra",
+    "Virgo",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 55m 04.75s",
+   "span_min": 115.0791,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1124-08-21 08:27:34.50 UT (Jul)",
+    "AD 1124-08-21 09:54:46.26 UT (Jul)",
+    "AD 1124-08-21 10:22:39.25 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Jupiter",
+    "Venus"
+   ],
+   "signs": [
+    "Libra",
+    "Aquarius",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 21m 32.63s",
+   "span_min": 81.5438,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1131-11-26 19:49:48.63 UT (Jul)",
+    "AD 1131-11-26 20:10:50.33 UT (Jul)",
+    "AD 1131-11-26 21:11:21.26 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Aries",
+    "Pisces",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 48m 15.38s",
+   "span_min": 228.2563,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1136-03-03 05:24:19.63 UT (Jul)",
+    "AD 1136-03-03 08:04:44.05 UT (Jul)",
+    "AD 1136-03-03 09:12:35.01 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Sagittarius",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 12m 25.35s",
+   "span_min": 72.4226,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1143-10-22 19:14:59.42 UT (Jul)",
+    "AD 1143-10-22 19:46:23.81 UT (Jul)",
+    "AD 1143-10-22 20:27:24.78 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Aquarius",
+    "Leo",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 15m 48.59s",
+   "span_min": 195.8099,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1157-06-26 07:33:20.70 UT (Jul)",
+    "AD 1157-06-26 09:18:43.56 UT (Jul)",
+    "AD 1157-06-26 10:49:09.29 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Jupiter",
+    "Venus"
+   ],
+   "signs": [
+    "Cancer",
+    "Cancer",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 14m 39.84s",
+   "span_min": 254.664,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1171-07-31 06:13:12.65 UT (Jul)",
+    "AD 1171-07-31 08:58:18.45 UT (Jul)",
+    "AD 1171-07-31 10:27:52.49 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Virgo",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 26m 19.45s",
+   "span_min": 206.3242,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1171-12-19 12:25:21.22 UT (Jul)",
+    "AD 1171-12-19 12:32:16.52 UT (Jul)",
+    "AD 1171-12-19 15:51:40.68 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Virgo",
+    "Scorpio",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 12m 29.36s",
+   "span_min": 252.4894,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1192-04-28 08:43:46.39 UT (Jul)",
+    "AD 1192-04-28 09:25:59.90 UT (Jul)",
+    "AD 1192-04-28 12:56:15.75 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mars"
+   ],
+   "signs": [
+    "Taurus",
+    "Aries",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 54m 25.85s",
+   "span_min": 54.4308,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1193-03-07 23:59:45.19 UT (Jul)",
+    "AD 1193-03-08 00:12:05.45 UT (Jul)",
+    "AD 1193-03-08 00:54:11.03 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Capricorn",
+    "Sagittarius",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 41m 52.43s",
+   "span_min": 221.8739,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1205-12-10 10:25:13.44 UT (Jul)",
+    "AD 1205-12-10 13:29:35.07 UT (Jul)",
+    "AD 1205-12-10 14:07:05.87 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Uranus",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Virgo",
+    "Libra",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 20m 44.22s",
+   "span_min": 260.7371,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1208-10-14 02:18:27.16 UT (Jul)",
+    "AD 1208-10-14 05:32:13.20 UT (Jul)",
+    "AD 1208-10-14 06:39:11.38 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Uranus",
+    "Moon"
+   ],
+   "signs": [
+    "Aquarius",
+    "Virgo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 24m 17.58s",
+   "span_min": 84.2931,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1209-01-24 18:30:48.74 UT (Jul)",
+    "AD 1209-01-24 18:31:31.83 UT (Jul)",
+    "AD 1209-01-24 19:55:06.32 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aquarius",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 54m 27.16s",
+   "span_min": 174.4526,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1210-01-17 03:41:28.47 UT (Jul)",
+    "AD 1210-01-17 05:35:12.73 UT (Jul)",
+    "AD 1210-01-17 06:35:55.62 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Virgo",
+    "Virgo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 41m 12.95s",
+   "span_min": 221.2159,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1210-08-21 02:22:32.84 UT (Jul)",
+    "AD 1210-08-21 05:12:45.05 UT (Jul)",
+    "AD 1210-08-21 06:03:45.79 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Scorpio",
+    "Aquarius",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 21m 36.00s",
+   "span_min": 201.6,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1213-10-23 00:59:38.58 UT (Jul)",
+    "AD 1213-10-23 02:20:35.23 UT (Jul)",
+    "AD 1213-10-23 04:21:14.58 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Aquarius",
+    "Cancer",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 26m 38.02s",
+   "span_min": 206.6337,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1222-01-26 03:53:27.00 UT (Jul)",
+    "AD 1222-01-26 05:35:29.22 UT (Jul)",
+    "AD 1222-01-26 07:20:05.02 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Neptune",
+    "Uranus",
+    "Moon"
+   ],
+   "signs": [
+    "Gemini",
+    "Capricorn",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 27m 49.50s",
+   "span_min": 87.8251,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1235-12-23 00:22:25.28 UT (Jul)",
+    "AD 1235-12-23 01:01:24.25 UT (Jul)",
+    "AD 1235-12-23 01:50:14.79 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Aries",
+    "Sagittarius",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 41m 16.97s",
+   "span_min": 101.2829,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1241-03-04 18:20:51.98 UT (Jul)",
+    "AD 1241-03-04 18:43:52.66 UT (Jul)",
+    "AD 1241-03-04 20:02:08.95 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Virgo",
+    "Taurus",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 59m 09.30s",
+   "span_min": 239.155,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1242-09-13 22:44:16.39 UT (Jul)",
+    "AD 1242-09-14 01:46:11.63 UT (Jul)",
+    "AD 1242-09-14 02:43:25.69 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Virgo",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 39m 40.58s",
+   "span_min": 219.6763,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1252-05-18 07:13:40.34 UT (Jul)",
+    "AD 1252-05-18 09:52:07.61 UT (Jul)",
+    "AD 1252-05-18 10:53:20.91 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Neptune"
+   ],
+   "signs": [
+    "Virgo",
+    "Leo",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 41m 25.34s",
+   "span_min": 161.4223,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1262-07-20 15:34:46.63 UT (Jul)",
+    "AD 1262-07-20 16:36:19.48 UT (Jul)",
+    "AD 1262-07-20 18:16:11.97 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Sun"
+   ],
+   "signs": [
+    "Aries",
+    "Aries",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 05m 56.87s",
+   "span_min": 125.9478,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1276-03-17 04:01:42.93 UT (Jul)",
+    "AD 1276-03-17 05:39:37.39 UT (Jul)",
+    "AD 1276-03-17 06:07:39.80 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Cancer",
+    "Leo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 44m 48.28s",
+   "span_min": 164.8046,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1295-06-19 06:16:52.76 UT (Jul)",
+    "AD 1295-06-19 07:51:32.26 UT (Jul)",
+    "AD 1295-06-19 09:01:41.03 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Capricorn",
+    "Libra",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 03m 21.23s",
+   "span_min": 243.3538,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1311-08-24 01:14:41.31 UT (Jul)",
+    "AD 1311-08-24 03:42:31.25 UT (Jul)",
+    "AD 1311-08-24 05:18:02.53 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Venus"
+   ],
+   "signs": [
+    "Capricorn",
+    "Aquarius",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 07m 53.03s",
+   "span_min": 187.8838,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1315-02-01 15:56:13.60 UT (Jul)",
+    "AD 1315-02-01 16:26:47.78 UT (Jul)",
+    "AD 1315-02-01 19:04:06.63 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Scorpio",
+    "Taurus",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 18m 55.95s",
+   "span_min": 198.9324,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1347-10-20 03:13:13.57 UT (Jul)",
+    "AD 1347-10-20 03:54:38.83 UT (Jul)",
+    "AD 1347-10-20 06:32:09.52 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Gemini",
+    "Leo",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 05m 52.67s",
+   "span_min": 245.8778,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1361-05-17 18:14:31.86 UT (Jul)",
+    "AD 1361-05-17 19:28:36.75 UT (Jul)",
+    "AD 1361-05-17 22:20:24.53 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Libra",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 13m 15.96s",
+   "span_min": 133.266,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1368-11-17 22:03:26.08 UT (Jul)",
+    "AD 1368-11-17 23:48:55.56 UT (Jul)",
+    "AD 1368-11-18 00:16:42.05 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Libra",
+    "Scorpio",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 53m 52.95s",
+   "span_min": 233.8825,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1370-09-27 22:02:24.43 UT (Jul)",
+    "AD 1370-09-27 22:05:16.60 UT (Jul)",
+    "AD 1370-09-28 01:56:17.38 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Venus"
+   ],
+   "signs": [
+    "Cancer",
+    "Taurus",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 08m 26.92s",
+   "span_min": 248.4487,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1385-03-19 09:27:32.42 UT (Jul)",
+    "AD 1385-03-19 10:23:47.95 UT (Jul)",
+    "AD 1385-03-19 13:35:59.34 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Libra",
+    "Libra",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 11m 48.53s",
+   "span_min": 251.8089,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1390-09-19 10:23:12.98 UT (Jul)",
+    "AD 1390-09-19 14:23:57.16 UT (Jul)",
+    "AD 1390-09-19 14:35:01.51 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Uranus",
+    "Mercury"
+   ],
+   "signs": [
+    "Libra",
+    "Sagittarius",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 13m 37.31s",
+   "span_min": 253.6219,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1396-01-02 15:50:40.27 UT (Jul)",
+    "AD 1396-01-02 18:33:46.10 UT (Jul)",
+    "AD 1396-01-02 20:04:17.59 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Scorpio",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 04m 48.98s",
+   "span_min": 124.8163,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1412-12-28 07:06:34.65 UT (Jul)",
+    "AD 1412-12-28 07:08:45.71 UT (Jul)",
+    "AD 1412-12-28 09:11:23.63 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Libra",
+    "Libra",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 17m 49.41s",
+   "span_min": 257.8235,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1424-09-29 18:56:00.56 UT (Jul)",
+    "AD 1424-09-29 20:06:18.00 UT (Jul)",
+    "AD 1424-09-29 23:13:49.97 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Libra",
+    "Cancer",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 01m 32.30s",
+   "span_min": 241.5383,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1431-06-18 01:03:24.55 UT (Jul)",
+    "AD 1431-06-18 02:52:24.49 UT (Jul)",
+    "AD 1431-06-18 05:04:56.85 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Gemini",
+    "Taurus",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 55m 09.07s",
+   "span_min": 55.1512,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1433-05-17 03:59:05.06 UT (Jul)",
+    "AD 1433-05-17 04:44:19.00 UT (Jul)",
+    "AD 1433-05-17 04:54:14.13 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Scorpio",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 24m 24.06s",
+   "span_min": 84.401,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1435-10-19 11:02:22.02 UT (Jul)",
+    "AD 1435-10-19 11:12:41.76 UT (Jul)",
+    "AD 1435-10-19 12:26:46.08 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Taurus",
+    "Virgo",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 59m 28.86s",
+   "span_min": 179.4809,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1449-04-15 20:48:50.93 UT (Jul)",
+    "AD 1449-04-15 21:57:44.12 UT (Jul)",
+    "AD 1449-04-15 23:48:19.79 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Mercury"
+   ],
+   "signs": [
+    "Cancer",
+    "Libra",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 52m 49.61s",
+   "span_min": 112.8268,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1461-06-17 08:57:07.40 UT (Jul)",
+    "AD 1461-06-17 10:05:07.88 UT (Jul)",
+    "AD 1461-06-17 10:49:57.01 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Jupiter"
+   ],
+   "signs": [
+    "Scorpio",
+    "Cancer",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 38m 01.69s",
+   "span_min": 38.0282,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1463-06-25 21:20:42.78 UT (Jul)",
+    "AD 1463-06-25 21:58:11.22 UT (Jul)",
+    "AD 1463-06-25 21:58:44.47 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Scorpio",
+    "Cancer",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 38m 28.22s",
+   "span_min": 218.4704,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1463-06-25 21:20:42.78 UT (Jul)",
+    "AD 1463-06-25 21:58:11.22 UT (Jul)",
+    "AD 1463-06-26 00:59:11.00 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Jupiter",
+    "Venus"
+   ],
+   "signs": [
+    "Scorpio",
+    "Aquarius",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 38m 28.22s",
+   "span_min": 218.4704,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1463-06-25 21:20:42.78 UT (Jul)",
+    "AD 1463-06-25 21:58:44.47 UT (Jul)",
+    "AD 1463-06-26 00:59:11.00 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Jupiter",
+    "Venus"
+   ],
+   "signs": [
+    "Cancer",
+    "Aquarius",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 00m 59.79s",
+   "span_min": 180.9964,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1463-06-25 21:58:11.22 UT (Jul)",
+    "AD 1463-06-25 21:58:44.47 UT (Jul)",
+    "AD 1463-06-26 00:59:11.00 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mars"
+   ],
+   "signs": [
+    "Pisces",
+    "Sagittarius",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 44m 36.70s",
+   "span_min": 224.6117,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1463-11-17 22:49:30.75 UT (Jul)",
+    "AD 1463-11-17 23:30:25.81 UT (Jul)",
+    "AD 1463-11-18 02:34:07.45 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Jupiter",
+    "Sun"
+   ],
+   "signs": [
+    "Taurus",
+    "Pisces",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 45m 48.67s",
+   "span_min": 105.8112,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1464-09-18 06:48:23.31 UT (Jul)",
+    "AD 1464-09-18 08:25:58.35 UT (Jul)",
+    "AD 1464-09-18 08:34:11.99 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Venus"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Gemini",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 45m 10.87s",
+   "span_min": 225.1812,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1473-07-06 10:45:25.93 UT (Jul)",
+    "AD 1473-07-06 13:29:37.01 UT (Jul)",
+    "AD 1473-07-06 14:30:36.80 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Sun"
+   ],
+   "signs": [
+    "Leo",
+    "Capricorn",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 27m 15.08s",
+   "span_min": 147.2514,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1478-10-18 19:21:49.05 UT (Jul)",
+    "AD 1478-10-18 20:58:58.91 UT (Jul)",
+    "AD 1478-10-18 21:49:04.13 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Uranus",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Pisces",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 32m 14.55s",
+   "span_min": 212.2425,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1502-11-26 05:27:27.21 UT (Jul)",
+    "AD 1502-11-26 05:35:50.30 UT (Jul)",
+    "AD 1502-11-26 08:59:41.76 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Saturn"
+   ],
+   "signs": [
+    "Gemini",
+    "Libra",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 08m 34.71s",
+   "span_min": 248.5785,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1507-08-29 19:05:36.61 UT (Jul)",
+    "AD 1507-08-29 19:19:31.45 UT (Jul)",
+    "AD 1507-08-29 23:14:11.32 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Libra",
+    "Libra",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 30m 05.33s",
+   "span_min": 210.0888,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1514-09-18 11:17:31.31 UT (Jul)",
+    "AD 1514-09-18 13:14:56.39 UT (Jul)",
+    "AD 1514-09-18 14:47:36.64 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Libra",
+    "Gemini",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 15m 49.69s",
+   "span_min": 135.8281,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1555-06-28 13:47:43.09 UT (Jul)",
+    "AD 1555-06-28 14:59:41.05 UT (Jul)",
+    "AD 1555-06-28 16:03:32.78 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Jupiter",
+    "Venus"
+   ],
+   "signs": [
+    "Taurus",
+    "Cancer",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 14m 26.75s",
+   "span_min": 254.4458,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1562-09-15 10:30:10.10 UT (Jul)",
+    "AD 1562-09-15 10:55:44.13 UT (Jul)",
+    "AD 1562-09-15 14:44:36.85 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Venus",
+    "Jupiter"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Capricorn",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 38m 35.08s",
+   "span_min": 218.5846,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1565-11-16 17:31:11.56 UT (Jul)",
+    "AD 1565-11-16 19:43:28.56 UT (Jul)",
+    "AD 1565-11-16 21:09:46.64 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Jupiter",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Gemini",
+    "Aquarius",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 25m 31.06s",
+   "span_min": 205.5177,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1573-08-11 09:45:25.12 UT (Jul)",
+    "AD 1573-08-11 10:26:25.37 UT (Jul)",
+    "AD 1573-08-11 13:10:56.18 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Libra",
+    "Capricorn",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 07m 22.44s",
+   "span_min": 187.374,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1573-11-16 07:40:18.03 UT (Jul)",
+    "AD 1573-11-16 07:53:04.32 UT (Jul)",
+    "AD 1573-11-16 10:47:40.47 UT (Jul)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Mercury"
+   ],
+   "signs": [
+    "Aries",
+    "Pisces",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 22m 01.98s",
+   "span_min": 202.033,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1611-05-09 02:43:00.35 UT (Greg)",
+    "AD 1611-05-09 02:54:49.09 UT (Greg)",
+    "AD 1611-05-09 06:05:02.33 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Aries",
+    "Aries",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 03m 21.05s",
+   "span_min": 243.3508,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1614-05-05 01:50:12.90 UT (Greg)",
+    "AD 1614-05-05 03:16:27.84 UT (Greg)",
+    "AD 1614-05-05 05:53:33.95 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Taurus",
+    "Cancer",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 35m 12.44s",
+   "span_min": 155.2073,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1648-05-25 01:00:30.56 UT (Greg)",
+    "AD 1648-05-25 01:12:39.26 UT (Greg)",
+    "AD 1648-05-25 03:35:43.00 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Virgo",
+    "Scorpio",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 50m 14.72s",
+   "span_min": 170.2453,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1679-08-13 02:20:03.56 UT (Greg)",
+    "AD 1679-08-13 03:31:58.52 UT (Greg)",
+    "AD 1679-08-13 05:10:18.28 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Aries",
+    "Taurus",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 02m 37.81s",
+   "span_min": 242.6302,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1684-03-24 02:38:57.92 UT (Greg)",
+    "AD 1684-03-24 05:55:27.10 UT (Greg)",
+    "AD 1684-03-24 06:41:35.74 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Aries",
+    "Sagittarius",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 44m 38.79s",
+   "span_min": 44.6465,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1696-03-24 00:12:48.24 UT (Greg)",
+    "AD 1696-03-24 00:20:34.08 UT (Greg)",
+    "AD 1696-03-24 00:57:27.03 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Capricorn",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 47m 24.31s",
+   "span_min": 227.4052,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1707-12-06 08:18:15.80 UT (Greg)",
+    "AD 1707-12-06 10:21:32.74 UT (Greg)",
+    "AD 1707-12-06 12:05:40.11 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 03m 23.53s",
+   "span_min": 123.3921,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1750-12-26 01:10:20.18 UT (Greg)",
+    "AD 1750-12-26 02:51:13.57 UT (Greg)",
+    "AD 1750-12-26 03:13:43.71 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Saturn",
+    "Sun"
+   ],
+   "signs": [
+    "Leo",
+    "Libra",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 09m 58.46s",
+   "span_min": 189.9743,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1775-07-27 13:26:29.64 UT (Greg)",
+    "AD 1775-07-27 14:14:42.32 UT (Greg)",
+    "AD 1775-07-27 16:36:28.10 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Aquarius",
+    "Cancer",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 20m 14.42s",
+   "span_min": 200.2403,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1776-01-04 19:54:49.88 UT (Greg)",
+    "AD 1776-01-04 22:29:37.39 UT (Greg)",
+    "AD 1776-01-04 23:15:04.29 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Pisces",
+    "Pisces",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 34m 30.46s",
+   "span_min": 214.5076,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1803-02-23 20:31:14.11 UT (Greg)",
+    "AD 1803-02-23 20:39:47.09 UT (Greg)",
+    "AD 1803-02-24 00:05:44.56 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Libra",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 40m 07.66s",
+   "span_min": 220.1276,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1804-11-26 17:31:57.57 UT (Greg)",
+    "AD 1804-11-26 18:04:13.34 UT (Greg)",
+    "AD 1804-11-26 21:12:05.23 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Sun"
+   ],
+   "signs": [
+    "Scorpio",
+    "Capricorn",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 10m 35.06s",
+   "span_min": 130.5843,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1813-01-24 12:58:43.45 UT (Greg)",
+    "AD 1813-01-24 13:39:08.77 UT (Greg)",
+    "AD 1813-01-24 15:09:18.51 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Capricorn",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 10m 56.24s",
+   "span_min": 70.9374,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1816-11-26 15:34:49.90 UT (Greg)",
+    "AD 1816-11-26 15:40:33.77 UT (Greg)",
+    "AD 1816-11-26 16:45:46.14 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Venus"
+   ],
+   "signs": [
+    "Gemini",
+    "Taurus",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 25m 19.14s",
+   "span_min": 145.319,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1817-07-10 15:34:02.33 UT (Greg)",
+    "AD 1817-07-10 16:11:34.58 UT (Greg)",
+    "AD 1817-07-10 17:59:21.47 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Leo",
+    "Leo",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 52m 29.88s",
+   "span_min": 172.498,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1832-07-27 10:58:37.85 UT (Greg)",
+    "AD 1832-07-27 11:11:45.80 UT (Greg)",
+    "AD 1832-07-27 13:51:07.73 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Gemini",
+    "Cancer",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 43m 41.91s",
+   "span_min": 103.6984,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1855-05-19 02:52:40.10 UT (Greg)",
+    "AD 1855-05-19 03:37:42.64 UT (Greg)",
+    "AD 1855-05-19 04:36:22.01 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Libra",
+    "Virgo",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 19m 29.51s",
+   "span_min": 259.4918,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1857-10-05 01:36:57.02 UT (Greg)",
+    "AD 1857-10-05 03:47:42.32 UT (Greg)",
+    "AD 1857-10-05 05:56:26.52 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Cancer",
+    "Leo",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 46m 57.73s",
+   "span_min": 106.9622,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1858-06-26 07:17:16.75 UT (Greg)",
+    "AD 1858-06-26 08:12:01.13 UT (Greg)",
+    "AD 1858-06-26 09:04:14.49 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 25m 58.74s",
+   "span_min": 145.9791,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 1878-12-26 04:13:25.53 UT (Greg)",
+    "AD 1878-12-26 04:42:25.18 UT (Greg)",
+    "AD 1878-12-26 06:39:24.28 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Pisces",
+    "Leo",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 12m 00.53s",
+   "span_min": 72.0089,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1880-02-23 12:50:33.84 UT (Greg)",
+    "AD 1880-02-23 13:42:20.99 UT (Greg)",
+    "AD 1880-02-23 14:02:34.37 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 35m 14.24s",
+   "span_min": 155.2373,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1891-12-30 18:38:02.31 UT (Greg)",
+    "AD 1891-12-30 20:31:19.51 UT (Greg)",
+    "AD 1891-12-30 21:13:16.55 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Aquarius",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 21m 55.44s",
+   "span_min": 141.924,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1901-12-09 20:10:28.95 UT (Greg)",
+    "AD 1901-12-09 21:33:22.94 UT (Greg)",
+    "AD 1901-12-09 22:32:24.39 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Cancer",
+    "Aquarius",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 18m 49.14s",
+   "span_min": 258.8189,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1918-06-26 19:03:44.13 UT (Greg)",
+    "AD 1918-06-26 19:31:51.52 UT (Greg)",
+    "AD 1918-06-26 23:22:33.26 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Leo",
+    "Aries",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 07m 26.43s",
+   "span_min": 247.4405,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1918-07-28 05:44:30.79 UT (Greg)",
+    "AD 1918-07-28 07:09:02.97 UT (Greg)",
+    "AD 1918-07-28 09:51:57.22 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Cancer",
+    "Libra",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 06m 36.76s",
+   "span_min": 126.6127,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1928-09-08 09:18:25.75 UT (Greg)",
+    "AD 1928-09-08 10:51:38.89 UT (Greg)",
+    "AD 1928-09-08 11:25:02.51 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Jupiter"
+   ],
+   "signs": [
+    "Libra",
+    "Aquarius",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 59m 59.35s",
+   "span_min": 59.9892,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1939-09-23 12:33:31.29 UT (Greg)",
+    "AD 1939-09-23 13:06:34.59 UT (Greg)",
+    "AD 1939-09-23 13:33:30.65 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Leo",
+    "Sagittarius",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 25m 31.14s",
+   "span_min": 145.519,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1964-09-12 09:08:29.71 UT (Greg)",
+    "AD 1964-09-12 11:28:20.12 UT (Greg)",
+    "AD 1964-09-12 11:34:00.85 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mercury"
+   ],
+   "signs": [
+    "Cancer",
+    "Sagittarius",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 30m 13.64s",
+   "span_min": 210.2273,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1979-01-11 18:49:37.14 UT (Greg)",
+    "AD 1979-01-11 20:24:20.39 UT (Greg)",
+    "AD 1979-01-11 22:19:50.78 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Cancer",
+    "Aries",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 12m 00.19s",
+   "span_min": 192.0031,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1979-03-07 07:08:50.74 UT (Greg)",
+    "AD 1979-03-07 08:57:44.88 UT (Greg)",
+    "AD 1979-03-07 10:20:50.93 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Saturn"
+   ],
+   "signs": [
+    "Gemini",
+    "Sagittarius",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 58m 57.22s",
+   "span_min": 178.9537,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 1988-12-21 05:14:12.17 UT (Greg)",
+    "AD 1988-12-21 05:20:05.49 UT (Greg)",
+    "AD 1988-12-21 08:13:09.39 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Sun"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 07m 17.40s",
+   "span_min": 127.29,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2000-12-25 17:33:27.08 UT (Greg)",
+    "AD 2000-12-25 19:34:22.60 UT (Greg)",
+    "AD 2000-12-25 19:40:44.48 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Saturn",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Gemini",
+    "Cancer",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 20m 31.28s",
+   "span_min": 260.5214,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2001-05-25 07:32:06.79 UT (Greg)",
+    "AD 2001-05-25 10:02:10.54 UT (Greg)",
+    "AD 2001-05-25 11:52:38.07 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Mercury"
+   ],
+   "signs": [
+    "Scorpio",
+    "Taurus",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 08m 54.25s",
+   "span_min": 128.9042,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2017-03-15 23:42:22.05 UT (Greg)",
+    "AD 2017-03-16 00:58:43.73 UT (Greg)",
+    "AD 2017-03-16 01:51:16.31 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mercury"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Sagittarius",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 58m 54.55s",
+   "span_min": 178.9092,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2029-10-11 02:05:18.93 UT (Greg)",
+    "AD 2029-10-11 04:54:59.61 UT (Greg)",
+    "AD 2029-10-11 05:04:13.49 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Virgo",
+    "Taurus",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 12m 00.86s",
+   "span_min": 192.0143,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2037-07-24 15:15:22.66 UT (Greg)",
+    "AD 2037-07-24 17:19:02.17 UT (Greg)",
+    "AD 2037-07-24 18:27:23.52 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aquarius",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 05m 14.94s",
+   "span_min": 245.249,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2039-01-24 11:54:08.49 UT (Greg)",
+    "AD 2039-01-24 13:28:43.00 UT (Greg)",
+    "AD 2039-01-24 15:59:23.43 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Neptune"
+   ],
+   "signs": [
+    "Cancer",
+    "Cancer",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 08m 46.73s",
+   "span_min": 188.7788,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2053-07-14 10:59:42.86 UT (Greg)",
+    "AD 2053-07-14 12:49:22.62 UT (Greg)",
+    "AD 2053-07-14 14:08:29.58 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Mars"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aquarius",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 53m 32.37s",
+   "span_min": 233.5395,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2056-02-13 20:10:35.57 UT (Greg)",
+    "AD 2056-02-13 21:54:27.15 UT (Greg)",
+    "AD 2056-02-14 00:04:07.94 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Cancer",
+    "Pisces",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 48m 38.91s",
+   "span_min": 108.6484,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2070-04-07 17:49:07.44 UT (Greg)",
+    "AD 2070-04-07 18:45:23.47 UT (Greg)",
+    "AD 2070-04-07 19:37:46.34 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Uranus",
+    "Moon"
+   ],
+   "signs": [
+    "Leo",
+    "Aquarius",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 10m 40.16s",
+   "span_min": 130.6693,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2080-07-11 08:57:07.12 UT (Greg)",
+    "AD 2080-07-11 10:51:01.92 UT (Greg)",
+    "AD 2080-07-11 11:07:47.28 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Saturn"
+   ],
+   "signs": [
+    "Capricorn",
+    "Aries",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 21m 30.65s",
+   "span_min": 81.5109,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2082-12-20 01:22:19.36 UT (Greg)",
+    "AD 2082-12-20 02:16:35.07 UT (Greg)",
+    "AD 2082-12-20 02:43:50.01 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Gemini",
+    "Cancer",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 55m 57.49s",
+   "span_min": 175.9581,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2083-03-26 09:35:16.09 UT (Greg)",
+    "AD 2083-03-26 10:18:48.21 UT (Greg)",
+    "AD 2083-03-26 12:31:13.58 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Mars",
+    "Venus"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Sagittarius",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 36m 37.36s",
+   "span_min": 156.6227,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2085-12-09 23:53:10.79 UT (Greg)",
+    "AD 2085-12-10 02:23:52.12 UT (Greg)",
+    "AD 2085-12-10 02:29:48.16 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mars"
+   ],
+   "signs": [
+    "Virgo",
+    "Leo",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 15m 04.46s",
+   "span_min": 255.0744,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2086-08-10 19:48:43.02 UT (Greg)",
+    "AD 2086-08-10 22:56:22.37 UT (Greg)",
+    "AD 2086-08-11 00:03:47.48 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Cancer",
+    "Leo",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 17m 23.41s",
+   "span_min": 257.3902,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2107-07-26 21:39:10.88 UT (Greg)",
+    "AD 2107-07-26 23:28:06.63 UT (Greg)",
+    "AD 2107-07-27 01:56:34.29 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Jupiter"
+   ],
+   "signs": [
+    "Scorpio",
+    "Leo",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 07m 10.46s",
+   "span_min": 187.1743,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2137-10-08 17:26:25.42 UT (Greg)",
+    "AD 2137-10-08 19:48:44.75 UT (Greg)",
+    "AD 2137-10-08 20:33:35.88 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Leo",
+    "Capricorn",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 55m 37.82s",
+   "span_min": 115.6303,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2164-06-06 13:47:51.65 UT (Greg)",
+    "AD 2164-06-06 15:32:11.95 UT (Greg)",
+    "AD 2164-06-06 15:43:29.47 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Aries",
+    "Pisces",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 03m 19.42s",
+   "span_min": 123.3236,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2171-03-15 15:37:18.24 UT (Greg)",
+    "AD 2171-03-15 16:58:35.49 UT (Greg)",
+    "AD 2171-03-15 17:40:37.65 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Leo",
+    "Cancer",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 17m 35.01s",
+   "span_min": 137.5835,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2191-08-08 14:30:02.00 UT (Greg)",
+    "AD 2191-08-08 15:57:12.28 UT (Greg)",
+    "AD 2191-08-08 16:47:37.01 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Scorpio",
+    "Scorpio",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 29m 37.45s",
+   "span_min": 209.6242,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2191-10-27 17:46:20.47 UT (Greg)",
+    "AD 2191-10-27 21:09:27.36 UT (Greg)",
+    "AD 2191-10-27 21:15:57.92 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aquarius",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 16m 15.89s",
+   "span_min": 136.2648,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2221-01-24 13:37:53.19 UT (Greg)",
+    "AD 2221-01-24 13:54:53.78 UT (Greg)",
+    "AD 2221-01-24 15:54:09.08 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mercury"
+   ],
+   "signs": [
+    "Cancer",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 44m 30.58s",
+   "span_min": 164.5097,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2225-12-16 14:03:26.59 UT (Greg)",
+    "AD 2225-12-16 15:30:30.66 UT (Greg)",
+    "AD 2225-12-16 16:47:57.17 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Neptune",
+    "Moon"
+   ],
+   "signs": [
+    "Virgo",
+    "Cancer",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 28m 01.20s",
+   "span_min": 88.02,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2230-08-27 08:40:01.96 UT (Greg)",
+    "AD 2230-08-27 09:06:04.70 UT (Greg)",
+    "AD 2230-08-27 10:08:03.16 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Aquarius",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 05m 04.10s",
+   "span_min": 125.0683,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2250-12-26 11:15:07.59 UT (Greg)",
+    "AD 2250-12-26 11:49:22.79 UT (Greg)",
+    "AD 2250-12-26 13:20:11.69 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Mars"
+   ],
+   "signs": [
+    "Taurus",
+    "Gemini",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 15m 22.59s",
+   "span_min": 255.3765,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2257-05-13 12:53:26.71 UT (Greg)",
+    "AD 2257-05-13 15:30:25.04 UT (Greg)",
+    "AD 2257-05-13 17:08:49.30 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Aries",
+    "Cancer",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 58m 24.18s",
+   "span_min": 178.403,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2262-04-24 12:12:25.44 UT (Greg)",
+    "AD 2262-04-24 13:12:51.35 UT (Greg)",
+    "AD 2262-04-24 15:10:49.62 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Jupiter",
+    "Mercury"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aries",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 20m 11.68s",
+   "span_min": 200.1947,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2272-01-25 01:01:20.38 UT (Greg)",
+    "AD 2272-01-25 01:09:51.19 UT (Greg)",
+    "AD 2272-01-25 04:21:32.06 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Jupiter",
+    "Mars"
+   ],
+   "signs": [
+    "Gemini",
+    "Leo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 04m 47.75s",
+   "span_min": 244.7958,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2275-07-20 01:19:13.03 UT (Greg)",
+    "AD 2275-07-20 02:26:26.04 UT (Greg)",
+    "AD 2275-07-20 05:24:00.77 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Capricorn",
+    "Libra",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 58m 37.39s",
+   "span_min": 178.6232,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2283-11-15 19:38:19.58 UT (Greg)",
+    "AD 2283-11-15 21:52:26.04 UT (Greg)",
+    "AD 2283-11-15 22:36:56.97 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mercury"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Scorpio",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 53m 23.05s",
+   "span_min": 173.3842,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2284-11-09 15:28:41.78 UT (Greg)",
+    "AD 2284-11-09 15:47:18.36 UT (Greg)",
+    "AD 2284-11-09 18:22:04.83 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Taurus",
+    "Capricorn",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 10m 00.06s",
+   "span_min": 130.0009,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2286-12-26 04:08:00.72 UT (Greg)",
+    "AD 2286-12-26 05:35:34.99 UT (Greg)",
+    "AD 2286-12-26 06:18:00.78 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Capricorn",
+    "Libra",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 12m 19.62s",
+   "span_min": 252.3269,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2294-09-27 04:59:25.46 UT (Greg)",
+    "AD 2294-09-27 07:01:01.21 UT (Greg)",
+    "AD 2294-09-27 09:11:45.08 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Sun"
+   ],
+   "signs": [
+    "Taurus",
+    "Aquarius",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 50m 01.25s",
+   "span_min": 230.0209,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2302-05-26 02:24:41.55 UT (Greg)",
+    "AD 2302-05-26 04:10:11.29 UT (Greg)",
+    "AD 2302-05-26 06:14:42.80 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Leo",
+    "Libra",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 06m 10.44s",
+   "span_min": 246.174,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2309-08-12 15:22:39.00 UT (Greg)",
+    "AD 2309-08-12 17:28:21.32 UT (Greg)",
+    "AD 2309-08-12 19:28:49.44 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Libra",
+    "Virgo",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 04m 02.52s",
+   "span_min": 64.042,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2313-04-08 21:56:59.81 UT (Greg)",
+    "AD 2313-04-08 22:47:35.68 UT (Greg)",
+    "AD 2313-04-08 23:01:02.33 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Leo",
+    "Capricorn",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 48m 20.72s",
+   "span_min": 228.3453,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2316-08-02 01:43:13.47 UT (Greg)",
+    "AD 2316-08-02 03:36:31.48 UT (Greg)",
+    "AD 2316-08-02 05:31:34.19 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Gemini",
+    "Cancer",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 38m 58.50s",
+   "span_min": 98.9751,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2322-04-13 03:34:43.48 UT (Greg)",
+    "AD 2322-04-13 04:52:20.22 UT (Greg)",
+    "AD 2322-04-13 05:13:41.98 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Jupiter"
+   ],
+   "signs": [
+    "Taurus",
+    "Virgo",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 10m 13.70s",
+   "span_min": 250.2283,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2334-08-21 01:09:15.36 UT (Greg)",
+    "AD 2334-08-21 04:35:43.85 UT (Greg)",
+    "AD 2334-08-21 05:19:29.06 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Mars"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Leo",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 37m 45.42s",
+   "span_min": 97.757,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2342-08-11 21:05:40.95 UT (Greg)",
+    "AD 2342-08-11 22:30:47.51 UT (Greg)",
+    "AD 2342-08-11 22:43:26.38 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Libra",
+    "Leo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 18m 31.53s",
+   "span_min": 78.5256,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2342-09-27 21:47:21.97 UT (Greg)",
+    "AD 2342-09-27 21:56:45.35 UT (Greg)",
+    "AD 2342-09-27 23:05:53.50 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Scorpio",
+    "Cancer",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 45m 53.42s",
+   "span_min": 225.8904,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2356-11-12 17:17:53.25 UT (Greg)",
+    "AD 2356-11-12 19:10:13.48 UT (Greg)",
+    "AD 2356-11-12 21:03:46.68 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Venus"
+   ],
+   "signs": [
+    "Virgo",
+    "Libra",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 54m 23.83s",
+   "span_min": 174.3971,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2361-09-27 09:29:07.27 UT (Greg)",
+    "AD 2361-09-27 12:05:50.86 UT (Greg)",
+    "AD 2361-09-27 12:23:31.10 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Sun"
+   ],
+   "signs": [
+    "Aries",
+    "Aquarius",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 00m 00.14s",
+   "span_min": 180.0023,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2368-01-25 05:10:10.94 UT (Greg)",
+    "AD 2368-01-25 07:41:52.83 UT (Greg)",
+    "AD 2368-01-25 08:10:11.08 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Scorpio",
+    "Virgo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 57m 10.45s",
+   "span_min": 57.1741,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2375-08-27 22:53:49.75 UT (Greg)",
+    "AD 2375-08-27 23:12:37.85 UT (Greg)",
+    "AD 2375-08-27 23:51:00.20 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Sun"
+   ],
+   "signs": [
+    "Aquarius",
+    "Sagittarius",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 45m 35.98s",
+   "span_min": 225.5997,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2392-09-26 20:24:01.30 UT (Greg)",
+    "AD 2392-09-26 21:56:10.89 UT (Greg)",
+    "AD 2392-09-27 00:09:37.28 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Jupiter",
+    "Venus"
+   ],
+   "signs": [
+    "Libra",
+    "Virgo",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 07m 56.45s",
+   "span_min": 127.9409,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2395-03-09 03:03:01.43 UT (Greg)",
+    "AD 2395-03-09 03:12:09.30 UT (Greg)",
+    "AD 2395-03-09 05:10:57.88 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Jupiter"
+   ],
+   "signs": [
+    "Leo",
+    "Pisces",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 20m 23.84s",
+   "span_min": 140.3973,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2404-08-21 17:50:24.99 UT (Greg)",
+    "AD 2404-08-21 18:42:54.70 UT (Greg)",
+    "AD 2404-08-21 20:10:48.83 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Aquarius",
+    "Leo",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 41m 29.62s",
+   "span_min": 161.4937,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2443-12-10 22:59:21.94 UT (Greg)",
+    "AD 2443-12-10 23:21:25.85 UT (Greg)",
+    "AD 2443-12-11 01:40:51.57 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aries",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 07m 28.92s",
+   "span_min": 247.482,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2467-02-08 09:33:27.99 UT (Greg)",
+    "AD 2467-02-08 10:34:40.74 UT (Greg)",
+    "AD 2467-02-08 13:40:56.91 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Mercury"
+   ],
+   "signs": [
+    "Aries",
+    "Virgo",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 11m 32.72s",
+   "span_min": 251.5454,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2469-03-14 21:54:37.96 UT (Greg)",
+    "AD 2469-03-14 22:54:26.09 UT (Greg)",
+    "AD 2469-03-15 02:06:10.69 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Sun"
+   ],
+   "signs": [
+    "Libra",
+    "Virgo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 37m 35.76s",
+   "span_min": 97.596,
+   "role_pattern": true,
+   "times_ut": [
+    "AD 2473-08-26 13:46:53.04 UT (Greg)",
+    "AD 2473-08-26 15:04:00.68 UT (Greg)",
+    "AD 2473-08-26 15:24:28.80 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Aquarius",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 02m 19.15s",
+   "span_min": 62.3192,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2486-12-12 11:46:14.98 UT (Greg)",
+    "AD 2486-12-12 12:47:34.37 UT (Greg)",
+    "AD 2486-12-12 12:48:34.13 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Pisces",
+    "Virgo",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 04m 19.82s",
+   "span_min": 244.3303,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2494-02-20 15:47:12.50 UT (Greg)",
+    "AD 2494-02-20 17:01:08.87 UT (Greg)",
+    "AD 2494-02-20 19:51:32.32 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mercury"
+   ],
+   "signs": [
+    "Cancer",
+    "Leo",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 52m 24.76s",
+   "span_min": 112.4127,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2498-09-10 13:10:15.48 UT (Greg)",
+    "AD 2498-09-10 14:29:35.28 UT (Greg)",
+    "AD 2498-09-10 15:02:40.25 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Mercury"
+   ],
+   "signs": [
+    "Aries",
+    "Leo",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 51m 41.24s",
+   "span_min": 171.6873,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2544-05-18 06:04:27.80 UT (Greg)",
+    "AD 2544-05-18 08:37:49.70 UT (Greg)",
+    "AD 2544-05-18 08:56:09.04 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mars"
+   ],
+   "signs": [
+    "Libra",
+    "Sagittarius",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 54m 53.30s",
+   "span_min": 114.8884,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2548-11-26 04:25:00.47 UT (Greg)",
+    "AD 2548-11-26 04:48:14.74 UT (Greg)",
+    "AD 2548-11-26 06:19:53.78 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Jupiter",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Aries",
+    "Aquarius",
+    "Taurus"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 43m 22.95s",
+   "span_min": 223.3824,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2556-04-05 18:01:30.89 UT (Greg)",
+    "AD 2556-04-05 21:17:10.07 UT (Greg)",
+    "AD 2556-04-05 21:44:53.83 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Sun"
+   ],
+   "signs": [
+    "Leo",
+    "Gemini",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 07m 29.78s",
+   "span_min": 127.4964,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2566-05-24 23:44:47.30 UT (Greg)",
+    "AD 2566-05-25 00:43:40.25 UT (Greg)",
+    "AD 2566-05-25 01:52:17.08 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Aries",
+    "Taurus",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 23m 35.77s",
+   "span_min": 83.5961,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2581-03-16 17:23:59.27 UT (Greg)",
+    "AD 2581-03-16 17:58:48.85 UT (Greg)",
+    "AD 2581-03-16 18:47:35.03 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Uranus",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aries",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 59m 01.43s",
+   "span_min": 179.0238,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2582-04-05 08:49:23.08 UT (Greg)",
+    "AD 2582-04-05 09:42:09.81 UT (Greg)",
+    "AD 2582-04-05 11:48:24.51 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Aquarius",
+    "Libra",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 16m 50.98s",
+   "span_min": 196.8497,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2582-12-09 14:16:25.76 UT (Greg)",
+    "AD 2582-12-09 14:48:39.53 UT (Greg)",
+    "AD 2582-12-09 17:33:16.74 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mars"
+   ],
+   "signs": [
+    "Aquarius",
+    "Gemini",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 59m 16.81s",
+   "span_min": 119.2802,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2585-06-07 14:20:50.53 UT (Greg)",
+    "AD 2585-06-07 15:58:12.12 UT (Greg)",
+    "AD 2585-06-07 16:20:07.35 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Saturn",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Taurus",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 18m 20.77s",
+   "span_min": 258.3462,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2588-02-20 06:18:38.55 UT (Greg)",
+    "AD 2588-02-20 07:41:38.40 UT (Greg)",
+    "AD 2588-02-20 10:36:59.32 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Gemini",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 23m 02.97s",
+   "span_min": 143.0495,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2592-05-18 02:08:03.43 UT (Greg)",
+    "AD 2592-05-18 02:11:10.62 UT (Greg)",
+    "AD 2592-05-18 04:31:06.40 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Sun"
+   ],
+   "signs": [
+    "Virgo",
+    "Virgo",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 01m 38.63s",
+   "span_min": 61.6438,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2594-11-26 07:31:55.34 UT (Greg)",
+    "AD 2594-11-26 07:34:43.92 UT (Greg)",
+    "AD 2594-11-26 08:33:33.96 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Mars"
+   ],
+   "signs": [
+    "Scorpio",
+    "Leo",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 07m 02.73s",
+   "span_min": 127.0455,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2598-07-04 17:13:33.14 UT (Greg)",
+    "AD 2598-07-04 18:16:22.73 UT (Greg)",
+    "AD 2598-07-04 19:20:35.87 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Pisces",
+    "Taurus",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 53m 36.69s",
+   "span_min": 233.6114,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2629-01-24 12:29:54.59 UT (Greg)",
+    "AD 2629-01-24 15:02:08.78 UT (Greg)",
+    "AD 2629-01-24 16:23:31.27 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Jupiter",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Capricorn",
+    "Cancer",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 52m 48.40s",
+   "span_min": 172.8066,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2636-06-25 03:22:10.80 UT (Greg)",
+    "AD 2636-06-25 05:47:20.98 UT (Greg)",
+    "AD 2636-06-25 06:14:59.20 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mars"
+   ],
+   "signs": [
+    "Aquarius",
+    "Taurus",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 00m 23.57s",
+   "span_min": 240.3929,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2637-03-14 12:15:28.27 UT (Greg)",
+    "AD 2637-03-14 14:59:29.89 UT (Greg)",
+    "AD 2637-03-14 16:15:51.84 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mars"
+   ],
+   "signs": [
+    "Aquarius",
+    "Libra",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 57m 39.57s",
+   "span_min": 237.6596,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2640-11-11 10:37:37.28 UT (Greg)",
+    "AD 2640-11-11 12:39:36.05 UT (Greg)",
+    "AD 2640-11-11 14:35:16.85 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mars"
+   ],
+   "signs": [
+    "Leo",
+    "Sagittarius",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 21m 53.72s",
+   "span_min": 201.8953,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2644-11-12 02:59:40.76 UT (Greg)",
+    "AD 2644-11-12 04:34:59.44 UT (Greg)",
+    "AD 2644-11-12 06:21:34.48 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Sagittarius",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 36m 54.56s",
+   "span_min": 216.9094,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2653-12-26 06:58:42.10 UT (Greg)",
+    "AD 2653-12-26 07:10:25.46 UT (Greg)",
+    "AD 2653-12-26 10:35:36.66 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Mars",
+    "Moon"
+   ],
+   "signs": [
+    "Virgo",
+    "Virgo",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 02m 38.60s",
+   "span_min": 242.6433,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2668-07-30 14:15:36.96 UT (Greg)",
+    "AD 2668-07-30 17:32:39.21 UT (Greg)",
+    "AD 2668-07-30 18:18:15.56 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Scorpio",
+    "Gemini",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 43m 05.29s",
+   "span_min": 223.0882,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2693-05-04 12:30:00.66 UT (Greg)",
+    "AD 2693-05-04 12:45:05.69 UT (Greg)",
+    "AD 2693-05-04 16:13:05.95 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Capricorn",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 27m 35.87s",
+   "span_min": 207.5979,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2694-12-26 05:36:45.76 UT (Greg)",
+    "AD 2694-12-26 08:57:49.74 UT (Greg)",
+    "AD 2694-12-26 09:04:21.63 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mercury"
+   ],
+   "signs": [
+    "Taurus",
+    "Leo",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 53m 43.90s",
+   "span_min": 173.7316,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2703-07-27 20:10:26.62 UT (Greg)",
+    "AD 2703-07-27 21:02:00.51 UT (Greg)",
+    "AD 2703-07-27 23:04:10.51 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Cancer",
+    "Capricorn",
+    "Sagittarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 07m 07.07s",
+   "span_min": 247.1178,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2721-01-04 21:31:44.76 UT (Greg)",
+    "AD 2721-01-04 23:31:38.91 UT (Greg)",
+    "AD 2721-01-05 01:38:51.82 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Virgo",
+    "Pisces",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 17m 48.26s",
+   "span_min": 77.8043,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2740-08-01 20:14:43.49 UT (Greg)",
+    "AD 2740-08-01 20:32:03.47 UT (Greg)",
+    "AD 2740-08-01 21:32:31.74 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Venus"
+   ],
+   "signs": [
+    "Taurus",
+    "Capricorn",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 10m 32.22s",
+   "span_min": 190.537,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2747-12-05 14:15:16.17 UT (Greg)",
+    "AD 2747-12-05 15:02:58.93 UT (Greg)",
+    "AD 2747-12-05 17:25:48.39 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Virgo",
+    "Sagittarius",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 04m 22.82s",
+   "span_min": 184.3804,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2749-10-08 00:57:50.19 UT (Greg)",
+    "AD 2749-10-08 03:29:10.27 UT (Greg)",
+    "AD 2749-10-08 04:02:13.01 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Venus"
+   ],
+   "signs": [
+    "Libra",
+    "Sagittarius",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 06m 23.92s",
+   "span_min": 246.3987,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2749-11-26 19:02:45.02 UT (Greg)",
+    "AD 2749-11-26 22:21:22.70 UT (Greg)",
+    "AD 2749-11-26 23:09:08.94 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Sun"
+   ],
+   "signs": [
+    "Taurus",
+    "Scorpio",
+    "Scorpio"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 22m 31.34s",
+   "span_min": 202.5223,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2759-10-28 04:12:32.19 UT (Greg)",
+    "AD 2759-10-28 04:22:31.73 UT (Greg)",
+    "AD 2759-10-28 07:35:03.52 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Leo",
+    "Pisces",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 00m 11.48s",
+   "span_min": 120.1913,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2765-07-26 20:36:13.05 UT (Greg)",
+    "AD 2765-07-26 22:23:43.38 UT (Greg)",
+    "AD 2765-07-26 22:36:24.53 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Sun",
+    "Moon"
+   ],
+   "signs": [
+    "Scorpio",
+    "Capricorn",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 02m 21.45s",
+   "span_min": 242.3574,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2773-12-26 09:05:09.34 UT (Greg)",
+    "AD 2773-12-26 09:29:24.45 UT (Greg)",
+    "AD 2773-12-26 13:07:30.79 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Sun",
+    "Mars"
+   ],
+   "signs": [
+    "Sagittarius",
+    "Libra",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 14m 08.55s",
+   "span_min": 134.1424,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2788-09-26 17:02:56.25 UT (Greg)",
+    "AD 2788-09-26 18:55:39.06 UT (Greg)",
+    "AD 2788-09-26 19:17:04.80 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Taurus",
+    "Aquarius",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "1h 48m 10.52s",
+   "span_min": 108.1753,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2824-03-16 23:14:42.26 UT (Greg)",
+    "AD 2824-03-17 00:36:30.07 UT (Greg)",
+    "AD 2824-03-17 01:02:52.78 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mars",
+    "Venus"
+   ],
+   "signs": [
+    "Gemini",
+    "Gemini",
+    "Cancer"
+   ],
+   "coord": "4°20′",
+   "span_hms": "0h 49m 42.10s",
+   "span_min": 49.7016,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2835-05-19 07:49:03.68 UT (Greg)",
+    "AD 2835-05-19 08:08:22.04 UT (Greg)",
+    "AD 2835-05-19 08:38:45.78 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Libra",
+    "Libra",
+    "Aquarius"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 41m 20.11s",
+   "span_min": 221.3352,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2837-10-27 20:03:33.24 UT (Greg)",
+    "AD 2837-10-27 22:39:42.00 UT (Greg)",
+    "AD 2837-10-27 23:44:53.36 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Capricorn",
+    "Aries",
+    "Virgo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 45m 20.81s",
+   "span_min": 225.3469,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2838-03-28 23:15:49.71 UT (Greg)",
+    "AD 2838-03-29 00:31:25.97 UT (Greg)",
+    "AD 2838-03-29 03:01:10.52 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Venus",
+    "Moon",
+    "Mercury"
+   ],
+   "signs": [
+    "Leo",
+    "Aries",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 15m 56.42s",
+   "span_min": 135.9403,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2844-07-25 16:42:48.90 UT (Greg)",
+    "AD 2844-07-25 18:06:54.08 UT (Greg)",
+    "AD 2844-07-25 18:58:45.32 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Mercury",
+    "Sun"
+   ],
+   "signs": [
+    "Aries",
+    "Leo",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 10m 19.96s",
+   "span_min": 250.3327,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2844-07-25 18:06:54.08 UT (Greg)",
+    "AD 2844-07-25 18:58:45.32 UT (Greg)",
+    "AD 2844-07-25 22:17:14.04 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Neptune",
+    "Sun"
+   ],
+   "signs": [
+    "Leo",
+    "Taurus",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 11m 36.55s",
+   "span_min": 131.6092,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2860-03-23 23:57:05.38 UT (Greg)",
+    "AD 2860-03-24 00:43:11.75 UT (Greg)",
+    "AD 2860-03-24 02:08:41.93 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mercury",
+    "Moon",
+    "Mars"
+   ],
+   "signs": [
+    "Aquarius",
+    "Libra",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 33m 27.94s",
+   "span_min": 213.4657,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2871-01-04 18:55:51.59 UT (Greg)",
+    "AD 2871-01-04 20:33:06.88 UT (Greg)",
+    "AD 2871-01-04 22:29:19.53 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Aquarius",
+    "Scorpio",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "4h 11m 50.85s",
+   "span_min": 251.8474,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2872-01-24 15:33:38.24 UT (Greg)",
+    "AD 2872-01-24 17:52:37.45 UT (Greg)",
+    "AD 2872-01-24 19:45:29.09 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Sun",
+    "Venus",
+    "Moon"
+   ],
+   "signs": [
+    "Scorpio",
+    "Sagittarius",
+    "Pisces"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 55m 16.12s",
+   "span_min": 175.2686,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2916-10-27 07:50:10.61 UT (Greg)",
+    "AD 2916-10-27 08:42:06.57 UT (Greg)",
+    "AD 2916-10-27 10:45:26.72 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Moon",
+    "Sun"
+   ],
+   "signs": [
+    "Pisces",
+    "Leo",
+    "Gemini"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 53m 33.95s",
+   "span_min": 233.5658,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2919-05-25 06:10:53.77 UT (Greg)",
+    "AD 2919-05-25 08:46:10.72 UT (Greg)",
+    "AD 2919-05-25 10:04:27.72 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Moon",
+    "Venus",
+    "Mars"
+   ],
+   "signs": [
+    "Gemini",
+    "Taurus",
+    "Aries"
+   ],
+   "coord": "4°20′",
+   "span_hms": "3h 18m 53.70s",
+   "span_min": 198.8951,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2925-04-17 11:01:31.91 UT (Greg)",
+    "AD 2925-04-17 14:03:22.42 UT (Greg)",
+    "AD 2925-04-17 14:20:25.61 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Venus",
+    "Sun"
+   ],
+   "signs": [
+    "Leo",
+    "Virgo",
+    "Libra"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 05m 56.32s",
+   "span_min": 125.9387,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2957-09-26 13:23:01.53 UT (Greg)",
+    "AD 2957-09-26 14:26:23.58 UT (Greg)",
+    "AD 2957-09-26 15:28:57.86 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Jupiter",
+    "Moon",
+    "Venus"
+   ],
+   "signs": [
+    "Leo",
+    "Taurus",
+    "Leo"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 50m 33.88s",
+   "span_min": 170.5647,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2963-06-09 14:39:28.07 UT (Greg)",
+    "AD 2963-06-09 17:06:38.01 UT (Greg)",
+    "AD 2963-06-09 17:30:01.95 UT (Greg)"
+   ]
+  },
+  {
+   "bodies": [
+    "Mars",
+    "Mercury",
+    "Moon"
+   ],
+   "signs": [
+    "Aquarius",
+    "Aries",
+    "Capricorn"
+   ],
+   "coord": "4°20′",
+   "span_hms": "2h 51m 16.53s",
+   "span_min": 171.2755,
+   "role_pattern": false,
+   "times_ut": [
+    "AD 2983-03-27 03:43:03.85 UT (Greg)",
+    "AD 2983-03-27 05:24:26.00 UT (Greg)",
+    "AD 2983-03-27 06:34:20.38 UT (Greg)"
+   ]
+  }
+ ]
+}
