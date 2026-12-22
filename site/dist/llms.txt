@@ -11,6 +11,11 @@
 - Scripts: verify_towel_day_and_elon.py, scan_exhaustive_420.py, scan_all_1800_coords.py, check_5_april_1174.py
 - Raw JSON: towel_day_and_elon.json, scan_420_results.json, q3_q4_and_jupiter_results.json, check_5_april_1174_output.json
 
+## Sources
+- GitHub: https://github.com/Bookof42/towelday
+- Preprint: https://doi.org/10.5281/zenodo.25465918
+- Technical companion: https://doi.org/10.5281/zenodo.25495401
+
 ## Companion Doors
 - The Constellation Studio: https://www.theconstellationstudio.com
 - The 42 Project: https://the42project.org

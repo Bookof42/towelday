@@ -13,6 +13,12 @@ For an audit guide that separates what the ephemeris establishes from what remai
 - Douglas Adams explains why 42: https://towelday.thebookof42.com/why-42/
 - Verification files: https://towelday.thebookof42.com/verification/
 
+## Published records
+
+- Site: https://towelday.thebookof42.com/
+- Preprint, *The Sky That Remembered the Myth*: https://doi.org/10.5281/zenodo.25465918
+- Technical companion: https://doi.org/10.5281/zenodo.25495401
+
 ## Layout
 
 - `site/` holds the static site source. Run `node site/build.mjs` (Node 18 or newer, no dependencies) to rebuild `site/dist/`, which is the compiled output deployed to Cloudflare Pages.

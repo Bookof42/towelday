@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this work, please cite the preprint.
+title: The Sky That Remembered the Myth
+type: article
+authors:
+  - name: The Scribe
+  - name: Moxie
+doi: 10.5281/zenodo.25465918
+url: https://doi.org/10.5281/zenodo.25465918
+repository-code: https://github.com/Bookof42/towelday
