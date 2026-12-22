@@ -1014,6 +1014,7 @@ p:last-child { margin-bottom: 0; }
 .turabian li { font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif; font-size: 1.04rem; line-height: 1.6; padding-left: 2rem; text-indent: -2rem; margin-bottom: 0.7rem; counter-increment: tur; }
 .turabian li::before { content: counter(tur) ". "; display: inline-block; width: 2rem; text-indent: 0; color: #8a6e34; }
 .turabian-note { font-family: "Libre Franklin", "Segoe UI", system-ui, sans-serif; font-size: 0.82rem !important; color: var(--ink-muted); }
+.published-sources { margin: 1.35rem 0 0; max-width: 100%; color: var(--ink-muted); overflow-wrap: anywhere; }
 #verification-drawer { scroll-margin-top: 90px; }
 @media (max-width: 860px) {
   .station-watermark { display: none; }
@@ -1125,7 +1126,7 @@ p.kicker, p.station-kicker, p.walk-cue, p.station-source, dd, dd.coord, dd.time,
 .facts dd { font-size: 18px; }
 /* contrast */
 .walk-cue, .drawer-kicker, .verify-label, .vo-k, .crossing-step, .card-meta, .page-why-42 .card-meta, .station-kicker, .runner-list dt, .elapsed-banner .label { color: #6b5016 !important; }
-.footer-note, .turabian-note, .station-source, .vo-n, .file-desc, .runner-list dd i, .runner-list dd small, .station-figure span, .crossing-time { color: #4f5a4d !important; }
+.footer-note, .turabian-note, .station-source, .published-sources, .vo-n, .file-desc, .runner-list dd i, .runner-list dd small, .station-figure span, .crossing-time { color: #4f5a4d !important; }
 details[open] .drawer-kicker { color: #6b5016 !important; }
 .turabian li::before { color: #6b5016; }
 
@@ -1205,7 +1206,7 @@ main a:not(.btn):not(.card-link-wrap):not(.brand-link):hover, .verify-strip a:ho
 h1, h2, h3, .alcove h2, .page-why-42 h2, .page-why-42 h3, .drawer-heading { color: var(--u-ink) !important; }
 .kicker, .card-meta, .station-kicker, .drawer-kicker, details[open] .drawer-kicker, .verify-label, .vo-k, .crossing-step, .walk-cue,
 .page-why-42 .card-meta, .elapsed-banner .label, .page-why-42 .elapsed-banner .label, .runner-list dt, .turabian li::before { color: #3f4d54 !important; }
-.footer-note, .turabian-note, .station-source, .vo-n, .file-desc, .runner-list dd i, .runner-list dd small, .station-figure span, .crossing-time { color: #46535a !important; }
+.footer-note, .turabian-note, .station-source, .published-sources, .vo-n, .file-desc, .runner-list dd i, .runner-list dd small, .station-figure span, .crossing-time { color: #46535a !important; }
 .station-figure, .runner-list dd, .facts dt, .page-why-42 .stat-value, .page-why-42 .crossing-coord, .page-why-42 .elapsed-banner .value, .vo-v, .stat-value { color: #11181c !important; }
 .highlight-42, .page-why-42 .highlight-42 { background: #e9f1ec !important; color: #0f3726 !important; box-shadow: inset 0 -1px 0 #b9cec2 !important; }
 .elapsed-banner, .page-why-42 .elapsed-banner { color: var(--u-ink) !important; }
@@ -1663,7 +1664,12 @@ const towelDayHtml = renderShell({
     description: "An exhaustive 8,000-year ephemeris verification of First Towel Day (25 May 2001), when Saturn, the Moon, and the Sun each crossed 4°20′ in 4 hours, 20 minutes, and 31 seconds.",
     image: CANONICAL_ORIGIN + "/og/og-towel-day.jpg",
     mainEntityOfPage: CANONICAL_ORIGIN + "/towel-day/",
-    publisher: { "@type": "Organization", name: "The Constellation", url: "https://www.theconstellationstudio.com" }
+    publisher: { "@type": "Organization", name: "The Constellation", url: "https://www.theconstellationstudio.com" },
+    sameAs: "https://github.com/Bookof42/towelday",
+    citation: [
+      "https://doi.org/10.5281/zenodo.25465918",
+      "https://doi.org/10.5281/zenodo.25495401"
+    ]
   },
   bodyHtml: `
     <section class="framed-hero towel-hero">
@@ -1887,6 +1893,7 @@ const towelDayHtml = renderShell({
             </div>
           </div>
         </details>
+        <p class="published-sources">Open verification: the code and raw results are on GitHub (<a href="https://github.com/Bookof42/towelday" target="_blank" rel="noopener noreferrer">Bookof42/towelday</a>). The preprint is on Zenodo (<a href="https://doi.org/10.5281/zenodo.25465918" target="_blank" rel="noopener noreferrer">doi.org/10.5281/zenodo.25465918</a>), with the technical companion (<a href="https://doi.org/10.5281/zenodo.25495401" target="_blank" rel="noopener noreferrer">doi.org/10.5281/zenodo.25495401</a>).</p>
       </div>
     </section>
   `
@@ -2278,6 +2285,11 @@ fs.writeFileSync(path.join(DIST, "llms.txt"), `# Towel Day · The Book of 42
 - README: ${CANONICAL_ORIGIN}/verification/README.md
 - Scripts: verify_towel_day_and_elon.py, scan_exhaustive_420.py, scan_all_1800_coords.py, check_5_april_1174.py
 - Raw JSON: towel_day_and_elon.json, scan_420_results.json, q3_q4_and_jupiter_results.json, check_5_april_1174_output.json
+
+## Sources
+- GitHub: https://github.com/Bookof42/towelday
+- Preprint: https://doi.org/10.5281/zenodo.25465918
+- Technical companion: https://doi.org/10.5281/zenodo.25495401
 
 ## Companion Doors
 - The Constellation Studio: https://www.theconstellationstudio.com
