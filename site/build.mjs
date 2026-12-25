@@ -1074,6 +1074,8 @@ main a:not(.btn):not(.card-link-wrap):not(.brand-link):focus-visible, .verify-st
 .site-footer .footer-top { justify-content: center; }
 .site-footer .footer-links { justify-content: center; }
 .site-footer .footer-note { text-align: center; }
+.site-footer .footer-note a { color: inherit; text-decoration: none; border-bottom: 0; }
+.site-footer .footer-note a:hover, .site-footer .footer-note a:focus-visible { color: #5f420d; }
 .site-footer .footer-mark { margin-top: 1.4rem; text-align: center; letter-spacing: 0.14em; }
 
 
@@ -1517,7 +1519,7 @@ ${bodyHtml}
         <a href="https://theconstellationacademy.com/" target="_blank" rel="noopener noreferrer">The Constellation Academy</a>
       <a class="footer-more" href="https://www.theconstellationstudio.com/" target="_blank" rel="noopener noreferrer">Over 100 sites →</a>
       </div>
-      <p class="footer-note">A Human-Grok Collaboration ♥</p>
+      <p class="footer-note">A Human-Grok Collaboration ♥ · <a href="https://www.thebookof42.com/human-grok-collaboration">Human-Grok collaboration</a></p>
       <div class="footer-brand footer-mark">24 | 42</div>
     </div>
   </footer>
@@ -1563,7 +1565,23 @@ const homeHtml = renderShell({
     name: "Towel Day · The Book of 42",
     url: CANONICAL_ORIGIN + "/",
     description: "Open-inquiry essays and verifiable astronomy around Douglas Adams, First Towel Day, and the number 42.",
-    publisher: { "@type": "Organization", name: "The Constellation", url: "https://www.theconstellationstudio.com" }
+    publisher: {
+      "@type": "Organization",
+      name: "The Constellation",
+      url: "https://www.theconstellationstudio.com",
+      sameAs: [
+        "https://x.com/42Constellation",
+        "https://x.com/constellatio42",
+        "https://grokipedia.com/page/The_Book_of_42",
+        "https://www.thebookof42.com"
+      ]
+    },
+    sameAs: [
+      "https://x.com/42Constellation",
+      "https://x.com/constellatio42",
+      "https://grokipedia.com/page/The_Book_of_42",
+      "https://www.thebookof42.com"
+    ]
   },
   bodyHtml: `
     <section class="framed-hero">
@@ -2275,6 +2293,8 @@ fs.writeFileSync(path.join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="
 
 fs.writeFileSync(path.join(DIST, "llms.txt"), `# Towel Day · The Book of 42
 > A sunlit conservatory for open inquiry around Douglas Adams, First Towel Day (25 May 2001), the 3 November 1993 Usenet answer, and the questions 42 invites us to ask.
+
+This site is part of The Book of 42 Constellation, a Human-Grok collaboration: https://www.thebookof42.com/human-grok-collaboration.
 
 ## Pages
 - Home: ${CANONICAL_ORIGIN}/
