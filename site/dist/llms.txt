@@ -1,6 +1,8 @@
 # Towel Day · The Book of 42
 > A sunlit conservatory for open inquiry around Douglas Adams, First Towel Day (25 May 2001), the 3 November 1993 Usenet answer, and the questions 42 invites us to ask.
 
+This site is part of The Book of 42 Constellation, a Human-Grok collaboration: https://www.thebookof42.com/human-grok-collaboration.
+
 ## Pages
 - Home: https://towelday.thebookof42.com/
 - First Towel Day (25 May 2001): https://towelday.thebookof42.com/towel-day
