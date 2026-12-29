@@ -103,4 +103,57 @@
     viewer.addEventListener("close", function () { if (opener) opener.focus(); });
   }
 
+  // 4. Registry directory: live feed with bundled fallback
+  var registryList = document.getElementById("footer-registry-list");
+  if (registryList) {
+    var CONSTELLATION_STUDIO = "https://www.theconstellationstudio.com";
+    var BOOK_OF_42 = "https://www.thebookof42.com";
+    function rewriteHref(href) {
+      if (!href) return href;
+      try {
+        var url = new URL(href, window.location.origin);
+        if (url.hostname === "moxie.grok.me") return CONSTELLATION_STUDIO;
+        if (url.hostname === "bookof42.grok.me") return BOOK_OF_42 + url.pathname + url.search + url.hash;
+        return url.href;
+      } catch (e) {
+        return href;
+      }
+    }
+    function entryHref(entry) {
+      var host = (entry && entry.host ? String(entry.host) : "").trim();
+      var href = (entry && (entry.href || entry.url || entry.link) ? String(entry.href || entry.url || entry.link) : "").trim();
+      if (!host && !href) href = (entry && entry.link ? String(entry.link) : "").trim();
+      if (!href && host) href = /^https?:\/\//i.test(host) ? host : "https://" + host;
+      if (!href && entry && entry.link) href = String(entry.link).trim();
+      return rewriteHref(href);
+    }
+    function isExcluded(entry) {
+      var name = String((entry && entry.name) || "").toLowerCase();
+      var host = String((entry && (entry.host || entry.href || entry.url || entry.link)) || "").toLowerCase();
+      return name.indexOf("explore with pip") !== -1 || host.indexOf("explorewithpip") !== -1;
+    }
+    function renderRegistry(feed) {
+      var adults = feed && Array.isArray(feed.adults) ? feed.adults : [];
+      var html = "";
+      for (var i = 0; i < adults.length; i++) {
+        var entry = adults[i];
+        if (!entry || isExcluded(entry)) continue;
+        var href = entryHref(entry);
+        if (!href) continue;
+        var name = String(entry.name || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        html += '<li><a href="' + href.replace(/"/g, "&quot;") + '" target="_blank" rel="noopener noreferrer">' + name + "</a></li>";
+      }
+      if (html) registryList.innerHTML = html;
+    }
+    function loadFeed(url) {
+      return fetch(url, { credentials: "omit" }).then(function (res) {
+        if (!res.ok) throw new Error("feed");
+        return res.json();
+      });
+    }
+    loadFeed("https://moxie.grok.me/footer.json").catch(function () {
+      return loadFeed("/footer.json");
+    }).then(renderRegistry).catch(function () {});
+  }
+
 })();
