@@ -1305,3 +1305,65 @@ h1, h2, h3, .alcove h2, .page-why-42 h2, .page-why-42 h3, .drawer-heading { colo
 @media (max-width: 760px) { .w42-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .w42-grid { grid-template-columns: minmax(0, 1fr); } }
 
+/* Registry directory: collapsed by default, full multi-column list when open */
+.site-footer .container { width: 100%; }
+.footer-registry { margin: 1.15rem 0 0; width: 100%; text-align: center; }
+.footer-registry > summary {
+  cursor: pointer;
+  list-style: none;
+  display: inline-block;
+  font-weight: 600;
+  color: var(--u-emerald, #14452f);
+  text-align: center;
+}
+.footer-registry > summary::-webkit-details-marker { display: none; }
+.footer-registry > summary::marker { content: ""; }
+.footer-registry-panel { width: 100%; margin-top: 1rem; text-align: left; }
+.footer-registry-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.55rem 1.25rem;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+.footer-registry-list a {
+  display: inline-block;
+  max-width: 100%;
+  color: #14452f;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(20, 69, 47, 0.28);
+  overflow-wrap: anywhere;
+}
+.footer-registry-list a:hover,
+.footer-registry-list a:focus-visible {
+  color: #0f3726;
+  border-bottom-color: #14452f;
+}
+@media (min-width: 768px) {
+  .footer-registry-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .footer-registry-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1280px) {
+  .footer-registry-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 1920px) {
+  .site-footer .container { max-width: min(1680px, calc(100% - 3rem)); }
+  .footer-registry-list { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (min-width: 2400px) {
+  .site-footer .container { max-width: min(1960px, calc(100% - 3rem)); }
+  .footer-registry-list { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+.site-footer .footer-mark {
+  display: block;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+

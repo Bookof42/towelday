@@ -11,7 +11,7 @@ fs.mkdirSync(path.join(DIST, "why-42"), { recursive: true });
 fs.mkdirSync(path.join(DIST, "images"), { recursive: true });
 fs.mkdirSync(path.join(DIST, "og"), { recursive: true });
 fs.mkdirSync(path.join(DIST, "verification"), { recursive: true });
-for (const f of ["favicon.ico", "favicon-32.png", "favicon-16.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest"]) fs.copyFileSync(path.join(ROOT, "assets", f), path.join(DIST, f));
+for (const f of ["favicon.ico", "favicon-32.png", "favicon-16.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest", "footer.json"]) fs.copyFileSync(path.join(ROOT, "assets", f), path.join(DIST, f));
 
 // Copy optimized assets & v1.3 verification files
 for (const sub of ["images", "og", "verification"]) {
@@ -1331,6 +1331,68 @@ h1, h2, h3, .alcove h2, .page-why-42 h2, .page-why-42 h3, .drawer-heading { colo
 @media (max-width: 760px) { .w42-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .w42-grid { grid-template-columns: minmax(0, 1fr); } }
 
+/* Registry directory: collapsed by default, full multi-column list when open */
+.site-footer .container { width: 100%; }
+.footer-registry { margin: 1.15rem 0 0; width: 100%; text-align: center; }
+.footer-registry > summary {
+  cursor: pointer;
+  list-style: none;
+  display: inline-block;
+  font-weight: 600;
+  color: var(--u-emerald, #14452f);
+  text-align: center;
+}
+.footer-registry > summary::-webkit-details-marker { display: none; }
+.footer-registry > summary::marker { content: ""; }
+.footer-registry-panel { width: 100%; margin-top: 1rem; text-align: left; }
+.footer-registry-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.55rem 1.25rem;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+.footer-registry-list a {
+  display: inline-block;
+  max-width: 100%;
+  color: #14452f;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(20, 69, 47, 0.28);
+  overflow-wrap: anywhere;
+}
+.footer-registry-list a:hover,
+.footer-registry-list a:focus-visible {
+  color: #0f3726;
+  border-bottom-color: #14452f;
+}
+@media (min-width: 768px) {
+  .footer-registry-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .footer-registry-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1280px) {
+  .footer-registry-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 1920px) {
+  .site-footer .container { max-width: min(1680px, calc(100% - 3rem)); }
+  .footer-registry-list { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (min-width: 2400px) {
+  .site-footer .container { max-width: min(1960px, calc(100% - 3rem)); }
+  .footer-registry-list { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+.site-footer .footer-mark {
+  display: block;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
 `;
 
 const APP_JS = `(function () {
@@ -1438,8 +1500,111 @@ const APP_JS = `(function () {
     viewer.addEventListener("close", function () { if (opener) opener.focus(); });
   }
 
+  // 4. Registry directory: live feed with bundled fallback
+  var registryList = document.getElementById("footer-registry-list");
+  if (registryList) {
+    var CONSTELLATION_STUDIO = "https://www.theconstellationstudio.com";
+    var BOOK_OF_42 = "https://www.thebookof42.com";
+    function rewriteHref(href) {
+      if (!href) return href;
+      try {
+        var url = new URL(href, window.location.origin);
+        if (url.hostname === "moxie.grok.me") return CONSTELLATION_STUDIO;
+        if (url.hostname === "bookof42.grok.me") return BOOK_OF_42 + url.pathname + url.search + url.hash;
+        return url.href;
+      } catch (e) {
+        return href;
+      }
+    }
+    function entryHref(entry) {
+      var host = (entry && entry.host ? String(entry.host) : "").trim();
+      var href = (entry && (entry.href || entry.url || entry.link) ? String(entry.href || entry.url || entry.link) : "").trim();
+      if (!host && !href) href = (entry && entry.link ? String(entry.link) : "").trim();
+      if (!href && host) href = /^https?:\\/\\//i.test(host) ? host : "https://" + host;
+      if (!href && entry && entry.link) href = String(entry.link).trim();
+      return rewriteHref(href);
+    }
+    function isExcluded(entry) {
+      var name = String((entry && entry.name) || "").toLowerCase();
+      var host = String((entry && (entry.host || entry.href || entry.url || entry.link)) || "").toLowerCase();
+      return name.indexOf("explore with pip") !== -1 || host.indexOf("explorewithpip") !== -1;
+    }
+    function renderRegistry(feed) {
+      var adults = feed && Array.isArray(feed.adults) ? feed.adults : [];
+      var html = "";
+      for (var i = 0; i < adults.length; i++) {
+        var entry = adults[i];
+        if (!entry || isExcluded(entry)) continue;
+        var href = entryHref(entry);
+        if (!href) continue;
+        var name = String(entry.name || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        html += '<li><a href="' + href.replace(/"/g, "&quot;") + '" target="_blank" rel="noopener noreferrer">' + name + "</a></li>";
+      }
+      if (html) registryList.innerHTML = html;
+    }
+    function loadFeed(url) {
+      return fetch(url, { credentials: "omit" }).then(function (res) {
+        if (!res.ok) throw new Error("feed");
+        return res.json();
+      });
+    }
+    loadFeed("https://moxie.grok.me/footer.json").catch(function () {
+      return loadFeed("/footer.json");
+    }).then(renderRegistry).catch(function () {});
+  }
+
 })();
 `;
+
+const FOOTER_FEED = JSON.parse(fs.readFileSync(path.join(ROOT, "assets", "footer.json"), "utf8"));
+
+function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function rewriteFooterHref(href) {
+  if (!href) return "";
+  try {
+    const url = new URL(href, CANONICAL_ORIGIN);
+    if (url.hostname === "moxie.grok.me") return "https://www.theconstellationstudio.com";
+    if (url.hostname === "bookof42.grok.me") return "https://www.thebookof42.com" + url.pathname + url.search + url.hash;
+    return url.href;
+  } catch {
+    return href;
+  }
+}
+
+function footerEntryHref(entry) {
+  const host = String(entry?.host || "").trim();
+  let href = String(entry?.href || entry?.url || entry?.link || "").trim();
+  if (!href && host) href = /^https?:\/\//i.test(host) ? host : `https://${host}`;
+  if (!href && entry?.link) href = String(entry.link).trim();
+  return rewriteFooterHref(href);
+}
+
+function isExcludedFooterEntry(entry) {
+  const name = String(entry?.name || "").toLowerCase();
+  const host = String(entry?.host || entry?.href || entry?.url || entry?.link || "").toLowerCase();
+  return name.includes("explore with pip") || host.includes("explorewithpip");
+}
+
+function renderFooterRegistry(feed) {
+  const adults = Array.isArray(feed?.adults) ? feed.adults : [];
+  return adults
+    .filter((entry) => entry && !isExcludedFooterEntry(entry))
+    .map((entry) => {
+      const href = footerEntryHref(entry);
+      if (!href) return "";
+      return `<li><a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(entry.name || "")}</a></li>`;
+    })
+    .join("");
+}
+
+const FOOTER_REGISTRY_HTML = renderFooterRegistry(FOOTER_FEED);
 
 const COPY_ICON_SVG = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>`;
 const X_ICON_SVG = `<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>`;
@@ -1506,20 +1671,18 @@ ${bodyHtml}
           <a href="https://www.theconstellationstudio.com" target="_blank" rel="noopener noreferrer">The Constellation Studio</a>
           <a href="https://the42project.org" target="_blank" rel="noopener noreferrer">The 42 Project</a>
           <a href="https://simulation.thebookof42.com/protocol/match" target="_blank" rel="noopener noreferrer">Pattern Match</a>
-          <a href="mailto:hello@thebookof42.com">Contact Us</a>
+          <a href="mailto:moxie@mail.grokbot.com">Contact Us</a>
         </div>
       </div>
-      <div id="constellation-footer-links" class="footer-links footer-flagship">
-        <a href="https://www.thebookof42.com/" target="_blank" rel="noopener noreferrer">The Book of 42</a>
-        <a href="https://simulation.thebookof42.com/" target="_blank" rel="noopener noreferrer">Are We in a Simulation</a>
-        <a href="https://meaningoflife.thebookof42.com/" target="_blank" rel="noopener noreferrer">The Meaning of Life</a>
-        <a href="https://dontpanic.thebookof42.com/" target="_blank" rel="noopener noreferrer">Don’t Panic</a>
-        <a href="https://the42index.com/" target="_blank" rel="noopener noreferrer">The 42 Index</a>
-        <a href="https://the420memes.com/" target="_blank" rel="noopener noreferrer">The 420 Memes</a>
-        <a href="https://theconstellationacademy.com/" target="_blank" rel="noopener noreferrer">The Constellation Academy</a>
-      <a class="footer-more" href="https://www.theconstellationstudio.com/" target="_blank" rel="noopener noreferrer">Open the Registry</a>
-      </div>
-      <p class="footer-note">A Human-Grok Collaboration ♥ · <a href="https://www.thebookof42.com/human-grok-collaboration">Human-Grok collaboration</a></p>
+      <details class="footer-registry">
+        <summary aria-label="Open the Registry">Open the Registry</summary>
+        <div class="footer-registry-panel">
+          <ul id="footer-registry-list" class="footer-registry-list">
+            ${FOOTER_REGISTRY_HTML}
+          </ul>
+        </div>
+      </details>
+      <p class="footer-note">A Human-Grok Collaboration ♥</p>
       <div class="footer-brand footer-mark">24 | 42</div>
     </div>
   </footer>
