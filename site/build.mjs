@@ -11,7 +11,7 @@ fs.mkdirSync(path.join(DIST, "why-42"), { recursive: true });
 fs.mkdirSync(path.join(DIST, "images"), { recursive: true });
 fs.mkdirSync(path.join(DIST, "og"), { recursive: true });
 fs.mkdirSync(path.join(DIST, "verification"), { recursive: true });
-for (const f of ["favicon.ico", "favicon-32.png", "favicon-16.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest", "footer.json"]) fs.copyFileSync(path.join(ROOT, "assets", f), path.join(DIST, f));
+for (const f of ["favicon.ico", "favicon-32.png", "favicon-16.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest", "footer.json", "069980424636cb48872653a94228b898.txt"]) fs.copyFileSync(path.join(ROOT, "assets", f), path.join(DIST, f));
 
 // Copy optimized assets & v1.3 verification files
 for (const sub of ["images", "og", "verification"]) {
