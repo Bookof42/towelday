@@ -1734,14 +1734,12 @@ const homeHtml = renderShell({
       url: "https://www.theconstellationstudio.com",
       sameAs: [
         "https://x.com/42Constellation",
-        "https://x.com/constellatio42",
         "https://grokipedia.com/page/The_Book_of_42",
         "https://www.thebookof42.com"
       ]
     },
     sameAs: [
       "https://x.com/42Constellation",
-      "https://x.com/constellatio42",
       "https://grokipedia.com/page/The_Book_of_42",
       "https://www.thebookof42.com"
     ]
